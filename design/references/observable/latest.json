@@ -1,0 +1,229 @@
+{
+  "url": "https://observablehq.com/",
+  "at": "2026-11-30T17:02:26.626Z",
+  "viewports": {
+    "desktop": {
+      "loadMs": 13119,
+      "consoleErrors": [],
+      "badRequests": [
+        "FAILED https://d3.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://d3.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://mbostock.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://mbostock.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://observablehq.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://observablehq.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://observablehq.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://mbostock.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://mbostock.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://d3.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://d3.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html"
+      ],
+      "title": "Observable",
+      "lang": "en",
+      "h1": 0,
+      "overflowX": false,
+      "scrollWidth": 1440,
+      "totalChars": 16868,
+      "small12Share": 0,
+      "small14Share": 0.32173345980554896,
+      "monoShare": 0.3137301399098886,
+      "lowContrastShare": 0.09254209153426607,
+      "upperShare": 0.062272198526560685,
+      "families": [
+        [
+          "Inter Variable",
+          7750
+        ],
+        [
+          "Spline Sans Mono Variable",
+          5292
+        ],
+        [
+          "Source Serif 4 Variable",
+          3826
+        ]
+      ],
+      "jargonCount": 4,
+      "jargonSamples": [
+        "DEVICE_ID)",
+        "FCT_EVENTS",
+        "CURRENT_DATE",
+        "CURRENT_DATE"
+      ],
+      "worstContrast": [
+        {
+          "text": "The computational, collaborative,",
+          "ratio": 1,
+          "size": 30
+        },
+        {
+          "text": "agentic",
+          "ratio": 1,
+          "size": 30
+        },
+        {
+          "text": "document",
+          "ratio": 1,
+          "size": 30
+        },
+        {
+          "text": "where everyone answers questions with da",
+          "ratio": 1,
+          "size": 72
+        },
+        {
+          "text": "Observable notebooks",
+          "ratio": 1,
+          "size": 17
+        }
+      ],
+      "interactiveCount": 239,
+      "smallTargets": 170,
+      "unnamedInteractive": 49,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 156
+    },
+    "mobile": {
+      "loadMs": 12844,
+      "consoleErrors": [],
+      "badRequests": [
+        "FAILED https://mbostock.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://mbostock.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://d3.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://d3.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://observablehq.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://observablehq.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://mbostock.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://mbostock.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://d3.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html",
+        "FAILED https://d3.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html"
+      ],
+      "title": "Observable",
+      "lang": "en",
+      "h1": 0,
+      "overflowX": false,
+      "scrollWidth": 390,
+      "totalChars": 16846,
+      "small12Share": 0,
+      "small14Share": 0.32167873679211684,
+      "monoShare": 0.3136649649768491,
+      "lowContrastShare": 0.09266294669357711,
+      "upperShare": 0.06219909923901227,
+      "families": [
+        [
+          "Inter Variable",
+          7736
+        ],
+        [
+          "Spline Sans Mono Variable",
+          5284
+        ],
+        [
+          "Source Serif 4 Variable",
+          3826
+        ]
+      ],
+      "jargonCount": 4,
+      "jargonSamples": [
+        "DEVICE_ID)",
+        "FCT_EVENTS",
+        "CURRENT_DATE",
+        "CURRENT_DATE"
+      ],
+      "worstContrast": [
+        {
+          "text": "The computational, collaborative,",
+          "ratio": 1,
+          "size": 30
+        },
+        {
+          "text": "agentic",
+          "ratio": 1,
+          "size": 30
+        },
+        {
+          "text": "document",
+          "ratio": 1,
+          "size": 30
+        },
+        {
+          "text": "where everyone answers questions with da",
+          "ratio": 1,
+          "size": 72
+        },
+        {
+          "text": "Observable notebooks",
+          "ratio": 1,
+          "size": 17
+        }
+      ],
+      "interactiveCount": 236,
+      "smallTargets": 165,
+      "unnamedInteractive": 49,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 52
+    }
+  },
+  "findings": [
+    {
+      "sev": "FAIL",
+      "code": "requests",
+      "msg": "desktop: 11 failed requests, e.g. FAILED https://d3.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html"
+    },
+    {
+      "sev": "WARN",
+      "code": "jargon-ui",
+      "msg": "desktop: identifier-style labels such as \"DEVICE_ID)\""
+    },
+    {
+      "sev": "WARN",
+      "code": "unnamed-controls",
+      "msg": "desktop: 49 controls have no accessible name"
+    },
+    {
+      "sev": "WARN",
+      "code": "h1",
+      "msg": "desktop: expected exactly one <h1>, found 0"
+    },
+    {
+      "sev": "WARN",
+      "code": "wall-of-text",
+      "msg": "desktop: 156 words above the fold"
+    },
+    {
+      "sev": "WARN",
+      "code": "slow-load",
+      "msg": "desktop: took 13119ms to settle"
+    },
+    {
+      "sev": "FAIL",
+      "code": "requests",
+      "msg": "mobile: 10 failed requests, e.g. FAILED https://mbostock.static.observableusercontent.com/chat-worker/index-QiMYPqe3.html"
+    },
+    {
+      "sev": "WARN",
+      "code": "jargon-ui",
+      "msg": "mobile: identifier-style labels such as \"DEVICE_ID)\""
+    },
+    {
+      "sev": "WARN",
+      "code": "tap-targets",
+      "msg": "mobile: 165/236 tap targets are smaller than 40x32px"
+    },
+    {
+      "sev": "WARN",
+      "code": "unnamed-controls",
+      "msg": "mobile: 49 controls have no accessible name"
+    },
+    {
+      "sev": "WARN",
+      "code": "h1",
+      "msg": "mobile: expected exactly one <h1>, found 0"
+    },
+    {
+      "sev": "WARN",
+      "code": "slow-load",
+      "msg": "mobile: took 12844ms to settle"
+    }
+  ]
+}

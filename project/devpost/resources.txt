@@ -1,0 +1,337 @@
+Devpost
+
+We've detected that you are using an unsupported browser. Please
+upgrade your browser
+to Internet Explorer 10 or higher.
+
+Log in
+
+Sign up
+
+Join a hackathon
+
+Devpost
+
+Participate in our public hackathons
+
+Hackathons
+
+Projects
+
+Devpost for Teams
+
+Access your company's private hackathons
+
+Login
+
+Host a hackathon
+
+Devpost
+
+Grow your developer ecosystem and promote your platform
+
+Host a public hackathon
+
+Devpost for Teams
+
+Drive innovation, collaboration, and retention within your organization
+
+Host an internal hackathon
+
+By use case
+
+AI hackathons
+
+Customer hackathons
+
+Employee hackathons
+
+Public hackathons
+
+Resources
+
+Blog
+
+Insights into hackathon planning and participation
+
+Customer stories
+
+Inspiration from peers and other industry leaders
+
+Planning guides
+
+Best practices for planning online and in-person hackathons
+
+Webinars & events
+
+Upcoming events and on-demand recordings
+
+Help desk
+
+Common questions and support documentation
+
+Join a hackathon
+
+Devpost
+
+Participate in our public hackathons
+
+Hackathons
+
+Projects
+
+Devpost for Teams
+
+Access your company's private hackathons
+
+Login
+
+Host a hackathon
+
+Devpost
+
+Grow your developer ecosystem and promote your platform
+
+Host a public hackathon
+
+Devpost for Teams
+
+Drive innovation, collaboration, and retention within your organization
+
+Host an internal hackathon
+
+By use case
+
+AI hackathons
+
+Customer hackathons
+
+Employee hackathons
+
+Public hackathons
+
+Resources
+
+Blog
+
+Insights into hackathon planning and participation
+
+Customer stories
+
+Inspiration from peers and other industry leaders
+
+Planning guides
+
+Best practices for planning online and in-person hackathons
+
+Webinars & events
+
+Upcoming events and on-demand recordings
+
+Help desk
+
+Common questions and support documentation
+
+Log in
+
+Sign up
+
+Creators AI Winter Challenge
+
+Deadline: Nov 30, 2026 @ 5:00pm EST
+
+Join hackathon
+
+Descend
+
+Overview
+
+My projects
+
+Participants (164)
+
+Resources
+
+Rules
+
+Project gallery
+
+Updates
+
+Discussions
+
+Participant Resources and Helpful References
+Welcome to the resources section of the hackathon. This section is intended to help participants discover useful platforms, development environments, learning materials, design tools, documentation, and other resources that may support their project development.
+
+Since this is an open-theme hackathon, participants are not restricted to a prescribed set of tools or technologies. You are free to select the resources that best suit your project, experience, and preferred working methodology.
+
+The following categories are provided as suggestions rather than mandatory requirements.
+
+1. Development Platforms and Code Repositories
+Participants developing websites, applications, software products, or other technical solutions may find the following platforms useful:
+
+GitHub: A platform for source-code management, collaboration, version control, and project documentation.
+https://github.com/
+
+GitLab: A development platform offering repository management and collaboration tools.
+https://gitlab.com/
+
+Replit: An online development environment for building and experimenting with software projects.
+https://replit.com/
+
+Visual Studio Code: A widely used code editor suitable for multiple programming languages and development workflows.
+https://code.visualstudio.com/
+
+These platforms are optional. Participants may use any legitimate development environment that supports their project.
+
+2. Website Deployment and Hosting
+Participants creating websites, web applications, or online demonstrations may explore:
+
+Vercel: https://vercel.com/
+
+Netlify: https://www.netlify.com/
+
+GitHub Pages: https://pages.github.com/
+
+Cloudflare Pages: https://pages.cloudflare.com/
+
+These services can help make projects accessible through public links, allowing evaluators to explore and test the submitted work.
+
+Always review the individual platform's usage policies and deployment limitations.
+
+3. UI/UX Design and Creative Tools
+Projects involving visual interfaces, digital experiences, prototypes, or presentations may benefit from:
+
+Figma: https://www.figma.com/
+
+Canva: https://www.canva.com/
+
+Penpot: https://penpot.app/
+
+Framer: https://www.framer.com/
+
+Adobe Express: https://www.adobe.com/express/
+
+These tools can assist with interface design, wireframing, visual communication, prototyping, and presentation development.
+
+4. Artificial Intelligence and Productivity Tools
+Participants are free to explore AI-powered platforms for brainstorming, research, implementation assistance, documentation, and creative experimentation.
+
+Some available platforms include:
+
+ChatGPT: https://chatgpt.com/
+
+Google Gemini: https://gemini.google.com/
+
+Claude: https://claude.ai/
+
+Perplexity: https://www.perplexity.ai/
+
+Google AI Studio: https://aistudio.google.com/
+
+The selection and use of AI tools are entirely optional. Participants should independently verify generated information and ensure that their submissions accurately represent their own work.
+
+5. Learning and Technical Documentation
+If you are exploring an unfamiliar technology or need assistance understanding a particular concept, the following resources may be helpful:
+
+MDN Web Docs: https://developer.mozilla.org/
+
+freeCodeCamp: https://www.freecodecamp.org/
+
+W3Schools: https://www.w3schools.com/
+
+Khan Academy: https://www.khanacademy.org/
+
+Coursera: https://www.coursera.org/
+
+Google Developers: https://developers.google.com/
+
+These resources provide learning materials, tutorials, documentation, and practical guidance across different disciplines.
+
+6. Presentation and Demonstration Resources
+A well-presented project allows evaluators to understand its purpose and appreciate the work behind it.
+
+Participants may use:
+
+Loom: https://www.loom.com/ for recording project demonstrations.
+
+OBS Studio: https://obsproject.com/ for screen recording.
+
+Google Slides: https://slides.google.com/ for presentations.
+
+Microsoft PowerPoint: https://www.microsoft.com/microsoft-365/powerpoint for project presentations.
+
+A concise demonstration showing the actual functionality of your project can be particularly helpful during evaluation.
+
+7. Open-Source and Community Resources
+Participants are encouraged to explore legitimate open-source communities, public documentation, developer forums, and educational repositories.
+
+These resources can provide inspiration, technical guidance, reusable components, and opportunities to learn from existing implementations.
+
+However, always respect the licences, attribution requirements, and usage conditions associated with third-party materials.
+
+8. Important Resource Guidelines
+Please remember that the resources listed above are provided for convenience and are not compulsory.
+
+You are welcome to use alternative platforms, tools, frameworks, services, or development environments, provided that their usage complies with applicable laws, licences, and the hackathon rules.
+
+The organising committee does not guarantee the availability, pricing, or performance of third-party services.
+
+Participants are responsible for managing their own accounts, API credentials, subscriptions, and access permissions.
+
+Final Note
+The purpose of this hackathon is not to test how many tools you know, but to recognise how effectively you use available resources to transform an idea into something meaningful.
+
+Explore unfamiliar platforms, experiment with different approaches, collaborate responsibly, and choose the tools that best support your vision.
+
+Your creativity determines the direction of your project. These resources are simply here to help you take it further.
+
+Devpost
+
+About
+
+Careers
+
+Contact
+
+Help
+
+Hackathons
+
+Browse hackathons
+
+Explore projects
+
+Host a hackathon
+
+Hackathon guides
+
+Portfolio
+
+Your projects
+
+Your hackathons
+
+Settings
+
+Connect
+
+Twitter
+
+Discord
+
+Facebook
+
+LinkedIn
+
+© 2026 Devpost, Inc. All rights reserved.
+
+Community guidelines
+
+Security
+
+CA notice
+
+Privacy policy
+
+Terms of service

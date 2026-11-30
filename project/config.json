@@ -1,14 +1,17 @@
 {
   "hackathon_name": "creators-ai-winter-challenge",
   "devpost_url": "https://creators-ai-winter-challenge.devpost.com/",
-  "deadline_iso": "",
+  "deadline_iso": "2026-11-30T17:00:00-05:00",
   "video_max_seconds": 180,
   "required_paths": [
     "LICENSE"
   ],
   "sponsor_tech": [],
-  "processes_user_input": false,
-  "quality_commands": [],
+  "processes_user_input": true,
+  "quality_commands": [
+    "npm run build",
+    "npm test"
+  ],
   "fix_commands": {
     "js": [],
     "rust": []
@@ -16,7 +19,7 @@
   "app_dir": ".",
   "install": "npm install",
   "build": "npm run build",
-  "test": "",
+  "test": "npm test",
   "start": "npm run dev",
   "local_url": "http://localhost:5173",
   "live_url": "",

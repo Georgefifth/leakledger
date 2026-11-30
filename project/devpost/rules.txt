@@ -1,0 +1,334 @@
+Creators AI Winter Challenge : Create , Build , Inspire !! - Devpost
+
+We've detected that you are using an unsupported browser. Please
+upgrade your browser
+to Internet Explorer 10 or higher.
+
+Log in
+
+Sign up
+
+Join a hackathon
+
+Devpost
+
+Participate in our public hackathons
+
+Hackathons
+
+Projects
+
+Devpost for Teams
+
+Access your company's private hackathons
+
+Login
+
+Host a hackathon
+
+Devpost
+
+Grow your developer ecosystem and promote your platform
+
+Host a public hackathon
+
+Devpost for Teams
+
+Drive innovation, collaboration, and retention within your organization
+
+Host an internal hackathon
+
+By use case
+
+AI hackathons
+
+Customer hackathons
+
+Employee hackathons
+
+Public hackathons
+
+Resources
+
+Blog
+
+Insights into hackathon planning and participation
+
+Customer stories
+
+Inspiration from peers and other industry leaders
+
+Planning guides
+
+Best practices for planning online and in-person hackathons
+
+Webinars & events
+
+Upcoming events and on-demand recordings
+
+Help desk
+
+Common questions and support documentation
+
+Join a hackathon
+
+Devpost
+
+Participate in our public hackathons
+
+Hackathons
+
+Projects
+
+Devpost for Teams
+
+Access your company's private hackathons
+
+Login
+
+Host a hackathon
+
+Devpost
+
+Grow your developer ecosystem and promote your platform
+
+Host a public hackathon
+
+Devpost for Teams
+
+Drive innovation, collaboration, and retention within your organization
+
+Host an internal hackathon
+
+By use case
+
+AI hackathons
+
+Customer hackathons
+
+Employee hackathons
+
+Public hackathons
+
+Resources
+
+Blog
+
+Insights into hackathon planning and participation
+
+Customer stories
+
+Inspiration from peers and other industry leaders
+
+Planning guides
+
+Best practices for planning online and in-person hackathons
+
+Webinars & events
+
+Upcoming events and on-demand recordings
+
+Help desk
+
+Common questions and support documentation
+
+Log in
+
+Sign up
+
+Creators AI Winter Challenge
+
+Deadline: Nov 30, 2026 @ 5:00pm EST
+
+Join hackathon
+
+Descend
+
+Overview
+
+My projects
+
+Participants (164)
+
+Resources
+
+Rules
+
+Project gallery
+
+Updates
+
+Discussions
+
+Official Hackathon Rules and Regulations
+Participation in this hackathon is subject to the following rules and regulations. These provisions are intended to maintain fairness, transparency, originality, and professional conduct throughout the event.
+
+All participants are expected to read and understand these guidelines before registering and submitting their projects.
+
+1. Open-Theme Participation
+This is an open-theme hackathon. Participants are free to select their own project ideas, problem statements, industries, domains, and development approaches.
+
+There is no mandatory technical category, programming language, framework, or technology stack. Projects may involve software, websites, applications, prototypes, creative digital solutions, research-based concepts, or other legitimate forms of innovation.
+
+Participants are responsible for ensuring that their submissions are relevant to the overall purpose of the hackathon.
+
+2. Eligibility and Registration
+
+Participants must complete the official registration process.
+
+All registration information must be accurate and authentic.
+
+Participants must comply with the eligibility requirements published on the event registration page.
+
+Individuals may participate independently or as members of a registered team, subject to the announced team-size limits.
+
+Every team member must be appropriately identified in the submission.
+
+Duplicate registrations or misleading participant information may result in disqualification.
+
+3. Project Originality
+Originality is an essential requirement.
+
+Participants are expected to submit work that genuinely reflects their own ideas, efforts, and contributions.
+
+The following practices are permitted, subject to appropriate acknowledgement:
+
+Using open-source software and libraries.
+
+Using publicly available APIs and development frameworks.
+
+Using legitimate third-party services and resources.
+
+Using AI-assisted development and productivity tools.
+
+Using publicly accessible datasets and reference materials.
+
+Incorporating existing components where their use is properly disclosed.
+
+However, participants must not claim another person's work, pre-existing commercial product, or externally developed project as their own original creation.
+
+Any substantial pre-existing work must be disclosed clearly.
+
+4. Use of Artificial Intelligence
+Participants may use artificial intelligence tools for research, brainstorming, coding assistance, design, documentation, content generation, debugging, and other legitimate development activities.
+
+The use of AI does not automatically disqualify a submission.
+
+However, participants must understand their projects and be able to explain their implementation. AI-generated content, code, designs, or other substantial contributions should be disclosed where relevant.
+
+Submitting generated material without understanding or representing it honestly may negatively affect evaluation.
+
+5. Submission Requirements
+
+All submissions must be completed through the official Devpost hackathon page.
+
+Participants must submit their projects before the announced deadline.
+
+Incomplete, inaccessible, misleading, or improperly documented submissions may receive reduced consideration.
+
+Participants must provide accurate project descriptions and supporting links.
+
+Any changes made after the deadline may be disregarded unless explicitly permitted by the organisers.
+
+Participants are responsible for ensuring that their links, repositories, and demonstrations remain accessible during evaluation.
+
+6. Evaluation and Judging
+Projects will be reviewed by the designated evaluation panel.
+
+The evaluation may consider the following aspects:
+
+Originality and creativity of the idea.
+
+Relevance and usefulness of the proposed solution.
+
+Quality of implementation and execution.
+
+Functionality and completeness.
+
+Presentation and clarity of documentation.
+
+Potential practical value and future development possibilities.
+
+The organisers reserve the right to determine the final evaluation process and address circumstances not explicitly covered in these guidelines.
+
+Judging decisions, once finalised and officially communicated, will be considered final, subject to any corrections required for administrative or factual errors.
+
+7. Code of Conduct
+All participants must maintain professional, respectful, and constructive behaviour throughout the hackathon.
+
+Harassment, discrimination, intimidation, abusive language, personal attacks, impersonation, and deliberate disruption of other participants' work are strictly prohibited.
+
+Participants must respect the intellectual property, privacy, and personal boundaries of others.
+
+Any concerns regarding inappropriate conduct may be reported to the organising committee for review.
+
+8. Intellectual Property
+Participants retain ownership of the original intellectual property they create, subject to third-party licences and applicable laws.
+
+By submitting a project, participants grant the organisers permission to display project titles, descriptions, publicly submitted materials, and project links for legitimate event-related publicity, recognition, and reporting purposes.
+
+No transfer of project ownership is implied by participation.
+
+9. Disqualification
+The organising committee reserves the right to disqualify submissions involving plagiarism, fraudulent information, impersonation, deliberate manipulation of evaluation, infringement of intellectual property, or serious violations of the code of conduct.
+
+Disqualification decisions will be based on the circumstances and available evidence.
+
+10. Organisers' Authority
+The organising committee reserves the right to clarify, amend, or update these rules when necessary for the fair and effective administration of the hackathon.
+
+Any significant updates will be communicated through the official event channels.
+
+By registering and submitting a project, participants acknowledge that they have read and agreed to these regulations.
+
+Fair participation, original thinking, mutual respect, and responsible innovation form the foundation of this hackathon.
+
+Devpost
+
+About
+
+Careers
+
+Contact
+
+Help
+
+Hackathons
+
+Browse hackathons
+
+Explore projects
+
+Host a hackathon
+
+Hackathon guides
+
+Portfolio
+
+Your projects
+
+Your hackathons
+
+Settings
+
+Connect
+
+Twitter
+
+Discord
+
+Facebook
+
+LinkedIn
+
+© 2026 Devpost, Inc. All rights reserved.
+
+Community guidelines
+
+Security
+
+CA notice
+
+Privacy policy
+
+Terms of service

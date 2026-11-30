@@ -1,0 +1,139 @@
+{
+  "url": "https://actualbudget.org/",
+  "at": "2026-11-30T17:02:13.851Z",
+  "viewports": {
+    "desktop": {
+      "loadMs": 3362,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "Your Finances — made simple | Actual Budget",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 1440,
+      "totalChars": 4134,
+      "small12Share": 0,
+      "small14Share": 0.050556361877116596,
+      "monoShare": 0.0012094823415578133,
+      "lowContrastShare": 0.48911465892597966,
+      "upperShare": 0.0502497796062298,
+      "families": [
+        [
+          "Inter Variable",
+          4129
+        ],
+        [
+          "SFMono-Regular",
+          5
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [
+        {
+          "text": "ctrl",
+          "ratio": 1.51,
+          "size": 12.8
+        },
+        {
+          "text": "K",
+          "ratio": 1.51,
+          "size": 12.8
+        },
+        {
+          "text": "So many features!",
+          "ratio": 1,
+          "size": 28
+        },
+        {
+          "text": "Everything in one place",
+          "ratio": 1,
+          "size": 16
+        },
+        {
+          "text": "Add all of your accounts and track every",
+          "ratio": 1,
+          "size": 16
+        }
+      ],
+      "interactiveCount": 34,
+      "smallTargets": 19,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 84
+    },
+    "mobile": {
+      "loadMs": 3404,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "Your Finances — made simple | Actual Budget",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 390,
+      "totalChars": 4068,
+      "small12Share": 0,
+      "small14Share": 0.05014749262536873,
+      "monoShare": 0,
+      "lowContrastShare": 0.49582104228121926,
+      "upperShare": 0.047875523638539794,
+      "families": [
+        [
+          "Inter Variable",
+          4068
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [
+        {
+          "text": "So many features!",
+          "ratio": 1,
+          "size": 28
+        },
+        {
+          "text": "Everything in one place",
+          "ratio": 1,
+          "size": 16
+        },
+        {
+          "text": "Add all of your accounts and track every",
+          "ratio": 1,
+          "size": 16
+        },
+        {
+          "text": "Learn more",
+          "ratio": 1,
+          "size": 16
+        },
+        {
+          "text": "Syncing across devices",
+          "ratio": 1,
+          "size": 16
+        }
+      ],
+      "interactiveCount": 25,
+      "smallTargets": 12,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 70
+    }
+  },
+  "findings": [
+    {
+      "sev": "FAIL",
+      "code": "contrast",
+      "msg": "desktop: 49% of text is below 4.5:1 contrast"
+    },
+    {
+      "sev": "FAIL",
+      "code": "contrast",
+      "msg": "mobile: 50% of text is below 4.5:1 contrast"
+    },
+    {
+      "sev": "WARN",
+      "code": "tap-targets",
+      "msg": "mobile: 12/25 tap targets are smaller than 40x32px"
+    }
+  ]
+}
