@@ -2,7 +2,7 @@
 
 Executed against `src/lib/csvParser.ts` and `src/lib/subscriptionEngine.ts` after freezing `evaluation/fixtures.md`.
 
-| Case | Result | What happened |
+| Fixture | Result | What happened |
 |---|---|---|
 | Case 1 (Chase-style negative debit CSV) | pass | `parseBankCsv` returned `ok` without mapping; detected `Spotify Duo` (`$179.88/yr`) and ignored one-off `Trader Joes`. |
 | Case 2 (Credit-card positive-charge CSV with hyphenated payments) | pass | `parseBankCsv` returned `ok`; ignored `PAYMENT - THANK YOU`, `ONLINE PAYMENT`, `AUTOPAY PAYMENT - THANK YOU`, and `MERCHANT REFUND`; detected `StreamBox Plus` (`$144.00/yr`). |

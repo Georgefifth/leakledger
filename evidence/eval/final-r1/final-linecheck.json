@@ -1,0 +1,87 @@
+{
+  "lineHeights1280": {
+    "lastPhraseYs": [
+      {
+        "text": "Last 2026-11-03",
+        "ys": [
+          804
+        ]
+      },
+      {
+        "text": "Last 2026-11-07",
+        "ys": [
+          911
+        ]
+      },
+      {
+        "text": "Last 2026-11-21",
+        "ys": [
+          1017
+        ]
+      },
+      {
+        "text": "Last 2026-11-12",
+        "ys": [
+          1124
+        ]
+      },
+      {
+        "text": "Last 2026-11-15",
+        "ys": [
+          1230
+        ]
+      },
+      {
+        "text": "Last 2026-11-10",
+        "ys": [
+          1337
+        ]
+      },
+      {
+        "text": "Last 2026-11-26",
+        "ys": [
+          1443
+        ]
+      },
+      {
+        "text": "Last 2026-11-25",
+        "ys": [
+          1550
+        ]
+      },
+      {
+        "text": "Last 2026-11-18",
+        "ys": [
+          1656
+        ]
+      }
+    ],
+    "noWrapYs": [
+      {
+        "text": "(Sep 3)",
+        "ys": [
+          781
+        ]
+      },
+      {
+        "text": "(Oct 3)",
+        "ys": [
+          802
+        ]
+      },
+      {
+        "text": "(Sep 7)",
+        "ys": [
+          888
+        ]
+      },
+      {
+        "text": "(Oct 7)",
+        "ys": [
+          909
+        ]
+      }
+    ]
+  },
+  "csvBody": "Merchant,Billing Cycle,Latest Amount,Annualized Cost,Price Hike Delta,Marked To Cancel\nAcme Pro,Monthly,\"$1,500.00\",\"$18,000.00\",+$300.00/mo,No\n"
+}

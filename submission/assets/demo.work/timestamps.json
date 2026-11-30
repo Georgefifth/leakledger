@@ -1,0 +1,109 @@
+[
+  {
+    "idx": 0,
+    "name": "live_audit",
+    "isCard": false,
+    "url": "https://creators-ai-winter-challenge.vercel.app",
+    "file": "/home/yap/Test/creators-ai-winter-challenge/submission/assets/demo.work/raw/scene-00.webm",
+    "wallMs": 14761,
+    "trimStart": 0.4,
+    "focus": [
+      {
+        "t": 2.76,
+        "x": 1256,
+        "y": 129
+      },
+      {
+        "t": 4.81,
+        "x": 964,
+        "y": 500
+      },
+      {
+        "t": 8.57,
+        "x": 1251,
+        "y": 785
+      },
+      {
+        "t": 12.33,
+        "x": 1250,
+        "y": 785
+      }
+    ],
+    "sfx": [
+      {
+        "type": "click",
+        "t": 2.67
+      },
+      {
+        "type": "whoosh",
+        "t": 3.35
+      },
+      {
+        "type": "click",
+        "t": 8.52
+      },
+      {
+        "type": "click",
+        "t": 12.29
+      }
+    ]
+  },
+  {
+    "idx": 1,
+    "name": "live_cancel_export",
+    "isCard": false,
+    "url": "https://creators-ai-winter-challenge.vercel.app",
+    "file": "/home/yap/Test/creators-ai-winter-challenge/submission/assets/demo.work/raw/scene-01.webm",
+    "wallMs": 12623,
+    "trimStart": 0.17,
+    "focus": [
+      {
+        "t": 0.69,
+        "x": 1256,
+        "y": 129
+      },
+      {
+        "t": 2.93,
+        "x": 896,
+        "y": 616
+      },
+      {
+        "t": 5.66,
+        "x": 1389,
+        "y": 796
+      },
+      {
+        "t": 7.79,
+        "x": 1367,
+        "y": 889
+      },
+      {
+        "t": 9.87,
+        "x": 964,
+        "y": 510
+      }
+    ],
+    "sfx": [
+      {
+        "type": "click",
+        "t": 0.63
+      },
+      {
+        "type": "click",
+        "t": 2.89
+      },
+      {
+        "type": "click",
+        "t": 5.62
+      },
+      {
+        "type": "click",
+        "t": 7.75
+      },
+      {
+        "type": "whoosh",
+        "t": 8.4
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420">
+  <rect width="960" height="420" fill="#F2F2F0"/>
+  <rect x="24" y="24" width="912" height="372" rx="8" fill="#FFFFFF" stroke="#D4D4D0" stroke-width="2"/>
+  <text x="52" y="64" font-family="sans-serif" font-size="18" font-weight="700" fill="#0B0B0B">LeakLedger · 100% Browser-Local Audit Pipeline (0 Bytes Uploaded)</text>
+  <line x1="52" y1="82" x2="908" y2="82" stroke="#D4D4D0" stroke-width="1.5"/>
+
+  <rect x="52" y="120" width="185" height="120" rx="6" fill="#F2F2F0" stroke="#0B0B0B" stroke-width="1.5"/>
+  <text x="70" y="156" font-family="sans-serif" font-size="16" font-weight="700" fill="#0B0B0B">1. Bank CSV</text>
+  <text x="70" y="182" font-family="sans-serif" font-size="13" fill="#4E4E4A">Comma / semicolon</text>
+  <text x="70" y="202" font-family="sans-serif" font-size="13" fill="#4E4E4A">Auto or manual map</text>
+
+  <line x1="237" y1="180" x2="275" y2="180" stroke="#0B0B0B" stroke-width="2"/>
+  <polygon points="275,174 287,180 275,186" fill="#0B0B0B"/>
+
+  <rect x="287" y="120" width="195" height="120" rx="6" fill="#F2F2F0" stroke="#0B0B0B" stroke-width="1.5"/>
+  <text x="305" y="156" font-family="sans-serif" font-size="16" font-weight="700" fill="#0B0B0B">2. Normalizer</text>
+  <text x="305" y="182" font-family="sans-serif" font-size="13" fill="#4E4E4A">Strips STRIPE*, IDs</text>
+  <text x="305" y="202" font-family="sans-serif" font-size="13" fill="#4E4E4A">Groups raw charges</text>
+
+  <line x1="482" y1="180" x2="520" y2="180" stroke="#0B0B0B" stroke-width="2"/>
+  <polygon points="520,174 532,180 520,186" fill="#0B0B0B"/>
+
+  <rect x="532" y="120" width="195" height="120" rx="6" fill="#FDF1EF" stroke="#C92A15" stroke-width="2"/>
+  <text x="550" y="156" font-family="sans-serif" font-size="16" font-weight="700" fill="#C92A15">3. Hike Detector</text>
+  <text x="550" y="182" font-family="sans-serif" font-size="13" fill="#0B0B0B">Weekly / Monthly / Qtr</text>
+  <text x="550" y="202" font-family="sans-serif" font-size="13" fill="#0B0B0B">Flags +$3 / +$5 creep</text>
+
+  <line x1="727" y1="180" x2="765" y2="180" stroke="#00875A" stroke-width="2"/>
+  <polygon points="765,174 777,180 765,186" fill="#00875A"/>
+
+  <rect x="777" y="120" width="131" height="120" rx="6" fill="#EBF7F2" stroke="#00875A" stroke-width="2"/>
+  <text x="793" y="156" font-family="sans-serif" font-size="16" font-weight="700" fill="#00875A">4. Export</text>
+  <text x="793" y="182" font-family="sans-serif" font-size="13" fill="#0B0B0B">Savings sim</text>
+  <text x="793" y="202" font-family="sans-serif" font-size="13" fill="#0B0B0B">.txt &amp; .csv</text>
+
+  <rect x="52" y="276" width="856" height="84" rx="6" fill="#F2F2F0"/>
+  <text x="74" y="312" font-family="sans-serif" font-size="15" font-weight="700" fill="#0B0B0B">Privacy Guarantee: Zero servers, zero bank logins, zero external APIs.</text>
+  <text x="74" y="338" font-family="sans-serif" font-size="14" fill="#4E4E4A">Verified with 8 Vitest unit tests, 5 real-input bank CSV fixtures, and Playwright stranger test.</text>
+</svg>

@@ -1,0 +1,51 @@
+{
+  "consoleErrors": [],
+  "pageErrors": [],
+  "badRequests": [],
+  "offlineIsolated": {
+    "rows": 9,
+    "spend": "Annual Recurring Spend\n$1,835.40/yr\nAcross 9 detected subscriptions"
+  },
+  "huge6000Isolated": {
+    "bytes": 213718,
+    "sawScanning": true,
+    "elapsedMs": 111,
+    "rows": 0,
+    "auditText": "Audited huge-6000.csv (6000 transactions)\nAnnual Recurring Spend\n$0.00/yr\nAcross 0 detected subscriptions\nSilent Price Hikes Found\n0\nNo price increases detected\nProjected Annual Savings\n$0.00/yr\n0 marked to cancel\n0 recurring subscriptions detected\n\nWe scanned 6000 transactions in huge-6000.csv and found only one-off purchases ($0.00/yr in recurring spend). Try a multi-month CSV or load the sample statement.\n\nTry Sample Statement"
+  },
+  "tabDelimited": "Audited tab-delimited.tsv (3 transactions)\nAnnual Recurring Spend\n$275.88/yr\nAcross 1 detected subscriptions\nSilent Price Hikes Found\n1\nMerchants charging more than before\nProjected Annual Savings\n$0.00/yr\n0 marked to cancel\nDetected subscriptions (1)\nAll (1)\nPrice hikes only (1)\nDownload summary CSV\nDownload cancellation checklist\nMark at least one subscription to download your checklist.\nTab Stream\n3 charges · Last 2026-10-01\nMonthly\n$22.99/mo\n$275.88/yr\n+$3.00/mo ↑\n$19.99 (Sep 1) → $22.99 (Oct 1)\nShow charges\nMark to cancel",
+  "euCommaDecimal": "Audited eu-decimal.csv (3 transactions)\nAnnual Recurring Spend\n$17,988.00/yr\nAcross 1 detected subscriptions\nSilent Price Hikes Found\n0\nNo price increases detected\nProjected Annual Savings\n$0.00/yr\n0 marked to cancel\nDetected subscriptions (1)\nAll (1)\nPrice hikes only (0)\nDownload summary CSV\nDownload cancellation checklist\nMark at least one subscription to download your checklist.\nEu Cloud\n3 charges · Last 2026-10-01\nMonthly\n$1,499.00/mo\n$17,988.00/yr\nNo price change\nShow charges\nMark to cancel",
+  "mapperKeyboard": {
+    "mapperFocus": [
+      {
+        "tag": "SELECT",
+        "id": "map-date",
+        "text": "Posted\nMemo\nTotal",
+        "outline": "2px"
+      },
+      {
+        "tag": "SELECT",
+        "id": "map-desc",
+        "text": "Posted\nMemo\nTotal",
+        "outline": "2px"
+      },
+      {
+        "tag": "SELECT",
+        "id": "map-amount",
+        "text": "Posted\nMemo\nTotal",
+        "outline": "2px"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Run audit with these columns",
+        "outline": "2px"
+      }
+    ],
+    "worked": 1
+  },
+  "mobile390States": {
+    "mapper390Overflow": false,
+    "error390Overflow": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "ok",
+  "commit": "35a793070d38d46403ad337d60102d06ba441c8b",
+  "source": "https://github.com/Georgefifth/leakledger",
+  "steps": [
+    "install: ok",
+    "build: ok",
+    "start: ok (http://localhost:5173 answers 200)",
+    "probe: ok"
+  ],
+  "at": "2026-11-30T17:58:33+00:00"
+}

@@ -1,0 +1,2168 @@
+{
+  "url": "https://creators-ai-winter-challenge.vercel.app",
+  "at": "2026-11-30T18:03:23.191Z",
+  "checks": {
+    "landing1280": {
+      "btnRect": {
+        "x": 709.765625,
+        "y": 107,
+        "width": 430.234375,
+        "height": 50,
+        "top": 107,
+        "right": 1140,
+        "bottom": 157,
+        "left": 709.765625
+      },
+      "btnBg": "rgb(0, 135, 90)",
+      "pitch": "Find forgotten subscriptions and silent price hikes in your bank CSV—without sharing your bank login.",
+      "privacy": "Processed in your browser — 0 bytes uploaded",
+      "hasFilter": false,
+      "hasLedger": false
+    },
+    "sampleAudit1280": {
+      "rowCount": 9,
+      "badgeText": "Example statement (64 sample transactions)",
+      "badgeStyles": {
+        "bg": "rgb(230, 230, 226)",
+        "border": "0px none rgb(11, 11, 11)",
+        "borderRadius": "4px"
+      },
+      "checklistDisabled": true,
+      "checklistRect": {
+        "x": 478,
+        "y": 654.984375,
+        "width": 268,
+        "height": 44,
+        "top": 654.984375,
+        "right": 746,
+        "bottom": 698.984375,
+        "left": 478
+      },
+      "summaryRect": {
+        "x": 140,
+        "y": 654.984375,
+        "width": 213,
+        "height": 44,
+        "top": 654.984375,
+        "right": 353,
+        "bottom": 698.984375,
+        "left": 140
+      },
+      "hintText": "Mark at least one subscription to download your checklist.",
+      "hintRect": {
+        "x": 363,
+        "y": 702.984375,
+        "width": 383,
+        "height": 21,
+        "top": 702.984375,
+        "right": 746,
+        "bottom": 723.984375,
+        "left": 363
+      },
+      "metrics": [
+        {
+          "label": "Annual Recurring Spend",
+          "value": "$1,835.40/yr",
+          "color": "rgb(11, 11, 11)",
+          "fontSize": "48px"
+        },
+        {
+          "label": "Silent Price Hikes Found",
+          "value": "2",
+          "color": "rgb(201, 42, 21)",
+          "fontSize": "48px"
+        },
+        {
+          "label": "Projected Annual Savings",
+          "value": "$0.00/yr",
+          "color": "rgb(11, 11, 11)",
+          "fontSize": "48px"
+        }
+      ],
+      "rows": [
+        {
+          "merchant": "StreamBox Plus",
+          "sub": "4 charges · Last 2026-11-03",
+          "cycle": "Monthly",
+          "price": "$17.99/mo",
+          "hikeBadge": "+$3.00/mo ↑",
+          "hikeBadgeColor": "rgb(201, 42, 21)",
+          "hikeDetail": "$14.99 (Sep 3) → $17.99 (Oct 3)"
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "sub": "4 charges · Last 2026-11-07",
+          "cycle": "Monthly",
+          "price": "$15.00/mo",
+          "hikeBadge": "+$5.00/mo ↑",
+          "hikeBadgeColor": "rgb(201, 42, 21)",
+          "hikeDetail": "$10.00 (Sep 7) → $15.00 (Oct 7)"
+        },
+        {
+          "merchant": "GymPass Metro",
+          "sub": "4 charges · Last 2026-11-21",
+          "cycle": "Monthly",
+          "price": "$34.99/mo",
+          "hikeBadge": null,
+          "hikeBadgeColor": null,
+          "hikeDetail": null
+        },
+        {
+          "merchant": "Adobe Creative",
+          "sub": "4 charges · Last 2026-11-12",
+          "cycle": "Monthly",
+          "price": "$22.99/mo",
+          "hikeBadge": null,
+          "hikeBadgeColor": null,
+          "hikeDetail": null
+        },
+        {
+          "merchant": "Figma Starter",
+          "sub": "4 charges · Last 2026-11-15",
+          "cycle": "Monthly",
+          "price": "$15.00/mo",
+          "hikeBadge": null,
+          "hikeBadgeColor": null,
+          "hikeDetail": null
+        },
+        {
+          "merchant": "Spotify Duo",
+          "sub": "4 charges · Last 2026-11-10",
+          "cycle": "Monthly",
+          "price": "$14.99/mo",
+          "hikeBadge": null,
+          "hikeBadgeColor": null,
+          "hikeDetail": null
+        },
+        {
+          "merchant": "Notion Plus",
+          "sub": "2 charges · Last 2026-11-26",
+          "cycle": "Quarterly",
+          "price": "$36.00/qtr",
+          "hikeBadge": null,
+          "hikeBadgeColor": null,
+          "hikeDetail": null
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "sub": "4 charges · Last 2026-11-25",
+          "cycle": "Monthly",
+          "price": "$10.00/mo",
+          "hikeBadge": null,
+          "hikeBadgeColor": null,
+          "hikeDetail": null
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "sub": "4 charges · Last 2026-11-18",
+          "cycle": "Monthly",
+          "price": "$9.99/mo",
+          "hikeBadge": null,
+          "hikeBadgeColor": null,
+          "hikeDetail": null
+        }
+      ]
+    },
+    "dom1280": {
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "totalChars": 1662,
+      "small12Share": 0,
+      "small14Share": 0,
+      "lowContrastShare": 0,
+      "worstContrast": [],
+      "leakedTokens": [],
+      "jargonFound": [],
+      "smallButtons": [],
+      "buttons": [
+        {
+          "tag": "BUTTON",
+          "text": "Try Sample Statement",
+          "width": 430.2,
+          "height": 50
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All (9)",
+          "width": 69,
+          "height": 44
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Price hikes only (2)",
+          "width": 155,
+          "height": 44
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Download summary CSV",
+          "width": 213,
+          "height": 44
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Download cancellation checklist",
+          "width": 268,
+          "height": 44
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Show charges",
+          "width": 117.6,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mark to cancel",
+          "width": 126.4,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Show charges",
+          "width": 117.6,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mark to cancel",
+          "width": 126.4,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Show charges",
+          "width": 117.6,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mark to cancel",
+          "width": 126.4,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Show charges",
+          "width": 117.6,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mark to cancel",
+          "width": 126.4,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Show charges",
+          "width": 117.6,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mark to cancel",
+          "width": 126.4,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Show charges",
+          "width": 117.6,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mark to cancel",
+          "width": 126.4,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Show charges",
+          "width": 117.6,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mark to cancel",
+          "width": 126.4,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Show charges",
+          "width": 117.6,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mark to cancel",
+          "width": 126.4,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Show charges",
+          "width": 117.6,
+          "height": 54
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mark to cancel",
+          "width": 126.4,
+          "height": 54
+        }
+      ]
+    },
+    "rawChargesToggle": {
+      "expandedData": {
+        "ariaExpanded": "true",
+        "text": "Hide charges",
+        "items": [
+          "2026-08-03 STREAMBOX*PLUS 882 $14.99",
+          "2026-09-03 STREAMBOX*PLUS 882 $14.99",
+          "2026-10-03 STREAMBOX*PLUS 901 $17.99",
+          "2026-11-03 STREAMBOX*PLUS 901 $17.99"
+        ]
+      },
+      "collapsedAria": "false"
+    },
+    "filterAndExports": {
+      "savingsAfterNotion": "Projected Annual Savings\n$144.00/yr\n1 marked to cancel",
+      "filteredRowsCount": 2,
+      "filteredNames": [
+        "StreamBox Plus",
+        "CloudNote Pro"
+      ],
+      "savingsWhileFiltered": "Projected Annual Savings\n$144.00/yr\n1 marked to cancel",
+      "spendWhileFiltered": "Annual Recurring Spend\n$1,835.40/yr\nAcross 9 detected subscriptions",
+      "savingsAfterBoth": "Projected Annual Savings\n$359.88/yr\n2 marked to cancel",
+      "restoredCount": 9,
+      "savingsReset": "Projected Annual Savings\n$0.00/yr\n0 marked to cancel",
+      "csvLines": [
+        "Merchant,Billing Cycle,Latest Amount,Annualized Cost,Price Hike Delta,Marked To Cancel",
+        "StreamBox Plus,Monthly,$17.99,$215.88,+$3.00/mo,Yes",
+        "CloudNote Pro,Monthly,$15.00,$180.00,+$5.00/mo,No",
+        "GymPass Metro,Monthly,$34.99,$419.88,None,No",
+        "Adobe Creative,Monthly,$22.99,$275.88,None,No",
+        "Figma Starter,Monthly,$15.00,$180.00,None,No",
+        "Spotify Duo,Monthly,$14.99,$179.88,None,No",
+        "Notion Plus,Quarterly,$36.00,$144.00,None,Yes",
+        "GitHub Copilot,Monthly,$10.00,$120.00,None,No",
+        "iCloud+ 2TB,Monthly,$9.99,$119.88,None,No"
+      ],
+      "txtLines": [
+        "LEAKLEDGER — SUBSCRIPTION CANCELLATION CHECKLIST",
+        "Generated: 2026-11-30",
+        "Subscriptions marked to cancel: 2",
+        "Projected annual savings: $359.88/yr",
+        "",
+        "Action Items:",
+        "[ ] StreamBox Plus — $17.99 (Monthly, $215.88/yr) [Price increased +$3.00 from $14.99]",
+        "[ ] Notion Plus — $36.00 (Quarterly, $144.00/yr)"
+      ],
+      "outboundAfterLoad": [
+        {
+          "url": "https://creators-ai-winter-challenge.vercel.app/",
+          "method": "GET"
+        },
+        {
+          "url": "https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap",
+          "method": "GET"
+        },
+        {
+          "url": "https://creators-ai-winter-challenge.vercel.app/assets/index-DDWJOuU6.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://creators-ai-winter-challenge.vercel.app/assets/index-CrWxrqrp.css",
+          "method": "GET"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+          "method": "GET"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2",
+          "method": "GET"
+        }
+      ]
+    }
+  },
+  "p2Polish": {
+    "sample1280Geometry": {
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflowX": false,
+      "collisions": [],
+      "priceOverflows": [
+        {
+          "merchant": "StreamBox Plus",
+          "text": "$17.99/mo",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "text": "$15.00/mo",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "GymPass Metro",
+          "text": "$34.99/mo",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Adobe Creative",
+          "text": "$22.99/mo",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Figma Starter",
+          "text": "$15.00/mo",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Spotify Duo",
+          "text": "$14.99/mo",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Notion Plus",
+          "text": "$36.00/qtr",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "text": "$10.00/mo",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "text": "$9.99/mo",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        }
+      ],
+      "subWrapInfo": [
+        {
+          "merchant": "StreamBox Plus",
+          "subText": "4 charges · Last 2026-11-03",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "subText": "4 charges · Last 2026-11-07",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "GymPass Metro",
+          "subText": "4 charges · Last 2026-11-21",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Adobe Creative",
+          "subText": "4 charges · Last 2026-11-12",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Figma Starter",
+          "subText": "4 charges · Last 2026-11-15",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Spotify Duo",
+          "subText": "4 charges · Last 2026-11-10",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Notion Plus",
+          "subText": "2 charges · Last 2026-11-26",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "subText": "4 charges · Last 2026-11-25",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "subText": "4 charges · Last 2026-11-18",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        }
+      ],
+      "hikeWrapInfo": [
+        {
+          "merchant": "StreamBox Plus",
+          "text": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+          "totalRects": 17,
+          "height": 42,
+          "noWraps": [
+            {
+              "text": "(Sep 3)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 3)",
+              "rects": 3
+            }
+          ]
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "text": "$10.00 (Sep 7) → $15.00 (Oct 7)",
+          "totalRects": 17,
+          "height": 42,
+          "noWraps": [
+            {
+              "text": "(Sep 7)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 7)",
+              "rects": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "edgeProbes": {
+    "refreshReset": {
+      "afterReloadEmpty": true
+    },
+    "emptyFile": {
+      "emptyErr": "Could not read this file\n\nThis file is empty (0 bytes). Upload a bank CSV with Date, Description, and Amount columns, or try the sample statement.\n\nTry Sample Statement",
+      "emptyRows": 0,
+      "recoveredRows": 9
+    },
+    "headerOnly": {
+      "headerOnlyErr": "Could not read this file\n\nThis CSV has column headers but zero transaction rows. Export at least 2 months of transactions or try the sample statement.\n\nTry Sample Statement"
+    },
+    "malformedFiles": {
+      "proseErr": "Could not read this file\n\nThis file does not contain recognizable transaction dates and dollar amounts. Your data stayed in your browser.\n\nTry Sample Statement",
+      "twoColErr": "Could not read this file\n\nThis file does not look like a CSV table (at least Date, Description, and Amount columns are needed). Your data stayed in your browser.\n\nTry Sample Statement",
+      "binaryErr": "Could not read this file\n\nThis file does not look like a CSV table (at least Date, Description, and Amount columns are needed). Your data stayed in your browser.\n\nTry Sample Statement"
+    },
+    "zeroSubs": {
+      "zeroSubText": "Audited one-offs.csv (5 transactions)\nAnnual Recurring Spend\n$0.00/yr\nAcross 0 detected subscriptions\nSilent Price Hikes Found\n0\nNo price increases detected\nProjected Annual Savings\n$0.00/yr\n0 marked to cancel\n0 recurring subscriptions detected\n\nWe scanned 5 transactions in one-offs.csv and found only one-off purchases ($0.00/yr in recurring spend). Try a multi-month CSV or load the sample statement.\n\nTry Sample Statement",
+      "zeroSubToolbarCount": 0
+    },
+    "hyphenCC": {
+      "hyphenCC": "Audited cc-hyphen.csv (3 transactions)\nAnnual Recurring Spend\n$144.00/yr\nAcross 1 detected subscriptions\nSilent Price Hikes Found\n0\nNo price increases detected\nProjected Annual Savings\n$0.00/yr\n0 marked to cancel\nDetected subscriptions (1)\nAll (1)\nPrice hikes only (0)\nDownload summary CSV\nDownload cancellation checklist\nMark at least one subscription to download your checklist.\nWidget Cloud\n3 charges · Last 2026-10-15\nMonthly\n$12.00/mo\n$144.00/yr\nNo price change\nShow charges\nMark to cancel"
+    },
+    "zeroHikeReset": {
+      "allPressed": "true",
+      "hikeDisabled": true,
+      "hikeText": "Price hikes only (0)",
+      "rowCount": 2
+    },
+    "columnMapper": {
+      "dupError": "Please choose three different columns for Date, Description, and Amount.",
+      "invalidColError": "Those columns did not produce valid dates and dollar amounts. Check your Date and Amount selections.",
+      "mappedAuditText": "Audited non-standard.csv (3 transactions)\nAnnual Recurring Spend\n$288.00/yr\nAcross 1 detected subscriptions\nSilent Price Hikes Found\n1\nMerchants charging more than before\nProjected Annual Savings\n$0.00/yr\n0 marked to cancel\nDetected subscriptions (1)\nAll (1)\nPrice hikes only (1)\nDownload summary CSV\nDownload cancellation checklist\nMark at least one subscription to download your checklist.\nMy Workspace Pro\n3 charges · Last 2026-10-03\nMonthly\n$24.00/mo\n$288.00/yr\n+$5.00/mo ↑\n$19.00 (Sep 3) → $24.00 (Oct 3)\nShow charges\nMark to cancel",
+      "mapperVisibleAfter": 0
+    },
+    "hostile": {
+      "xssFired": false,
+      "overflowX": false,
+      "merchantText": "Img Src X Onerror Window Xssfired True Cmd Calc A0 Ultra Long Merchant Name That Stretches For Over One Hundred Characters Without Spaces Xyz",
+      "exportedCsv": "Merchant,Billing Cycle,Latest Amount,Annualized Cost,Price Hike Delta,Marked To Cancel\nImg Src X Onerror Window Xssfired True Cmd Calc A0 Ultra Long Merchant Name That Stretches For Over One Hundred Characters Without Spaces Xyz,Monthly,$30.00,$360.00,+$5.00/mo,No\n"
+    },
+    "huge6000": {
+      "hugeElapsedMs": 24,
+      "summarySnippet": "Audited hostile.csv (3 transactions)\nAnnual Recurring Spend\n$360.00/yr\nAcross 1 detected subscriptions\nSilent Price Hikes Found\n1\nMerchants charging more than before\nProjected Annual Savings\n$0.00/yr\n0 marked to cancel\nDetected subscriptions (1)\nAll (1)\nPrice "
+    },
+    "offlineSample": {
+      "offlineRowCount": 0
+    },
+    "semicolonAndParen": {
+      "semicolonAudit": "Audited semicolon.csv (3 transactions)\nAnnual Recurring Spend\n$299.88/yr\nAcross 1 detected subscriptions\nSilent Price Hikes Found\n1\nMerchants charging more than before\nProjected Annual Savings\n$0.00/yr\n0 marked to cancel\nDetected subscriptions (1)\nAll (1)\nPrice hikes only (1)\nDownload summary CSV\nDownload cancellation checklist\nMark at least one subscription to download your checklist.\nCloud Media\n3 charges · Last 2026-10-01\nMonthly\n$24.99/mo\n$299.88/yr\n+$5.00/mo ↑\n$19.99 (Sep 1) → $24.99 (Oct 1)\nShow charges\nMark to cancel"
+    },
+    "stepDrop": {
+      "stepDropAudit": "Audited step-drop.csv (3 transactions)\nAnnual Recurring Spend\n$144.00/yr\nAcross 1 detected subscriptions\nSilent Price Hikes Found\n1\nMerchants charging more than before\nProjected Annual Savings\n$0.00/yr\n0 marked to cancel\nDetected subscriptions (1)\nAll (1)\nPrice hikes only (1)\nDownload summary CSV\nDownload cancellation checklist\nMark at least one subscription to download your checklist.\nStep Service\n3 charges · Last 2026-10-01\nMonthly\n$12.00/mo\n$144.00/yr\n+$2.00/mo ↑\n$10.00 (Aug 1) → $12.00 (Sep 1)\nShow charges\nMark to cancel"
+    },
+    "slugCollision": {
+      "slugCollisionRows": [
+        "Alpha+b",
+        "Alpha B"
+      ],
+      "slugMarkedCount": 2
+    },
+    "backButton": {
+      "backButtonOk": true
+    },
+    "slowNetwork": {
+      "slowLoadMs": 793,
+      "slowSampleRows": 9
+    }
+  },
+  "keyboard": {
+    "focus1": {
+      "text": "Try Sample Statement",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px"
+    },
+    "focusSequence": [
+      {
+        "tag": "INPUT",
+        "id": "csv-upload",
+        "text": "Upload bank CSV",
+        "outlineWidth": "2px",
+        "outlineStyle": "solid"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "All (9)",
+        "outlineWidth": "2px",
+        "outlineStyle": "solid"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Price hikes only (2)",
+        "outlineWidth": "2px",
+        "outlineStyle": "solid"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Download summary CSV",
+        "outlineWidth": "2px",
+        "outlineStyle": "solid"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Show charges",
+        "outlineWidth": "2px",
+        "outlineStyle": "solid"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Mark to cancel",
+        "outlineWidth": "2px",
+        "outlineStyle": "solid"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Show charges",
+        "outlineWidth": "2px",
+        "outlineStyle": "solid"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Mark to cancel",
+        "outlineWidth": "2px",
+        "outlineStyle": "solid"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Show charges",
+        "outlineWidth": "2px",
+        "outlineStyle": "solid"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Mark to cancel",
+        "outlineWidth": "2px",
+        "outlineStyle": "solid"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Show charges",
+        "outlineWidth": "2px",
+        "outlineStyle": "solid"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Mark to cancel",
+        "outlineWidth": "2px",
+        "outlineStyle": "solid"
+      }
+    ],
+    "kbdSavings": "Projected Annual Savings\n$1,091.64/yr\n4 marked to cancel"
+  },
+  "viewports": {
+    "w1440": {
+      "sampleOverflowX": false,
+      "sampleScrollWidth": 1440,
+      "sampleCollisions": [],
+      "sampleSubWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "subText": "4 charges · Last 2026-11-03",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "subText": "4 charges · Last 2026-11-07",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "GymPass Metro",
+          "subText": "4 charges · Last 2026-11-21",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Adobe Creative",
+          "subText": "4 charges · Last 2026-11-12",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Figma Starter",
+          "subText": "4 charges · Last 2026-11-15",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Spotify Duo",
+          "subText": "4 charges · Last 2026-11-10",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Notion Plus",
+          "subText": "2 charges · Last 2026-11-26",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "subText": "4 charges · Last 2026-11-25",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "subText": "4 charges · Last 2026-11-18",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        }
+      ],
+      "sampleHikeWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "text": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+          "totalRects": 17,
+          "height": 42,
+          "noWraps": [
+            {
+              "text": "(Sep 3)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 3)",
+              "rects": 3
+            }
+          ]
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "text": "$10.00 (Sep 7) → $15.00 (Oct 7)",
+          "totalRects": 17,
+          "height": 42,
+          "noWraps": [
+            {
+              "text": "(Sep 7)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 7)",
+              "rects": 3
+            }
+          ]
+        }
+      ],
+      "afterMarkSubWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "subText": "4 charges · Last 2026-11-03",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "subText": "4 charges · Last 2026-11-07",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "GymPass Metro",
+          "subText": "4 charges · Last 2026-11-21",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Adobe Creative",
+          "subText": "4 charges · Last 2026-11-12",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Figma Starter",
+          "subText": "4 charges · Last 2026-11-15",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Spotify Duo",
+          "subText": "4 charges · Last 2026-11-10",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Notion Plus",
+          "subText": "2 charges · Last 2026-11-26",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "subText": "4 charges · Last 2026-11-25",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "subText": "4 charges · Last 2026-11-18",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        }
+      ],
+      "fourDigitOverflowX": false,
+      "fourDigitScrollWidth": 1440,
+      "fourDigitCollisions": [],
+      "fourDigitPriceOverflows": [
+        {
+          "merchant": "Cloud Enterprise Suite",
+          "text": "$1,500.00/mo",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Weekly Cleaner Pro",
+          "text": "$175.00/wk",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Design Infra Quarterly",
+          "text": "$1,500.00/qtr",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Annual Domain",
+          "text": "$1,500.00/yr",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        }
+      ]
+    },
+    "w1280": {
+      "sampleOverflowX": false,
+      "sampleScrollWidth": 1280,
+      "sampleCollisions": [],
+      "sampleSubWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "subText": "4 charges · Last 2026-11-03",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "subText": "4 charges · Last 2026-11-07",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "GymPass Metro",
+          "subText": "4 charges · Last 2026-11-21",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Adobe Creative",
+          "subText": "4 charges · Last 2026-11-12",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Figma Starter",
+          "subText": "4 charges · Last 2026-11-15",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Spotify Duo",
+          "subText": "4 charges · Last 2026-11-10",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Notion Plus",
+          "subText": "2 charges · Last 2026-11-26",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "subText": "4 charges · Last 2026-11-25",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "subText": "4 charges · Last 2026-11-18",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        }
+      ],
+      "sampleHikeWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "text": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+          "totalRects": 17,
+          "height": 42,
+          "noWraps": [
+            {
+              "text": "(Sep 3)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 3)",
+              "rects": 3
+            }
+          ]
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "text": "$10.00 (Sep 7) → $15.00 (Oct 7)",
+          "totalRects": 17,
+          "height": 42,
+          "noWraps": [
+            {
+              "text": "(Sep 7)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 7)",
+              "rects": 3
+            }
+          ]
+        }
+      ],
+      "afterMarkSubWraps": null,
+      "fourDigitOverflowX": false,
+      "fourDigitScrollWidth": 1280,
+      "fourDigitCollisions": [],
+      "fourDigitPriceOverflows": [
+        {
+          "merchant": "Cloud Enterprise Suite",
+          "text": "$1,500.00/mo",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Weekly Cleaner Pro",
+          "text": "$175.00/wk",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Design Infra Quarterly",
+          "text": "$1,500.00/qtr",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Annual Domain",
+          "text": "$1,500.00/yr",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        }
+      ]
+    },
+    "w1031": {
+      "sampleOverflowX": false,
+      "sampleScrollWidth": 1031,
+      "sampleCollisions": [],
+      "sampleSubWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "subText": "4 charges · Last 2026-11-03",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "subText": "4 charges · Last 2026-11-07",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "GymPass Metro",
+          "subText": "4 charges · Last 2026-11-21",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Adobe Creative",
+          "subText": "4 charges · Last 2026-11-12",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Figma Starter",
+          "subText": "4 charges · Last 2026-11-15",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Spotify Duo",
+          "subText": "4 charges · Last 2026-11-10",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "Notion Plus",
+          "subText": "2 charges · Last 2026-11-26",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "subText": "4 charges · Last 2026-11-25",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "subText": "4 charges · Last 2026-11-18",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 6,
+          "subHeight": 42
+        }
+      ],
+      "sampleHikeWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "text": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+          "totalRects": 17,
+          "height": 42,
+          "noWraps": [
+            {
+              "text": "(Sep 3)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 3)",
+              "rects": 3
+            }
+          ]
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "text": "$10.00 (Sep 7) → $15.00 (Oct 7)",
+          "totalRects": 17,
+          "height": 42,
+          "noWraps": [
+            {
+              "text": "(Sep 7)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 7)",
+              "rects": 3
+            }
+          ]
+        }
+      ],
+      "afterMarkSubWraps": null,
+      "fourDigitOverflowX": false,
+      "fourDigitScrollWidth": 1031,
+      "fourDigitCollisions": [],
+      "fourDigitPriceOverflows": [
+        {
+          "merchant": "Cloud Enterprise Suite",
+          "text": "$1,500.00/mo",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Weekly Cleaner Pro",
+          "text": "$175.00/wk",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Design Infra Quarterly",
+          "text": "$1,500.00/qtr",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Annual Domain",
+          "text": "$1,500.00/yr",
+          "clientWidth": 134,
+          "scrollWidth": 134,
+          "overflowsOwnBox": false
+        }
+      ]
+    },
+    "w1020": {
+      "sampleOverflowX": false,
+      "sampleScrollWidth": 1020,
+      "sampleCollisions": [],
+      "sampleSubWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "subText": "4 charges · Last 2026-11-03",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "subText": "4 charges · Last 2026-11-07",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GymPass Metro",
+          "subText": "4 charges · Last 2026-11-21",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Adobe Creative",
+          "subText": "4 charges · Last 2026-11-12",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Figma Starter",
+          "subText": "4 charges · Last 2026-11-15",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Spotify Duo",
+          "subText": "4 charges · Last 2026-11-10",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Notion Plus",
+          "subText": "2 charges · Last 2026-11-26",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "subText": "4 charges · Last 2026-11-25",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "subText": "4 charges · Last 2026-11-18",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        }
+      ],
+      "sampleHikeWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "text": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+          "totalRects": 18,
+          "height": 21,
+          "noWraps": [
+            {
+              "text": "(Sep 3)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 3)",
+              "rects": 3
+            }
+          ]
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "text": "$10.00 (Sep 7) → $15.00 (Oct 7)",
+          "totalRects": 18,
+          "height": 21,
+          "noWraps": [
+            {
+              "text": "(Sep 7)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 7)",
+              "rects": 3
+            }
+          ]
+        }
+      ],
+      "afterMarkSubWraps": null,
+      "fourDigitOverflowX": false,
+      "fourDigitScrollWidth": 1020,
+      "fourDigitCollisions": [],
+      "fourDigitPriceOverflows": [
+        {
+          "merchant": "Cloud Enterprise Suite",
+          "text": "$1,500.00/mo",
+          "clientWidth": 940,
+          "scrollWidth": 940,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Weekly Cleaner Pro",
+          "text": "$175.00/wk",
+          "clientWidth": 940,
+          "scrollWidth": 940,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Design Infra Quarterly",
+          "text": "$1,500.00/qtr",
+          "clientWidth": 940,
+          "scrollWidth": 940,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Annual Domain",
+          "text": "$1,500.00/yr",
+          "clientWidth": 940,
+          "scrollWidth": 940,
+          "overflowsOwnBox": false
+        }
+      ]
+    },
+    "w900": {
+      "sampleOverflowX": false,
+      "sampleScrollWidth": 900,
+      "sampleCollisions": [],
+      "sampleSubWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "subText": "4 charges · Last 2026-11-03",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "subText": "4 charges · Last 2026-11-07",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GymPass Metro",
+          "subText": "4 charges · Last 2026-11-21",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Adobe Creative",
+          "subText": "4 charges · Last 2026-11-12",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Figma Starter",
+          "subText": "4 charges · Last 2026-11-15",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Spotify Duo",
+          "subText": "4 charges · Last 2026-11-10",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Notion Plus",
+          "subText": "2 charges · Last 2026-11-26",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "subText": "4 charges · Last 2026-11-25",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "subText": "4 charges · Last 2026-11-18",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        }
+      ],
+      "sampleHikeWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "text": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+          "totalRects": 18,
+          "height": 21,
+          "noWraps": [
+            {
+              "text": "(Sep 3)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 3)",
+              "rects": 3
+            }
+          ]
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "text": "$10.00 (Sep 7) → $15.00 (Oct 7)",
+          "totalRects": 18,
+          "height": 21,
+          "noWraps": [
+            {
+              "text": "(Sep 7)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 7)",
+              "rects": 3
+            }
+          ]
+        }
+      ],
+      "afterMarkSubWraps": null,
+      "fourDigitOverflowX": false,
+      "fourDigitScrollWidth": 900,
+      "fourDigitCollisions": [],
+      "fourDigitPriceOverflows": [
+        {
+          "merchant": "Cloud Enterprise Suite",
+          "text": "$1,500.00/mo",
+          "clientWidth": 820,
+          "scrollWidth": 820,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Weekly Cleaner Pro",
+          "text": "$175.00/wk",
+          "clientWidth": 820,
+          "scrollWidth": 820,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Design Infra Quarterly",
+          "text": "$1,500.00/qtr",
+          "clientWidth": 820,
+          "scrollWidth": 820,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Annual Domain",
+          "text": "$1,500.00/yr",
+          "clientWidth": 820,
+          "scrollWidth": 820,
+          "overflowsOwnBox": false
+        }
+      ]
+    },
+    "w850": {
+      "sampleOverflowX": false,
+      "sampleScrollWidth": 850,
+      "sampleCollisions": [],
+      "sampleSubWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "subText": "4 charges · Last 2026-11-03",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "subText": "4 charges · Last 2026-11-07",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GymPass Metro",
+          "subText": "4 charges · Last 2026-11-21",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Adobe Creative",
+          "subText": "4 charges · Last 2026-11-12",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Figma Starter",
+          "subText": "4 charges · Last 2026-11-15",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Spotify Duo",
+          "subText": "4 charges · Last 2026-11-10",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Notion Plus",
+          "subText": "2 charges · Last 2026-11-26",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "subText": "4 charges · Last 2026-11-25",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "subText": "4 charges · Last 2026-11-18",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        }
+      ],
+      "sampleHikeWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "text": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+          "totalRects": 18,
+          "height": 21,
+          "noWraps": [
+            {
+              "text": "(Sep 3)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 3)",
+              "rects": 3
+            }
+          ]
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "text": "$10.00 (Sep 7) → $15.00 (Oct 7)",
+          "totalRects": 18,
+          "height": 21,
+          "noWraps": [
+            {
+              "text": "(Sep 7)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 7)",
+              "rects": 3
+            }
+          ]
+        }
+      ],
+      "afterMarkSubWraps": null,
+      "fourDigitOverflowX": false,
+      "fourDigitScrollWidth": 850,
+      "fourDigitCollisions": [],
+      "fourDigitPriceOverflows": [
+        {
+          "merchant": "Cloud Enterprise Suite",
+          "text": "$1,500.00/mo",
+          "clientWidth": 770,
+          "scrollWidth": 770,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Weekly Cleaner Pro",
+          "text": "$175.00/wk",
+          "clientWidth": 770,
+          "scrollWidth": 770,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Design Infra Quarterly",
+          "text": "$1,500.00/qtr",
+          "clientWidth": 770,
+          "scrollWidth": 770,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Annual Domain",
+          "text": "$1,500.00/yr",
+          "clientWidth": 770,
+          "scrollWidth": 770,
+          "overflowsOwnBox": false
+        }
+      ]
+    },
+    "w821": {
+      "sampleOverflowX": false,
+      "sampleScrollWidth": 821,
+      "sampleCollisions": [],
+      "sampleSubWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "subText": "4 charges · Last 2026-11-03",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "subText": "4 charges · Last 2026-11-07",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GymPass Metro",
+          "subText": "4 charges · Last 2026-11-21",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Adobe Creative",
+          "subText": "4 charges · Last 2026-11-12",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Figma Starter",
+          "subText": "4 charges · Last 2026-11-15",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Spotify Duo",
+          "subText": "4 charges · Last 2026-11-10",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Notion Plus",
+          "subText": "2 charges · Last 2026-11-26",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "subText": "4 charges · Last 2026-11-25",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "subText": "4 charges · Last 2026-11-18",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        }
+      ],
+      "sampleHikeWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "text": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+          "totalRects": 18,
+          "height": 21,
+          "noWraps": [
+            {
+              "text": "(Sep 3)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 3)",
+              "rects": 3
+            }
+          ]
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "text": "$10.00 (Sep 7) → $15.00 (Oct 7)",
+          "totalRects": 18,
+          "height": 21,
+          "noWraps": [
+            {
+              "text": "(Sep 7)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 7)",
+              "rects": 3
+            }
+          ]
+        }
+      ],
+      "afterMarkSubWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "subText": "4 charges · Last 2026-11-03",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "subText": "4 charges · Last 2026-11-07",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GymPass Metro",
+          "subText": "4 charges · Last 2026-11-21",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Adobe Creative",
+          "subText": "4 charges · Last 2026-11-12",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Figma Starter",
+          "subText": "4 charges · Last 2026-11-15",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Spotify Duo",
+          "subText": "4 charges · Last 2026-11-10",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Notion Plus",
+          "subText": "2 charges · Last 2026-11-26",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "subText": "4 charges · Last 2026-11-25",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "subText": "4 charges · Last 2026-11-18",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        }
+      ],
+      "fourDigitOverflowX": false,
+      "fourDigitScrollWidth": 821,
+      "fourDigitCollisions": [],
+      "fourDigitPriceOverflows": [
+        {
+          "merchant": "Cloud Enterprise Suite",
+          "text": "$1,500.00/mo",
+          "clientWidth": 741,
+          "scrollWidth": 741,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Weekly Cleaner Pro",
+          "text": "$175.00/wk",
+          "clientWidth": 741,
+          "scrollWidth": 741,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Design Infra Quarterly",
+          "text": "$1,500.00/qtr",
+          "clientWidth": 741,
+          "scrollWidth": 741,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Annual Domain",
+          "text": "$1,500.00/yr",
+          "clientWidth": 741,
+          "scrollWidth": 741,
+          "overflowsOwnBox": false
+        }
+      ]
+    },
+    "w390": {
+      "sampleOverflowX": false,
+      "sampleScrollWidth": 390,
+      "sampleCollisions": [],
+      "sampleSubWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "subText": "4 charges · Last 2026-11-03",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "subText": "4 charges · Last 2026-11-07",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GymPass Metro",
+          "subText": "4 charges · Last 2026-11-21",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Adobe Creative",
+          "subText": "4 charges · Last 2026-11-12",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Figma Starter",
+          "subText": "4 charges · Last 2026-11-15",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Spotify Duo",
+          "subText": "4 charges · Last 2026-11-10",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Notion Plus",
+          "subText": "2 charges · Last 2026-11-26",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "subText": "4 charges · Last 2026-11-25",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "subText": "4 charges · Last 2026-11-18",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        }
+      ],
+      "sampleHikeWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "text": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+          "totalRects": 18,
+          "height": 21,
+          "noWraps": [
+            {
+              "text": "(Sep 3)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 3)",
+              "rects": 3
+            }
+          ]
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "text": "$10.00 (Sep 7) → $15.00 (Oct 7)",
+          "totalRects": 18,
+          "height": 21,
+          "noWraps": [
+            {
+              "text": "(Sep 7)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 7)",
+              "rects": 3
+            }
+          ]
+        }
+      ],
+      "afterMarkSubWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "subText": "4 charges · Last 2026-11-03",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "subText": "4 charges · Last 2026-11-07",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GymPass Metro",
+          "subText": "4 charges · Last 2026-11-21",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Adobe Creative",
+          "subText": "4 charges · Last 2026-11-12",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Figma Starter",
+          "subText": "4 charges · Last 2026-11-15",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Spotify Duo",
+          "subText": "4 charges · Last 2026-11-10",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Notion Plus",
+          "subText": "2 charges · Last 2026-11-26",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "subText": "4 charges · Last 2026-11-25",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "subText": "4 charges · Last 2026-11-18",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        }
+      ],
+      "fourDigitOverflowX": false,
+      "fourDigitScrollWidth": 390,
+      "fourDigitCollisions": [],
+      "fourDigitPriceOverflows": [
+        {
+          "merchant": "Cloud Enterprise Suite",
+          "text": "$1,500.00/mo",
+          "clientWidth": 322,
+          "scrollWidth": 322,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Weekly Cleaner Pro",
+          "text": "$175.00/wk",
+          "clientWidth": 322,
+          "scrollWidth": 322,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Design Infra Quarterly",
+          "text": "$1,500.00/qtr",
+          "clientWidth": 322,
+          "scrollWidth": 322,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Annual Domain",
+          "text": "$1,500.00/yr",
+          "clientWidth": 322,
+          "scrollWidth": 322,
+          "overflowsOwnBox": false
+        }
+      ]
+    },
+    "w320": {
+      "sampleOverflowX": false,
+      "sampleScrollWidth": 320,
+      "sampleCollisions": [],
+      "sampleSubWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "subText": "4 charges · Last 2026-11-03",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "subText": "4 charges · Last 2026-11-07",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GymPass Metro",
+          "subText": "4 charges · Last 2026-11-21",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Adobe Creative",
+          "subText": "4 charges · Last 2026-11-12",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Figma Starter",
+          "subText": "4 charges · Last 2026-11-15",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Spotify Duo",
+          "subText": "4 charges · Last 2026-11-10",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "Notion Plus",
+          "subText": "2 charges · Last 2026-11-26",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "subText": "4 charges · Last 2026-11-25",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "subText": "4 charges · Last 2026-11-18",
+          "lastPhraseClientRects": 3,
+          "subLineRects": 7,
+          "subHeight": 21
+        }
+      ],
+      "sampleHikeWraps": [
+        {
+          "merchant": "StreamBox Plus",
+          "text": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+          "totalRects": 18,
+          "height": 21,
+          "noWraps": [
+            {
+              "text": "(Sep 3)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 3)",
+              "rects": 3
+            }
+          ]
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "text": "$10.00 (Sep 7) → $15.00 (Oct 7)",
+          "totalRects": 18,
+          "height": 21,
+          "noWraps": [
+            {
+              "text": "(Sep 7)",
+              "rects": 3
+            },
+            {
+              "text": "(Oct 7)",
+              "rects": 3
+            }
+          ]
+        }
+      ],
+      "afterMarkSubWraps": null,
+      "fourDigitOverflowX": false,
+      "fourDigitScrollWidth": 320,
+      "fourDigitCollisions": [],
+      "fourDigitPriceOverflows": [
+        {
+          "merchant": "Cloud Enterprise Suite",
+          "text": "$1,500.00/mo",
+          "clientWidth": 252,
+          "scrollWidth": 252,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Weekly Cleaner Pro",
+          "text": "$175.00/wk",
+          "clientWidth": 252,
+          "scrollWidth": 252,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Design Infra Quarterly",
+          "text": "$1,500.00/qtr",
+          "clientWidth": 252,
+          "scrollWidth": 252,
+          "overflowsOwnBox": false
+        },
+        {
+          "merchant": "Annual Domain",
+          "text": "$1,500.00/yr",
+          "clientWidth": 252,
+          "scrollWidth": 252,
+          "overflowsOwnBox": false
+        }
+      ]
+    }
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "badRequests": []
+}

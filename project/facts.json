@@ -1,0 +1,49 @@
+{
+  "project_name": "LeakLedger",
+  "last_updated": "2026-12-01",
+  "facts": [
+    {
+      "fact_id": "fact_browser_local_privacy",
+      "claim": "All CSV parsing, merchant normalization, and subscription detection run 100% in browser memory with 0 outbound upload requests",
+      "status": "verified",
+      "evidence": [
+        "src/lib/csvParser.ts",
+        "evaluation/final-round-1.md"
+      ],
+      "allowed_in_video": true
+    },
+    {
+      "fact_id": "fact_sample_statement_metrics",
+      "claim": "The 64-transaction sample statement surfaces 9 recurring subscriptions totaling $1,835.40/yr and 2 silent price hikes (+$3.00/mo and +$5.00/mo)",
+      "status": "verified",
+      "evidence": [
+        "src/data/sampleStatement.ts",
+        "src/lib/leakledger.test.ts"
+      ],
+      "allowed_in_video": true
+    },
+    {
+      "fact_id": "fact_exports_and_filters",
+      "claim": "Supports one-click Price Hikes Only filtering, RFC-4180 summary CSV export, and plain-text cancellation checklist download",
+      "status": "verified",
+      "evidence": [
+        "src/lib/subscriptionEngine.ts",
+        "evaluation/sprint-01-round-1.md"
+      ],
+      "allowed_in_video": true
+    },
+    {
+      "fact_id": "fact_unverified_plaid_oauth",
+      "claim": "Connects directly to bank accounts via Plaid OAuth or cancels subscriptions automatically",
+      "status": "unverified",
+      "evidence": [],
+      "allowed_in_video": false,
+      "forbidden_phrases": [
+        "Plaid integration",
+        "connects to your bank automatically",
+        "auto-cancels subscriptions",
+        "cloud sync"
+      ]
+    }
+  ]
+}

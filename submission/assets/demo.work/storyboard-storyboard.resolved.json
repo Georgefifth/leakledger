@@ -1,0 +1,410 @@
+{
+  "project_name": "LeakLedger",
+  "tagline": "Catch forgotten subscriptions and silent price hikes from bank CSVs\u2014without sharing bank logins.",
+  "preset": "swiss",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "bgm": "ambient-minimal",
+  "scenes": [
+    {
+      "scene_id": "opening",
+      "kicker": "CREATORS AI WINTER CHALLENGE",
+      "title": "LeakLedger",
+      "subtitle": "Zero-login bank CSV auditor for forgotten subscriptions and silent price hikes",
+      "duration": 10.05,
+      "narration": "LeakLedger uncovers 'forgotten subscriptions' and silent price hikes from bank CSV exports, running 100 percent in your browser.",
+      "visual_type": "opening_title",
+      "fact_ids": [
+        "fact_browser_local_privacy",
+        "fact_sample_statement_metrics"
+      ],
+      "assets": [
+        "images/leakledger_architecture.svg"
+      ],
+      "badges": [
+        "0 BYTES UPLOADED",
+        "9 SUBSCRIPTIONS FOUND",
+        "2 SILENT PRICE HIKES"
+      ],
+      "audio_file": "audio/opening.mp3",
+      "captions": [
+        {
+          "start": 0.1,
+          "end": 8.66,
+          "text": "LeakLedger uncovers 'forgotten subscriptions' and silent price hikes from bank CSV exports, running 100 percent in your browser."
+        }
+      ]
+    },
+    {
+      "scene_id": "problem",
+      "kicker": "THE PROBLEM",
+      "title": "Why Subscription Creep Goes Unnoticed",
+      "subtitle": "Most trackers demand Plaid bank logins, while raw CSVs hide price increases inside cryptic codes",
+      "duration": 8.01,
+      "narration": "Existing trackers ask for your 'bank login', while manual spreadsheets bury silent price increases.",
+      "visual_type": "problem_flow",
+      "fact_ids": [
+        "fact_browser_local_privacy"
+      ],
+      "diagram": {
+        "nodes": [
+          {
+            "id": "csv",
+            "label": "Cryptic Bank CSV"
+          },
+          {
+            "id": "login",
+            "label": "Plaid Login Wall"
+          },
+          {
+            "id": "creep",
+            "label": "Silent Price Creep"
+          }
+        ],
+        "edges": [
+          {
+            "from": "csv",
+            "to": "login"
+          },
+          {
+            "from": "login",
+            "to": "creep"
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "highlight",
+          "target": "login",
+          "text": "No Bank Credentials",
+          "start": 1.5,
+          "duration": 3
+        },
+        {
+          "type": "highlight",
+          "target": "creep",
+          "text": "+$3 to +$5/mo Hidden",
+          "start": 4.51,
+          "duration": 3
+        }
+      ],
+      "audio_file": "audio/problem.mp3",
+      "captions": [
+        {
+          "start": 0.1,
+          "end": 6.63,
+          "text": "Existing trackers ask for your 'bank login', while manual spreadsheets bury silent price increases."
+        }
+      ]
+    },
+    {
+      "scene_id": "live_audit",
+      "kicker": "LIVE PRODUCT \u00b7 INSTANT DEMO",
+      "title": "One-Click Audit in Browser Memory",
+      "subtitle": "Click Try Sample Statement to inspect 64 realistic transactions with zero setup",
+      "duration": 40,
+      "narration": "On the live app, one click on 'Try Sample Statement' parses 64 transactions locally, surfacing 9 subscriptions totaling 1,835 dollars a year, 2 silent price hikes, and every raw bank line.",
+      "visual_type": "real_footage_with_annotations",
+      "fact_ids": [
+        "fact_sample_statement_metrics",
+        "fact_browser_local_privacy"
+      ],
+      "live_capture": {
+        "url": "https://creators-ai-winter-challenge.vercel.app",
+        "actions": [
+          {
+            "type": "wait",
+            "ms": 2000,
+            "__focus": null
+          },
+          {
+            "type": "click",
+            "sel": "button:has-text('Try Sample Statement')",
+            "__focus": [
+              1255.8,
+              128.9
+            ]
+          },
+          {
+            "type": "waitFor",
+            "sel": ".summary-strip",
+            "__focus": null
+          },
+          {
+            "type": "spotlight",
+            "sel": ".summary-strip",
+            "label": "$1,835.40/yr \u00b7 2 Price Hikes",
+            "__focus": [
+              964.4,
+              499.9
+            ]
+          },
+          {
+            "type": "wait",
+            "ms": 3000,
+            "__focus": null
+          },
+          {
+            "type": "click",
+            "sel": "button:has-text('Show charges') >> nth=0",
+            "__focus": [
+              1251.3,
+              784.9
+            ]
+          },
+          {
+            "type": "wait",
+            "ms": 3500,
+            "__focus": null
+          },
+          {
+            "type": "click",
+            "sel": "button:has-text('Hide charges') >> nth=0",
+            "__focus": [
+              1249.8,
+              784.9
+            ]
+          },
+          {
+            "type": "wait",
+            "ms": 2000,
+            "__focus": null
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "highlight",
+          "target": "summary",
+          "text": "$1,835.40/yr Audited",
+          "start": 5,
+          "duration": 10,
+          "x": 18,
+          "y": 38,
+          "w": 64,
+          "h": 20
+        },
+        {
+          "type": "label",
+          "target": "hike",
+          "text": "StreamBox +$3/mo Hike",
+          "start": 16,
+          "duration": 12,
+          "x": 45,
+          "y": 62,
+          "w": 36,
+          "h": 18
+        }
+      ],
+      "audio_file": "audio/live_audit.mp3",
+      "captions": [
+        {
+          "start": 0.1,
+          "end": 14.58,
+          "text": "On the live app, one click on 'Try Sample Statement' parses 64 transactions locally, surfacing 9 subscriptions totaling 1,835 dollars a year, 2 silent price hikes, and every raw bank line."
+        }
+      ],
+      "assets": [
+        "footage/live_live_audit.mp4"
+      ]
+    },
+    {
+      "scene_id": "live_cancel_export",
+      "kicker": "LIVE PRODUCT \u00b7 FILTER & EXPORT",
+      "title": "Filter Price Hikes, Simulate Savings, Export",
+      "subtitle": "Toggle Mark to cancel and download a clean checklist or summary CSV",
+      "duration": 36,
+      "narration": "Filter to 'Price hikes only', mark unwanted services to cancel, watch projected annual savings update live to 395 dollars and 88 cents, and download your cancellation checklist or summary CSV.",
+      "visual_type": "real_footage_with_annotations",
+      "fact_ids": [
+        "fact_exports_and_filters",
+        "fact_sample_statement_metrics"
+      ],
+      "live_capture": {
+        "url": "https://creators-ai-winter-challenge.vercel.app",
+        "actions": [
+          {
+            "type": "click",
+            "sel": "button:has-text('Try Sample Statement')",
+            "__focus": [
+              1255.8,
+              128.9
+            ]
+          },
+          {
+            "type": "waitFor",
+            "sel": ".summary-strip",
+            "__focus": null
+          },
+          {
+            "type": "wait",
+            "ms": 1500,
+            "__focus": null
+          },
+          {
+            "type": "click",
+            "sel": "button:has-text('Price hikes only')",
+            "__focus": [
+              895.7,
+              615.9
+            ]
+          },
+          {
+            "type": "wait",
+            "ms": 2000,
+            "__focus": null
+          },
+          {
+            "type": "click",
+            "sel": "button:has-text('Mark to cancel') >> nth=0",
+            "__focus": [
+              1388.8,
+              795.6
+            ]
+          },
+          {
+            "type": "wait",
+            "ms": 1500,
+            "__focus": null
+          },
+          {
+            "type": "click",
+            "sel": "button:has-text('Mark to cancel') >> nth=0",
+            "__focus": [
+              1366.7,
+              889
+            ]
+          },
+          {
+            "type": "spotlight",
+            "sel": ".summary-strip",
+            "label": "$395.88/yr Projected Savings",
+            "__focus": [
+              964.4,
+              510.4
+            ]
+          },
+          {
+            "type": "wait",
+            "ms": 2500,
+            "__focus": null
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "highlight",
+          "target": "filter",
+          "text": "Price Hikes Only (2)",
+          "start": 4,
+          "duration": 8,
+          "x": 16,
+          "y": 50,
+          "w": 32,
+          "h": 12
+        },
+        {
+          "type": "label",
+          "target": "savings",
+          "text": "$395.88/yr Saved",
+          "start": 14,
+          "duration": 10,
+          "x": 62,
+          "y": 38,
+          "w": 26,
+          "h": 18
+        }
+      ],
+      "audio_file": "audio/live_cancel_export.mp3",
+      "captions": [
+        {
+          "start": 0.1,
+          "end": 13.78,
+          "text": "Filter to 'Price hikes only', mark unwanted services to cancel, watch projected annual savings update live to 395 dollars and 88 cents, and download your cancellation checklist or summary CSV."
+        }
+      ],
+      "assets": [
+        "footage/live_live_cancel_export.mp4"
+      ]
+    },
+    {
+      "scene_id": "architecture",
+      "kicker": "ARCHITECTURE",
+      "title": "Deterministic Client-Side Pipeline",
+      "subtitle": "React + TypeScript engine verified with Vitest and Playwright",
+      "duration": 9,
+      "narration": "Under the hood, a deterministic 'TypeScript engine' normalizes merchants and flags price creep locally.",
+      "visual_type": "engineering_concept",
+      "fact_ids": [
+        "fact_browser_local_privacy"
+      ],
+      "assets": [
+        "images/leakledger_architecture.svg"
+      ],
+      "diagram": {
+        "nodes": [
+          {
+            "id": "parse",
+            "label": "CSV Dialect Parser"
+          },
+          {
+            "id": "norm",
+            "label": "Merchant Normalizer"
+          },
+          {
+            "id": "cadence",
+            "label": "Cadence & Hike"
+          },
+          {
+            "id": "export",
+            "label": "Checklist & CSV"
+          }
+        ],
+        "edges": [
+          {
+            "from": "parse",
+            "to": "norm"
+          },
+          {
+            "from": "norm",
+            "to": "cadence"
+          },
+          {
+            "from": "cadence",
+            "to": "export"
+          }
+        ]
+      },
+      "audio_file": "audio/architecture.mp3",
+      "captions": [
+        {
+          "start": 0.1,
+          "end": 6.69,
+          "text": "Under the hood, a deterministic 'TypeScript engine' normalizes merchants and flags price creep locally."
+        }
+      ]
+    },
+    {
+      "scene_id": "closing",
+      "kicker": "TRY IT NOW",
+      "title": "LeakLedger \u00b7 Privacy-First Subscription Audit",
+      "subtitle": "creators-ai-winter-challenge.vercel.app \u00b7 github.com/Georgefifth/leakledger",
+      "duration": 7.41,
+      "narration": "Try LeakLedger live with zero login at creators-ai-winter-challenge dot vercel dot app.",
+      "visual_type": "closing_summary",
+      "fact_ids": [
+        "fact_browser_local_privacy",
+        "fact_exports_and_filters"
+      ],
+      "audio_file": "audio/closing.mp3",
+      "captions": [
+        {
+          "start": 0.1,
+          "end": 6.03,
+          "text": "Try LeakLedger live with zero login at creators-ai-winter-challenge dot vercel dot app."
+        }
+      ]
+    }
+  ]
+}
