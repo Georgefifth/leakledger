@@ -1,0 +1,3746 @@
+{
+  "fourDigit_1280": [
+    {
+      "row": 0,
+      "rowRight": 1140,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 160,
+          "right": 1120,
+          "top": 722,
+          "bottom": 787,
+          "width": 960,
+          "scrollWidth": 960,
+          "clientWidth": 960,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Smith Jones & Co",
+              "left": 160,
+              "right": 304,
+              "top": 732,
+              "bottom": 753
+            },
+            {
+              "text": "3",
+              "left": 160,
+              "right": 168,
+              "top": 759,
+              "bottom": 777
+            },
+            {
+              "text": "charges ·",
+              "left": 168,
+              "right": 233,
+              "top": 759,
+              "bottom": 777
+            },
+            {
+              "text": "Last",
+              "left": 237,
+              "right": 269,
+              "top": 759,
+              "bottom": 777
+            },
+            {
+              "text": "2026-10-01",
+              "left": 269,
+              "right": 349,
+              "top": 759,
+              "bottom": 777
+            },
+            {
+              "text": "Monthly",
+              "left": 367,
+              "right": 424,
+              "top": 744,
+              "bottom": 763
+            },
+            {
+              "text": "$1,500.00",
+              "left": 471,
+              "right": 561,
+              "top": 733,
+              "bottom": 754
+            },
+            {
+              "text": "/mo",
+              "left": 561,
+              "right": 591,
+              "top": 733,
+              "bottom": 754
+            },
+            {
+              "text": "$18,000.00",
+              "left": 471,
+              "right": 551,
+              "top": 757,
+              "bottom": 775
+            },
+            {
+              "text": "/yr",
+              "left": 551,
+              "right": 575,
+              "top": 757,
+              "bottom": 775
+            },
+            {
+              "text": "+",
+              "left": 597,
+              "right": 605,
+              "top": 723,
+              "bottom": 741
+            },
+            {
+              "text": "$300.00",
+              "left": 605,
+              "right": 661,
+              "top": 723,
+              "bottom": 741
+            },
+            {
+              "text": "/mo",
+              "left": 661,
+              "right": 685,
+              "top": 723,
+              "bottom": 741
+            },
+            {
+              "text": "↑",
+              "left": 685,
+              "right": 701,
+              "top": 723,
+              "bottom": 741
+            },
+            {
+              "text": "$1,200.00",
+              "left": 597,
+              "right": 669,
+              "top": 746,
+              "bottom": 764
+            },
+            {
+              "text": "(",
+              "left": 669,
+              "right": 685,
+              "top": 746,
+              "bottom": 764
+            },
+            {
+              "text": "Sep 1",
+              "left": 685,
+              "right": 725,
+              "top": 746,
+              "bottom": 764
+            },
+            {
+              "text": ") →",
+              "left": 725,
+              "right": 749,
+              "top": 746,
+              "bottom": 764
+            },
+            {
+              "text": "$1,500.00",
+              "left": 757,
+              "right": 829,
+              "top": 746,
+              "bottom": 764
+            },
+            {
+              "text": "(",
+              "left": 597,
+              "right": 605,
+              "top": 767,
+              "bottom": 785
+            },
+            {
+              "text": "Oct 1",
+              "left": 605,
+              "right": 645,
+              "top": 767,
+              "bottom": 785
+            },
+            {
+              "text": ")",
+              "left": 645,
+              "right": 653,
+              "top": 767,
+              "bottom": 785
+            },
+            {
+              "text": "Show charges",
+              "left": 870,
+              "right": 963,
+              "top": 745,
+              "bottom": 763
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 1005,
+              "right": 1103,
+              "top": 745,
+              "bottom": 763
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 1,
+      "rowRight": 1140,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 160,
+          "right": 1120,
+          "top": 824,
+          "bottom": 872,
+          "width": 960,
+          "scrollWidth": 960,
+          "clientWidth": 960,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Cloud Storage",
+              "left": 160,
+              "right": 278,
+              "top": 826,
+              "bottom": 847
+            },
+            {
+              "text": "3",
+              "left": 160,
+              "right": 168,
+              "top": 852,
+              "bottom": 870
+            },
+            {
+              "text": "charges ·",
+              "left": 168,
+              "right": 233,
+              "top": 852,
+              "bottom": 870
+            },
+            {
+              "text": "Last",
+              "left": 237,
+              "right": 269,
+              "top": 852,
+              "bottom": 870
+            },
+            {
+              "text": "2026-10-15",
+              "left": 269,
+              "right": 349,
+              "top": 852,
+              "bottom": 870
+            },
+            {
+              "text": "Monthly",
+              "left": 367,
+              "right": 424,
+              "top": 838,
+              "bottom": 857
+            },
+            {
+              "text": "$9.99",
+              "left": 471,
+              "right": 521,
+              "top": 827,
+              "bottom": 848
+            },
+            {
+              "text": "/mo",
+              "left": 521,
+              "right": 551,
+              "top": 827,
+              "bottom": 848
+            },
+            {
+              "text": "$119.88",
+              "left": 471,
+              "right": 527,
+              "top": 851,
+              "bottom": 869
+            },
+            {
+              "text": "/yr",
+              "left": 527,
+              "right": 551,
+              "top": 851,
+              "bottom": 869
+            },
+            {
+              "text": "No price change",
+              "left": 597,
+              "right": 704,
+              "top": 839,
+              "bottom": 857
+            },
+            {
+              "text": "Show charges",
+              "left": 870,
+              "right": 963,
+              "top": 839,
+              "bottom": 857
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 1005,
+              "right": 1103,
+              "top": 839,
+              "bottom": 857
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fourDigit_1020": [
+    {
+      "row": 0,
+      "rowRight": 1000,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 980,
+          "top": 714,
+          "bottom": 958,
+          "width": 940,
+          "scrollWidth": 940,
+          "clientWidth": 940,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Smith Jones & Co",
+              "left": 40,
+              "right": 184,
+              "top": 716,
+              "bottom": 737
+            },
+            {
+              "text": "3",
+              "left": 40,
+              "right": 48,
+              "top": 742,
+              "bottom": 760
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 742,
+              "bottom": 760
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 742,
+              "bottom": 760
+            },
+            {
+              "text": "2026-10-01",
+              "left": 149,
+              "right": 229,
+              "top": 742,
+              "bottom": 760
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 773,
+              "bottom": 792
+            },
+            {
+              "text": "$1,500.00",
+              "left": 40,
+              "right": 130,
+              "top": 806,
+              "bottom": 827
+            },
+            {
+              "text": "/mo",
+              "left": 130,
+              "right": 160,
+              "top": 806,
+              "bottom": 827
+            },
+            {
+              "text": "$18,000.00",
+              "left": 40,
+              "right": 120,
+              "top": 830,
+              "bottom": 848
+            },
+            {
+              "text": "/yr",
+              "left": 120,
+              "right": 144,
+              "top": 830,
+              "bottom": 848
+            },
+            {
+              "text": "+",
+              "left": 40,
+              "right": 48,
+              "top": 861,
+              "bottom": 879
+            },
+            {
+              "text": "$300.00",
+              "left": 48,
+              "right": 104,
+              "top": 861,
+              "bottom": 879
+            },
+            {
+              "text": "/mo",
+              "left": 104,
+              "right": 128,
+              "top": 861,
+              "bottom": 879
+            },
+            {
+              "text": "↑",
+              "left": 128,
+              "right": 144,
+              "top": 861,
+              "bottom": 879
+            },
+            {
+              "text": "$1,200.00",
+              "left": 40,
+              "right": 112,
+              "top": 884,
+              "bottom": 902
+            },
+            {
+              "text": "(",
+              "left": 112,
+              "right": 128,
+              "top": 884,
+              "bottom": 902
+            },
+            {
+              "text": "Sep 1",
+              "left": 128,
+              "right": 168,
+              "top": 884,
+              "bottom": 902
+            },
+            {
+              "text": ") →",
+              "left": 168,
+              "right": 192,
+              "top": 884,
+              "bottom": 902
+            },
+            {
+              "text": "$1,500.00",
+              "left": 200,
+              "right": 272,
+              "top": 884,
+              "bottom": 902
+            },
+            {
+              "text": "(",
+              "left": 272,
+              "right": 288,
+              "top": 884,
+              "bottom": 902
+            },
+            {
+              "text": "Oct 1",
+              "left": 288,
+              "right": 328,
+              "top": 884,
+              "bottom": 902
+            },
+            {
+              "text": ")",
+              "left": 328,
+              "right": 336,
+              "top": 884,
+              "bottom": 902
+            },
+            {
+              "text": "Show charges",
+              "left": 224,
+              "right": 317,
+              "top": 927,
+              "bottom": 945
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 696,
+              "right": 794,
+              "top": 927,
+              "bottom": 945
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 1,
+      "rowRight": 1000,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 980,
+          "top": 995,
+          "bottom": 1216,
+          "width": 940,
+          "scrollWidth": 940,
+          "clientWidth": 940,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Cloud Storage",
+              "left": 40,
+              "right": 158,
+              "top": 997,
+              "bottom": 1018
+            },
+            {
+              "text": "3",
+              "left": 40,
+              "right": 48,
+              "top": 1023,
+              "bottom": 1041
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 1023,
+              "bottom": 1041
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 1023,
+              "bottom": 1041
+            },
+            {
+              "text": "2026-10-15",
+              "left": 149,
+              "right": 229,
+              "top": 1023,
+              "bottom": 1041
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 1054,
+              "bottom": 1073
+            },
+            {
+              "text": "$9.99",
+              "left": 40,
+              "right": 90,
+              "top": 1087,
+              "bottom": 1108
+            },
+            {
+              "text": "/mo",
+              "left": 90,
+              "right": 120,
+              "top": 1087,
+              "bottom": 1108
+            },
+            {
+              "text": "$119.88",
+              "left": 40,
+              "right": 96,
+              "top": 1111,
+              "bottom": 1129
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 1111,
+              "bottom": 1129
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 1142,
+              "bottom": 1160
+            },
+            {
+              "text": "Show charges",
+              "left": 224,
+              "right": 317,
+              "top": 1185,
+              "bottom": 1203
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 696,
+              "right": 794,
+              "top": 1185,
+              "bottom": 1203
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fourDigit_850": [
+    {
+      "row": 0,
+      "rowRight": 830,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 810,
+          "top": 804,
+          "bottom": 1048,
+          "width": 770,
+          "scrollWidth": 770,
+          "clientWidth": 770,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Smith Jones & Co",
+              "left": 40,
+              "right": 184,
+              "top": 806,
+              "bottom": 827
+            },
+            {
+              "text": "3",
+              "left": 40,
+              "right": 48,
+              "top": 833,
+              "bottom": 851
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 833,
+              "bottom": 851
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 833,
+              "bottom": 851
+            },
+            {
+              "text": "2026-10-01",
+              "left": 149,
+              "right": 229,
+              "top": 833,
+              "bottom": 851
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 864,
+              "bottom": 883
+            },
+            {
+              "text": "$1,500.00",
+              "left": 40,
+              "right": 130,
+              "top": 896,
+              "bottom": 917
+            },
+            {
+              "text": "/mo",
+              "left": 130,
+              "right": 160,
+              "top": 896,
+              "bottom": 917
+            },
+            {
+              "text": "$18,000.00",
+              "left": 40,
+              "right": 120,
+              "top": 920,
+              "bottom": 938
+            },
+            {
+              "text": "/yr",
+              "left": 120,
+              "right": 144,
+              "top": 920,
+              "bottom": 938
+            },
+            {
+              "text": "+",
+              "left": 40,
+              "right": 48,
+              "top": 951,
+              "bottom": 969
+            },
+            {
+              "text": "$300.00",
+              "left": 48,
+              "right": 104,
+              "top": 951,
+              "bottom": 969
+            },
+            {
+              "text": "/mo",
+              "left": 104,
+              "right": 128,
+              "top": 951,
+              "bottom": 969
+            },
+            {
+              "text": "↑",
+              "left": 128,
+              "right": 144,
+              "top": 951,
+              "bottom": 969
+            },
+            {
+              "text": "$1,200.00",
+              "left": 40,
+              "right": 112,
+              "top": 974,
+              "bottom": 992
+            },
+            {
+              "text": "(",
+              "left": 112,
+              "right": 128,
+              "top": 974,
+              "bottom": 992
+            },
+            {
+              "text": "Sep 1",
+              "left": 128,
+              "right": 168,
+              "top": 974,
+              "bottom": 992
+            },
+            {
+              "text": ") →",
+              "left": 168,
+              "right": 192,
+              "top": 974,
+              "bottom": 992
+            },
+            {
+              "text": "$1,500.00",
+              "left": 200,
+              "right": 272,
+              "top": 974,
+              "bottom": 992
+            },
+            {
+              "text": "(",
+              "left": 272,
+              "right": 288,
+              "top": 974,
+              "bottom": 992
+            },
+            {
+              "text": "Oct 1",
+              "left": 288,
+              "right": 328,
+              "top": 974,
+              "bottom": 992
+            },
+            {
+              "text": ")",
+              "left": 328,
+              "right": 336,
+              "top": 974,
+              "bottom": 992
+            },
+            {
+              "text": "Show charges",
+              "left": 181,
+              "right": 274,
+              "top": 1017,
+              "bottom": 1035
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 569,
+              "right": 667,
+              "top": 1017,
+              "bottom": 1035
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 1,
+      "rowRight": 830,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 810,
+          "top": 1085,
+          "bottom": 1306,
+          "width": 770,
+          "scrollWidth": 770,
+          "clientWidth": 770,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Cloud Storage",
+              "left": 40,
+              "right": 158,
+              "top": 1087,
+              "bottom": 1108
+            },
+            {
+              "text": "3",
+              "left": 40,
+              "right": 48,
+              "top": 1114,
+              "bottom": 1132
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 1114,
+              "bottom": 1132
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 1114,
+              "bottom": 1132
+            },
+            {
+              "text": "2026-10-15",
+              "left": 149,
+              "right": 229,
+              "top": 1114,
+              "bottom": 1132
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 1145,
+              "bottom": 1164
+            },
+            {
+              "text": "$9.99",
+              "left": 40,
+              "right": 90,
+              "top": 1177,
+              "bottom": 1198
+            },
+            {
+              "text": "/mo",
+              "left": 90,
+              "right": 120,
+              "top": 1177,
+              "bottom": 1198
+            },
+            {
+              "text": "$119.88",
+              "left": 40,
+              "right": 96,
+              "top": 1201,
+              "bottom": 1219
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 1201,
+              "bottom": 1219
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 1232,
+              "bottom": 1250
+            },
+            {
+              "text": "Show charges",
+              "left": 181,
+              "right": 274,
+              "top": 1275,
+              "bottom": 1293
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 569,
+              "right": 667,
+              "top": 1275,
+              "bottom": 1293
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fourDigit_821": [
+    {
+      "row": 0,
+      "rowRight": 801,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 781,
+          "top": 824,
+          "bottom": 1068,
+          "width": 741,
+          "scrollWidth": 741,
+          "clientWidth": 741,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Smith Jones & Co",
+              "left": 40,
+              "right": 184,
+              "top": 826,
+              "bottom": 847
+            },
+            {
+              "text": "3",
+              "left": 40,
+              "right": 48,
+              "top": 853,
+              "bottom": 871
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 853,
+              "bottom": 871
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 853,
+              "bottom": 871
+            },
+            {
+              "text": "2026-10-01",
+              "left": 149,
+              "right": 229,
+              "top": 853,
+              "bottom": 871
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 884,
+              "bottom": 903
+            },
+            {
+              "text": "$1,500.00",
+              "left": 40,
+              "right": 130,
+              "top": 916,
+              "bottom": 937
+            },
+            {
+              "text": "/mo",
+              "left": 130,
+              "right": 160,
+              "top": 916,
+              "bottom": 937
+            },
+            {
+              "text": "$18,000.00",
+              "left": 40,
+              "right": 120,
+              "top": 940,
+              "bottom": 958
+            },
+            {
+              "text": "/yr",
+              "left": 120,
+              "right": 144,
+              "top": 940,
+              "bottom": 958
+            },
+            {
+              "text": "+",
+              "left": 40,
+              "right": 48,
+              "top": 971,
+              "bottom": 989
+            },
+            {
+              "text": "$300.00",
+              "left": 48,
+              "right": 104,
+              "top": 971,
+              "bottom": 989
+            },
+            {
+              "text": "/mo",
+              "left": 104,
+              "right": 128,
+              "top": 971,
+              "bottom": 989
+            },
+            {
+              "text": "↑",
+              "left": 128,
+              "right": 144,
+              "top": 971,
+              "bottom": 989
+            },
+            {
+              "text": "$1,200.00",
+              "left": 40,
+              "right": 112,
+              "top": 994,
+              "bottom": 1012
+            },
+            {
+              "text": "(",
+              "left": 112,
+              "right": 128,
+              "top": 994,
+              "bottom": 1012
+            },
+            {
+              "text": "Sep 1",
+              "left": 128,
+              "right": 168,
+              "top": 994,
+              "bottom": 1012
+            },
+            {
+              "text": ") →",
+              "left": 168,
+              "right": 192,
+              "top": 994,
+              "bottom": 1012
+            },
+            {
+              "text": "$1,500.00",
+              "left": 200,
+              "right": 272,
+              "top": 994,
+              "bottom": 1012
+            },
+            {
+              "text": "(",
+              "left": 272,
+              "right": 288,
+              "top": 994,
+              "bottom": 1012
+            },
+            {
+              "text": "Oct 1",
+              "left": 288,
+              "right": 328,
+              "top": 994,
+              "bottom": 1012
+            },
+            {
+              "text": ")",
+              "left": 328,
+              "right": 336,
+              "top": 994,
+              "bottom": 1012
+            },
+            {
+              "text": "Show charges",
+              "left": 174,
+              "right": 267,
+              "top": 1037,
+              "bottom": 1055
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 547,
+              "right": 645,
+              "top": 1037,
+              "bottom": 1055
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 1,
+      "rowRight": 801,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 781,
+          "top": 1105,
+          "bottom": 1326,
+          "width": 741,
+          "scrollWidth": 741,
+          "clientWidth": 741,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Cloud Storage",
+              "left": 40,
+              "right": 158,
+              "top": 1107,
+              "bottom": 1128
+            },
+            {
+              "text": "3",
+              "left": 40,
+              "right": 48,
+              "top": 1134,
+              "bottom": 1152
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 1134,
+              "bottom": 1152
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 1134,
+              "bottom": 1152
+            },
+            {
+              "text": "2026-10-15",
+              "left": 149,
+              "right": 229,
+              "top": 1134,
+              "bottom": 1152
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 1165,
+              "bottom": 1184
+            },
+            {
+              "text": "$9.99",
+              "left": 40,
+              "right": 90,
+              "top": 1197,
+              "bottom": 1218
+            },
+            {
+              "text": "/mo",
+              "left": 90,
+              "right": 120,
+              "top": 1197,
+              "bottom": 1218
+            },
+            {
+              "text": "$119.88",
+              "left": 40,
+              "right": 96,
+              "top": 1221,
+              "bottom": 1239
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 1221,
+              "bottom": 1239
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 1252,
+              "bottom": 1270
+            },
+            {
+              "text": "Show charges",
+              "left": 174,
+              "right": 267,
+              "top": 1295,
+              "bottom": 1313
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 547,
+              "right": 645,
+              "top": 1295,
+              "bottom": 1313
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sample_821": [
+    {
+      "row": 0,
+      "rowRight": 801,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 781,
+          "top": 834,
+          "bottom": 1078,
+          "width": 741,
+          "scrollWidth": 741,
+          "clientWidth": 741,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "StreamBox Plus",
+              "left": 40,
+              "right": 172,
+              "top": 836,
+              "bottom": 857
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 863,
+              "bottom": 881
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 863,
+              "bottom": 881
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 863,
+              "bottom": 881
+            },
+            {
+              "text": "2026-11-03",
+              "left": 149,
+              "right": 229,
+              "top": 863,
+              "bottom": 881
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 894,
+              "bottom": 913
+            },
+            {
+              "text": "$17.99",
+              "left": 40,
+              "right": 100,
+              "top": 926,
+              "bottom": 947
+            },
+            {
+              "text": "/mo",
+              "left": 100,
+              "right": 130,
+              "top": 926,
+              "bottom": 947
+            },
+            {
+              "text": "$215.88",
+              "left": 40,
+              "right": 96,
+              "top": 950,
+              "bottom": 968
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 950,
+              "bottom": 968
+            },
+            {
+              "text": "+",
+              "left": 40,
+              "right": 48,
+              "top": 981,
+              "bottom": 999
+            },
+            {
+              "text": "$3.00",
+              "left": 48,
+              "right": 88,
+              "top": 981,
+              "bottom": 999
+            },
+            {
+              "text": "/mo",
+              "left": 88,
+              "right": 112,
+              "top": 981,
+              "bottom": 999
+            },
+            {
+              "text": "↑",
+              "left": 112,
+              "right": 128,
+              "top": 981,
+              "bottom": 999
+            },
+            {
+              "text": "$14.99",
+              "left": 40,
+              "right": 88,
+              "top": 1004,
+              "bottom": 1022
+            },
+            {
+              "text": "(",
+              "left": 88,
+              "right": 104,
+              "top": 1004,
+              "bottom": 1022
+            },
+            {
+              "text": "Sep 3",
+              "left": 104,
+              "right": 144,
+              "top": 1004,
+              "bottom": 1022
+            },
+            {
+              "text": ") →",
+              "left": 144,
+              "right": 168,
+              "top": 1004,
+              "bottom": 1022
+            },
+            {
+              "text": "$17.99",
+              "left": 176,
+              "right": 224,
+              "top": 1004,
+              "bottom": 1022
+            },
+            {
+              "text": "(",
+              "left": 224,
+              "right": 240,
+              "top": 1004,
+              "bottom": 1022
+            },
+            {
+              "text": "Oct 3",
+              "left": 240,
+              "right": 280,
+              "top": 1004,
+              "bottom": 1022
+            },
+            {
+              "text": ")",
+              "left": 280,
+              "right": 288,
+              "top": 1004,
+              "bottom": 1022
+            },
+            {
+              "text": "Show charges",
+              "left": 174,
+              "right": 267,
+              "top": 1047,
+              "bottom": 1065
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 547,
+              "right": 645,
+              "top": 1047,
+              "bottom": 1065
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 1,
+      "rowRight": 801,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 781,
+          "top": 1115,
+          "bottom": 1359,
+          "width": 741,
+          "scrollWidth": 741,
+          "clientWidth": 741,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "CloudNote Pro",
+              "left": 40,
+              "right": 161,
+              "top": 1117,
+              "bottom": 1138
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 1144,
+              "bottom": 1162
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 1144,
+              "bottom": 1162
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 1144,
+              "bottom": 1162
+            },
+            {
+              "text": "2026-11-07",
+              "left": 149,
+              "right": 229,
+              "top": 1144,
+              "bottom": 1162
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 1175,
+              "bottom": 1194
+            },
+            {
+              "text": "$15.00",
+              "left": 40,
+              "right": 100,
+              "top": 1207,
+              "bottom": 1228
+            },
+            {
+              "text": "/mo",
+              "left": 100,
+              "right": 130,
+              "top": 1207,
+              "bottom": 1228
+            },
+            {
+              "text": "$180.00",
+              "left": 40,
+              "right": 96,
+              "top": 1231,
+              "bottom": 1249
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 1231,
+              "bottom": 1249
+            },
+            {
+              "text": "+",
+              "left": 40,
+              "right": 48,
+              "top": 1262,
+              "bottom": 1280
+            },
+            {
+              "text": "$5.00",
+              "left": 48,
+              "right": 88,
+              "top": 1262,
+              "bottom": 1280
+            },
+            {
+              "text": "/mo",
+              "left": 88,
+              "right": 112,
+              "top": 1262,
+              "bottom": 1280
+            },
+            {
+              "text": "↑",
+              "left": 112,
+              "right": 128,
+              "top": 1262,
+              "bottom": 1280
+            },
+            {
+              "text": "$10.00",
+              "left": 40,
+              "right": 88,
+              "top": 1285,
+              "bottom": 1303
+            },
+            {
+              "text": "(",
+              "left": 88,
+              "right": 104,
+              "top": 1285,
+              "bottom": 1303
+            },
+            {
+              "text": "Sep 7",
+              "left": 104,
+              "right": 144,
+              "top": 1285,
+              "bottom": 1303
+            },
+            {
+              "text": ") →",
+              "left": 144,
+              "right": 168,
+              "top": 1285,
+              "bottom": 1303
+            },
+            {
+              "text": "$15.00",
+              "left": 176,
+              "right": 224,
+              "top": 1285,
+              "bottom": 1303
+            },
+            {
+              "text": "(",
+              "left": 224,
+              "right": 240,
+              "top": 1285,
+              "bottom": 1303
+            },
+            {
+              "text": "Oct 7",
+              "left": 240,
+              "right": 280,
+              "top": 1285,
+              "bottom": 1303
+            },
+            {
+              "text": ")",
+              "left": 280,
+              "right": 288,
+              "top": 1285,
+              "bottom": 1303
+            },
+            {
+              "text": "Show charges",
+              "left": 174,
+              "right": 267,
+              "top": 1328,
+              "bottom": 1346
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 547,
+              "right": 645,
+              "top": 1328,
+              "bottom": 1346
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "rowRight": 801,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 781,
+          "top": 1396,
+          "bottom": 1617,
+          "width": 741,
+          "scrollWidth": 741,
+          "clientWidth": 741,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "GymPass Metro",
+              "left": 40,
+              "right": 171,
+              "top": 1398,
+              "bottom": 1419
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 1425,
+              "bottom": 1443
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 1425,
+              "bottom": 1443
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 1425,
+              "bottom": 1443
+            },
+            {
+              "text": "2026-11-21",
+              "left": 149,
+              "right": 229,
+              "top": 1425,
+              "bottom": 1443
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 1456,
+              "bottom": 1475
+            },
+            {
+              "text": "$34.99",
+              "left": 40,
+              "right": 100,
+              "top": 1488,
+              "bottom": 1509
+            },
+            {
+              "text": "/mo",
+              "left": 100,
+              "right": 130,
+              "top": 1488,
+              "bottom": 1509
+            },
+            {
+              "text": "$419.88",
+              "left": 40,
+              "right": 96,
+              "top": 1512,
+              "bottom": 1530
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 1512,
+              "bottom": 1530
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 1543,
+              "bottom": 1561
+            },
+            {
+              "text": "Show charges",
+              "left": 174,
+              "right": 267,
+              "top": 1586,
+              "bottom": 1604
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 547,
+              "right": 645,
+              "top": 1586,
+              "bottom": 1604
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "rowRight": 801,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 781,
+          "top": 1654,
+          "bottom": 1875,
+          "width": 741,
+          "scrollWidth": 741,
+          "clientWidth": 741,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Adobe Creative",
+              "left": 40,
+              "right": 170,
+              "top": 1656,
+              "bottom": 1677
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 1683,
+              "bottom": 1701
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 1683,
+              "bottom": 1701
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 1683,
+              "bottom": 1701
+            },
+            {
+              "text": "2026-11-12",
+              "left": 149,
+              "right": 229,
+              "top": 1683,
+              "bottom": 1701
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 1714,
+              "bottom": 1733
+            },
+            {
+              "text": "$22.99",
+              "left": 40,
+              "right": 100,
+              "top": 1746,
+              "bottom": 1767
+            },
+            {
+              "text": "/mo",
+              "left": 100,
+              "right": 130,
+              "top": 1746,
+              "bottom": 1767
+            },
+            {
+              "text": "$275.88",
+              "left": 40,
+              "right": 96,
+              "top": 1770,
+              "bottom": 1788
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 1770,
+              "bottom": 1788
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 1801,
+              "bottom": 1819
+            },
+            {
+              "text": "Show charges",
+              "left": 174,
+              "right": 267,
+              "top": 1844,
+              "bottom": 1862
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 547,
+              "right": 645,
+              "top": 1844,
+              "bottom": 1862
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "rowRight": 801,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 781,
+          "top": 1912,
+          "bottom": 2133,
+          "width": 741,
+          "scrollWidth": 741,
+          "clientWidth": 741,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Figma Starter",
+              "left": 40,
+              "right": 154,
+              "top": 1914,
+              "bottom": 1935
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 1941,
+              "bottom": 1959
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 1941,
+              "bottom": 1959
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 1941,
+              "bottom": 1959
+            },
+            {
+              "text": "2026-11-15",
+              "left": 149,
+              "right": 229,
+              "top": 1941,
+              "bottom": 1959
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 1972,
+              "bottom": 1991
+            },
+            {
+              "text": "$15.00",
+              "left": 40,
+              "right": 100,
+              "top": 2004,
+              "bottom": 2025
+            },
+            {
+              "text": "/mo",
+              "left": 100,
+              "right": 130,
+              "top": 2004,
+              "bottom": 2025
+            },
+            {
+              "text": "$180.00",
+              "left": 40,
+              "right": 96,
+              "top": 2028,
+              "bottom": 2046
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 2028,
+              "bottom": 2046
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 2059,
+              "bottom": 2077
+            },
+            {
+              "text": "Show charges",
+              "left": 174,
+              "right": 267,
+              "top": 2102,
+              "bottom": 2120
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 547,
+              "right": 645,
+              "top": 2102,
+              "bottom": 2120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "rowRight": 801,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 781,
+          "top": 2170,
+          "bottom": 2391,
+          "width": 741,
+          "scrollWidth": 741,
+          "clientWidth": 741,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Spotify Duo",
+              "left": 40,
+              "right": 137,
+              "top": 2172,
+              "bottom": 2193
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 2199,
+              "bottom": 2217
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 2199,
+              "bottom": 2217
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 2199,
+              "bottom": 2217
+            },
+            {
+              "text": "2026-11-10",
+              "left": 149,
+              "right": 229,
+              "top": 2199,
+              "bottom": 2217
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 2230,
+              "bottom": 2249
+            },
+            {
+              "text": "$14.99",
+              "left": 40,
+              "right": 100,
+              "top": 2262,
+              "bottom": 2283
+            },
+            {
+              "text": "/mo",
+              "left": 100,
+              "right": 130,
+              "top": 2262,
+              "bottom": 2283
+            },
+            {
+              "text": "$179.88",
+              "left": 40,
+              "right": 96,
+              "top": 2286,
+              "bottom": 2304
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 2286,
+              "bottom": 2304
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 2317,
+              "bottom": 2335
+            },
+            {
+              "text": "Show charges",
+              "left": 174,
+              "right": 267,
+              "top": 2360,
+              "bottom": 2378
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 547,
+              "right": 645,
+              "top": 2360,
+              "bottom": 2378
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "rowRight": 801,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 781,
+          "top": 2428,
+          "bottom": 2649,
+          "width": 741,
+          "scrollWidth": 741,
+          "clientWidth": 741,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Notion Plus",
+              "left": 40,
+              "right": 135,
+              "top": 2430,
+              "bottom": 2451
+            },
+            {
+              "text": "2",
+              "left": 40,
+              "right": 48,
+              "top": 2457,
+              "bottom": 2475
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 2457,
+              "bottom": 2475
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 2457,
+              "bottom": 2475
+            },
+            {
+              "text": "2026-11-26",
+              "left": 149,
+              "right": 229,
+              "top": 2457,
+              "bottom": 2475
+            },
+            {
+              "text": "Quarterly",
+              "left": 40,
+              "right": 107,
+              "top": 2488,
+              "bottom": 2507
+            },
+            {
+              "text": "$36.00",
+              "left": 40,
+              "right": 100,
+              "top": 2520,
+              "bottom": 2541
+            },
+            {
+              "text": "/qtr",
+              "left": 100,
+              "right": 140,
+              "top": 2520,
+              "bottom": 2541
+            },
+            {
+              "text": "$144.00",
+              "left": 40,
+              "right": 96,
+              "top": 2544,
+              "bottom": 2562
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 2544,
+              "bottom": 2562
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 2575,
+              "bottom": 2593
+            },
+            {
+              "text": "Show charges",
+              "left": 174,
+              "right": 267,
+              "top": 2618,
+              "bottom": 2636
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 547,
+              "right": 645,
+              "top": 2618,
+              "bottom": 2636
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 7,
+      "rowRight": 801,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 781,
+          "top": 2686,
+          "bottom": 2907,
+          "width": 741,
+          "scrollWidth": 741,
+          "clientWidth": 741,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "GitHub Copilot",
+              "left": 40,
+              "right": 161,
+              "top": 2688,
+              "bottom": 2709
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 2715,
+              "bottom": 2733
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 2715,
+              "bottom": 2733
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 2715,
+              "bottom": 2733
+            },
+            {
+              "text": "2026-11-25",
+              "left": 149,
+              "right": 229,
+              "top": 2715,
+              "bottom": 2733
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 2746,
+              "bottom": 2765
+            },
+            {
+              "text": "$10.00",
+              "left": 40,
+              "right": 100,
+              "top": 2778,
+              "bottom": 2799
+            },
+            {
+              "text": "/mo",
+              "left": 100,
+              "right": 130,
+              "top": 2778,
+              "bottom": 2799
+            },
+            {
+              "text": "$120.00",
+              "left": 40,
+              "right": 96,
+              "top": 2802,
+              "bottom": 2820
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 2802,
+              "bottom": 2820
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 2833,
+              "bottom": 2851
+            },
+            {
+              "text": "Show charges",
+              "left": 174,
+              "right": 267,
+              "top": 2876,
+              "bottom": 2894
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 547,
+              "right": 645,
+              "top": 2876,
+              "bottom": 2894
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 8,
+      "rowRight": 801,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 781,
+          "top": 2944,
+          "bottom": 3165,
+          "width": 741,
+          "scrollWidth": 741,
+          "clientWidth": 741,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "iCloud+ 2TB",
+              "left": 40,
+              "right": 142,
+              "top": 2946,
+              "bottom": 2967
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 2973,
+              "bottom": 2991
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 2973,
+              "bottom": 2991
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 2973,
+              "bottom": 2991
+            },
+            {
+              "text": "2026-11-18",
+              "left": 149,
+              "right": 229,
+              "top": 2973,
+              "bottom": 2991
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 3004,
+              "bottom": 3023
+            },
+            {
+              "text": "$9.99",
+              "left": 40,
+              "right": 90,
+              "top": 3036,
+              "bottom": 3057
+            },
+            {
+              "text": "/mo",
+              "left": 90,
+              "right": 120,
+              "top": 3036,
+              "bottom": 3057
+            },
+            {
+              "text": "$119.88",
+              "left": 40,
+              "right": 96,
+              "top": 3060,
+              "bottom": 3078
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 3060,
+              "bottom": 3078
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 3091,
+              "bottom": 3109
+            },
+            {
+              "text": "Show charges",
+              "left": 174,
+              "right": 267,
+              "top": 3134,
+              "bottom": 3152
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 547,
+              "right": 645,
+              "top": 3134,
+              "bottom": 3152
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sample_850": [
+    {
+      "row": 0,
+      "rowRight": 830,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 810,
+          "top": 814,
+          "bottom": 1058,
+          "width": 770,
+          "scrollWidth": 770,
+          "clientWidth": 770,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "StreamBox Plus",
+              "left": 40,
+              "right": 172,
+              "top": 816,
+              "bottom": 837
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 843,
+              "bottom": 861
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 843,
+              "bottom": 861
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 843,
+              "bottom": 861
+            },
+            {
+              "text": "2026-11-03",
+              "left": 149,
+              "right": 229,
+              "top": 843,
+              "bottom": 861
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 874,
+              "bottom": 893
+            },
+            {
+              "text": "$17.99",
+              "left": 40,
+              "right": 100,
+              "top": 906,
+              "bottom": 927
+            },
+            {
+              "text": "/mo",
+              "left": 100,
+              "right": 130,
+              "top": 906,
+              "bottom": 927
+            },
+            {
+              "text": "$215.88",
+              "left": 40,
+              "right": 96,
+              "top": 930,
+              "bottom": 948
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 930,
+              "bottom": 948
+            },
+            {
+              "text": "+",
+              "left": 40,
+              "right": 48,
+              "top": 961,
+              "bottom": 979
+            },
+            {
+              "text": "$3.00",
+              "left": 48,
+              "right": 88,
+              "top": 961,
+              "bottom": 979
+            },
+            {
+              "text": "/mo",
+              "left": 88,
+              "right": 112,
+              "top": 961,
+              "bottom": 979
+            },
+            {
+              "text": "↑",
+              "left": 112,
+              "right": 128,
+              "top": 961,
+              "bottom": 979
+            },
+            {
+              "text": "$14.99",
+              "left": 40,
+              "right": 88,
+              "top": 984,
+              "bottom": 1002
+            },
+            {
+              "text": "(",
+              "left": 88,
+              "right": 104,
+              "top": 984,
+              "bottom": 1002
+            },
+            {
+              "text": "Sep 3",
+              "left": 104,
+              "right": 144,
+              "top": 984,
+              "bottom": 1002
+            },
+            {
+              "text": ") →",
+              "left": 144,
+              "right": 168,
+              "top": 984,
+              "bottom": 1002
+            },
+            {
+              "text": "$17.99",
+              "left": 176,
+              "right": 224,
+              "top": 984,
+              "bottom": 1002
+            },
+            {
+              "text": "(",
+              "left": 224,
+              "right": 240,
+              "top": 984,
+              "bottom": 1002
+            },
+            {
+              "text": "Oct 3",
+              "left": 240,
+              "right": 280,
+              "top": 984,
+              "bottom": 1002
+            },
+            {
+              "text": ")",
+              "left": 280,
+              "right": 288,
+              "top": 984,
+              "bottom": 1002
+            },
+            {
+              "text": "Show charges",
+              "left": 181,
+              "right": 274,
+              "top": 1027,
+              "bottom": 1045
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 569,
+              "right": 667,
+              "top": 1027,
+              "bottom": 1045
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 1,
+      "rowRight": 830,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 810,
+          "top": 1095,
+          "bottom": 1339,
+          "width": 770,
+          "scrollWidth": 770,
+          "clientWidth": 770,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "CloudNote Pro",
+              "left": 40,
+              "right": 161,
+              "top": 1097,
+              "bottom": 1118
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 1124,
+              "bottom": 1142
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 1124,
+              "bottom": 1142
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 1124,
+              "bottom": 1142
+            },
+            {
+              "text": "2026-11-07",
+              "left": 149,
+              "right": 229,
+              "top": 1124,
+              "bottom": 1142
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 1155,
+              "bottom": 1174
+            },
+            {
+              "text": "$15.00",
+              "left": 40,
+              "right": 100,
+              "top": 1187,
+              "bottom": 1208
+            },
+            {
+              "text": "/mo",
+              "left": 100,
+              "right": 130,
+              "top": 1187,
+              "bottom": 1208
+            },
+            {
+              "text": "$180.00",
+              "left": 40,
+              "right": 96,
+              "top": 1211,
+              "bottom": 1229
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 1211,
+              "bottom": 1229
+            },
+            {
+              "text": "+",
+              "left": 40,
+              "right": 48,
+              "top": 1242,
+              "bottom": 1260
+            },
+            {
+              "text": "$5.00",
+              "left": 48,
+              "right": 88,
+              "top": 1242,
+              "bottom": 1260
+            },
+            {
+              "text": "/mo",
+              "left": 88,
+              "right": 112,
+              "top": 1242,
+              "bottom": 1260
+            },
+            {
+              "text": "↑",
+              "left": 112,
+              "right": 128,
+              "top": 1242,
+              "bottom": 1260
+            },
+            {
+              "text": "$10.00",
+              "left": 40,
+              "right": 88,
+              "top": 1265,
+              "bottom": 1283
+            },
+            {
+              "text": "(",
+              "left": 88,
+              "right": 104,
+              "top": 1265,
+              "bottom": 1283
+            },
+            {
+              "text": "Sep 7",
+              "left": 104,
+              "right": 144,
+              "top": 1265,
+              "bottom": 1283
+            },
+            {
+              "text": ") →",
+              "left": 144,
+              "right": 168,
+              "top": 1265,
+              "bottom": 1283
+            },
+            {
+              "text": "$15.00",
+              "left": 176,
+              "right": 224,
+              "top": 1265,
+              "bottom": 1283
+            },
+            {
+              "text": "(",
+              "left": 224,
+              "right": 240,
+              "top": 1265,
+              "bottom": 1283
+            },
+            {
+              "text": "Oct 7",
+              "left": 240,
+              "right": 280,
+              "top": 1265,
+              "bottom": 1283
+            },
+            {
+              "text": ")",
+              "left": 280,
+              "right": 288,
+              "top": 1265,
+              "bottom": 1283
+            },
+            {
+              "text": "Show charges",
+              "left": 181,
+              "right": 274,
+              "top": 1308,
+              "bottom": 1326
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 569,
+              "right": 667,
+              "top": 1308,
+              "bottom": 1326
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "rowRight": 830,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 810,
+          "top": 1376,
+          "bottom": 1597,
+          "width": 770,
+          "scrollWidth": 770,
+          "clientWidth": 770,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "GymPass Metro",
+              "left": 40,
+              "right": 171,
+              "top": 1378,
+              "bottom": 1399
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 1405,
+              "bottom": 1423
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 1405,
+              "bottom": 1423
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 1405,
+              "bottom": 1423
+            },
+            {
+              "text": "2026-11-21",
+              "left": 149,
+              "right": 229,
+              "top": 1405,
+              "bottom": 1423
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 1436,
+              "bottom": 1455
+            },
+            {
+              "text": "$34.99",
+              "left": 40,
+              "right": 100,
+              "top": 1468,
+              "bottom": 1489
+            },
+            {
+              "text": "/mo",
+              "left": 100,
+              "right": 130,
+              "top": 1468,
+              "bottom": 1489
+            },
+            {
+              "text": "$419.88",
+              "left": 40,
+              "right": 96,
+              "top": 1492,
+              "bottom": 1510
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 1492,
+              "bottom": 1510
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 1523,
+              "bottom": 1541
+            },
+            {
+              "text": "Show charges",
+              "left": 181,
+              "right": 274,
+              "top": 1566,
+              "bottom": 1584
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 569,
+              "right": 667,
+              "top": 1566,
+              "bottom": 1584
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "rowRight": 830,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 810,
+          "top": 1634,
+          "bottom": 1855,
+          "width": 770,
+          "scrollWidth": 770,
+          "clientWidth": 770,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Adobe Creative",
+              "left": 40,
+              "right": 170,
+              "top": 1636,
+              "bottom": 1657
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 1663,
+              "bottom": 1681
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 1663,
+              "bottom": 1681
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 1663,
+              "bottom": 1681
+            },
+            {
+              "text": "2026-11-12",
+              "left": 149,
+              "right": 229,
+              "top": 1663,
+              "bottom": 1681
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 1694,
+              "bottom": 1713
+            },
+            {
+              "text": "$22.99",
+              "left": 40,
+              "right": 100,
+              "top": 1726,
+              "bottom": 1747
+            },
+            {
+              "text": "/mo",
+              "left": 100,
+              "right": 130,
+              "top": 1726,
+              "bottom": 1747
+            },
+            {
+              "text": "$275.88",
+              "left": 40,
+              "right": 96,
+              "top": 1750,
+              "bottom": 1768
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 1750,
+              "bottom": 1768
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 1781,
+              "bottom": 1799
+            },
+            {
+              "text": "Show charges",
+              "left": 181,
+              "right": 274,
+              "top": 1824,
+              "bottom": 1842
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 569,
+              "right": 667,
+              "top": 1824,
+              "bottom": 1842
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "rowRight": 830,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 810,
+          "top": 1892,
+          "bottom": 2113,
+          "width": 770,
+          "scrollWidth": 770,
+          "clientWidth": 770,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Figma Starter",
+              "left": 40,
+              "right": 154,
+              "top": 1894,
+              "bottom": 1915
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 1921,
+              "bottom": 1939
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 1921,
+              "bottom": 1939
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 1921,
+              "bottom": 1939
+            },
+            {
+              "text": "2026-11-15",
+              "left": 149,
+              "right": 229,
+              "top": 1921,
+              "bottom": 1939
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 1952,
+              "bottom": 1971
+            },
+            {
+              "text": "$15.00",
+              "left": 40,
+              "right": 100,
+              "top": 1984,
+              "bottom": 2005
+            },
+            {
+              "text": "/mo",
+              "left": 100,
+              "right": 130,
+              "top": 1984,
+              "bottom": 2005
+            },
+            {
+              "text": "$180.00",
+              "left": 40,
+              "right": 96,
+              "top": 2008,
+              "bottom": 2026
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 2008,
+              "bottom": 2026
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 2039,
+              "bottom": 2057
+            },
+            {
+              "text": "Show charges",
+              "left": 181,
+              "right": 274,
+              "top": 2082,
+              "bottom": 2100
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 569,
+              "right": 667,
+              "top": 2082,
+              "bottom": 2100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "rowRight": 830,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 810,
+          "top": 2150,
+          "bottom": 2371,
+          "width": 770,
+          "scrollWidth": 770,
+          "clientWidth": 770,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Spotify Duo",
+              "left": 40,
+              "right": 137,
+              "top": 2152,
+              "bottom": 2173
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 2179,
+              "bottom": 2197
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 2179,
+              "bottom": 2197
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 2179,
+              "bottom": 2197
+            },
+            {
+              "text": "2026-11-10",
+              "left": 149,
+              "right": 229,
+              "top": 2179,
+              "bottom": 2197
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 2210,
+              "bottom": 2229
+            },
+            {
+              "text": "$14.99",
+              "left": 40,
+              "right": 100,
+              "top": 2242,
+              "bottom": 2263
+            },
+            {
+              "text": "/mo",
+              "left": 100,
+              "right": 130,
+              "top": 2242,
+              "bottom": 2263
+            },
+            {
+              "text": "$179.88",
+              "left": 40,
+              "right": 96,
+              "top": 2266,
+              "bottom": 2284
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 2266,
+              "bottom": 2284
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 2297,
+              "bottom": 2315
+            },
+            {
+              "text": "Show charges",
+              "left": 181,
+              "right": 274,
+              "top": 2340,
+              "bottom": 2358
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 569,
+              "right": 667,
+              "top": 2340,
+              "bottom": 2358
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "rowRight": 830,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 810,
+          "top": 2408,
+          "bottom": 2629,
+          "width": 770,
+          "scrollWidth": 770,
+          "clientWidth": 770,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "Notion Plus",
+              "left": 40,
+              "right": 135,
+              "top": 2410,
+              "bottom": 2431
+            },
+            {
+              "text": "2",
+              "left": 40,
+              "right": 48,
+              "top": 2437,
+              "bottom": 2455
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 2437,
+              "bottom": 2455
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 2437,
+              "bottom": 2455
+            },
+            {
+              "text": "2026-11-26",
+              "left": 149,
+              "right": 229,
+              "top": 2437,
+              "bottom": 2455
+            },
+            {
+              "text": "Quarterly",
+              "left": 40,
+              "right": 107,
+              "top": 2468,
+              "bottom": 2487
+            },
+            {
+              "text": "$36.00",
+              "left": 40,
+              "right": 100,
+              "top": 2500,
+              "bottom": 2521
+            },
+            {
+              "text": "/qtr",
+              "left": 100,
+              "right": 140,
+              "top": 2500,
+              "bottom": 2521
+            },
+            {
+              "text": "$144.00",
+              "left": 40,
+              "right": 96,
+              "top": 2524,
+              "bottom": 2542
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 2524,
+              "bottom": 2542
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 2555,
+              "bottom": 2573
+            },
+            {
+              "text": "Show charges",
+              "left": 181,
+              "right": 274,
+              "top": 2598,
+              "bottom": 2616
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 569,
+              "right": 667,
+              "top": 2598,
+              "bottom": 2616
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 7,
+      "rowRight": 830,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 810,
+          "top": 2666,
+          "bottom": 2887,
+          "width": 770,
+          "scrollWidth": 770,
+          "clientWidth": 770,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "GitHub Copilot",
+              "left": 40,
+              "right": 161,
+              "top": 2668,
+              "bottom": 2689
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 2695,
+              "bottom": 2713
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 2695,
+              "bottom": 2713
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 2695,
+              "bottom": 2713
+            },
+            {
+              "text": "2026-11-25",
+              "left": 149,
+              "right": 229,
+              "top": 2695,
+              "bottom": 2713
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 2726,
+              "bottom": 2745
+            },
+            {
+              "text": "$10.00",
+              "left": 40,
+              "right": 100,
+              "top": 2758,
+              "bottom": 2779
+            },
+            {
+              "text": "/mo",
+              "left": 100,
+              "right": 130,
+              "top": 2758,
+              "bottom": 2779
+            },
+            {
+              "text": "$120.00",
+              "left": 40,
+              "right": 96,
+              "top": 2782,
+              "bottom": 2800
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 2782,
+              "bottom": 2800
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 2813,
+              "bottom": 2831
+            },
+            {
+              "text": "Show charges",
+              "left": 181,
+              "right": 274,
+              "top": 2856,
+              "bottom": 2874
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 569,
+              "right": 667,
+              "top": 2856,
+              "bottom": 2874
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 8,
+      "rowRight": 830,
+      "cells": [
+        {
+          "cls": "ledger-row-main",
+          "left": 40,
+          "right": 810,
+          "top": 2924,
+          "bottom": 3145,
+          "width": 770,
+          "scrollWidth": 770,
+          "clientWidth": 770,
+          "overflow": "visible",
+          "textRanges": [
+            {
+              "text": "iCloud+ 2TB",
+              "left": 40,
+              "right": 142,
+              "top": 2926,
+              "bottom": 2947
+            },
+            {
+              "text": "4",
+              "left": 40,
+              "right": 48,
+              "top": 2953,
+              "bottom": 2971
+            },
+            {
+              "text": "charges ·",
+              "left": 48,
+              "right": 113,
+              "top": 2953,
+              "bottom": 2971
+            },
+            {
+              "text": "Last",
+              "left": 117,
+              "right": 149,
+              "top": 2953,
+              "bottom": 2971
+            },
+            {
+              "text": "2026-11-18",
+              "left": 149,
+              "right": 229,
+              "top": 2953,
+              "bottom": 2971
+            },
+            {
+              "text": "Monthly",
+              "left": 40,
+              "right": 97,
+              "top": 2984,
+              "bottom": 3003
+            },
+            {
+              "text": "$9.99",
+              "left": 40,
+              "right": 90,
+              "top": 3016,
+              "bottom": 3037
+            },
+            {
+              "text": "/mo",
+              "left": 90,
+              "right": 120,
+              "top": 3016,
+              "bottom": 3037
+            },
+            {
+              "text": "$119.88",
+              "left": 40,
+              "right": 96,
+              "top": 3040,
+              "bottom": 3058
+            },
+            {
+              "text": "/yr",
+              "left": 96,
+              "right": 120,
+              "top": 3040,
+              "bottom": 3058
+            },
+            {
+              "text": "No price change",
+              "left": 40,
+              "right": 147,
+              "top": 3071,
+              "bottom": 3089
+            },
+            {
+              "text": "Show charges",
+              "left": 181,
+              "right": 274,
+              "top": 3114,
+              "bottom": 3132
+            },
+            {
+              "text": "Mark to cancel",
+              "left": 569,
+              "right": 667,
+              "top": 3114,
+              "bottom": 3132
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "colorAudit": [
+    {
+      "el": "privacy-pill",
+      "text": "Processed in your browser — 0 bytes uplo",
+      "disabled": false,
+      "fg": "#4E4E4A",
+      "bg": "#F2F2F0",
+      "ownBg": "transparent",
+      "contrast": 7.46,
+      "fontSize": "14px",
+      "opacity": "1"
+    },
+    {
+      "el": "H1",
+      "text": "Catch silent subscription creep before i",
+      "disabled": false,
+      "fg": "#0B0B0B",
+      "bg": "#F2F2F0",
+      "ownBg": "transparent",
+      "contrast": 17.56,
+      "fontSize": "44px",
+      "opacity": "1"
+    },
+    {
+      "el": "hero-pitch",
+      "text": "Find forgotten subscriptions and silent ",
+      "disabled": false,
+      "fg": "#4E4E4A",
+      "bg": "#F2F2F0",
+      "ownBg": "transparent",
+      "contrast": 7.46,
+      "fontSize": "18px",
+      "opacity": "1"
+    },
+    {
+      "el": "btn-primary",
+      "text": "Try Sample Statement",
+      "disabled": false,
+      "fg": "#FFFFFF",
+      "bg": "#006E48",
+      "ownBg": "#006E48",
+      "contrast": 6.32,
+      "fontSize": "16px",
+      "opacity": "1"
+    },
+    {
+      "el": "metric-label",
+      "text": "Annual Recurring Spend",
+      "disabled": false,
+      "fg": "#4E4E4A",
+      "bg": "#FFFFFF",
+      "ownBg": "transparent",
+      "contrast": 8.36,
+      "fontSize": "14px",
+      "opacity": "1"
+    },
+    {
+      "el": "metric-value tabular",
+      "text": "$1,835.40/yr",
+      "disabled": false,
+      "fg": "#0B0B0B",
+      "bg": "#FFFFFF",
+      "ownBg": "transparent",
+      "contrast": 19.68,
+      "fontSize": "48px",
+      "opacity": "1"
+    },
+    {
+      "el": "metric-sub",
+      "text": "Across 9 detected subscriptions",
+      "disabled": false,
+      "fg": "#4E4E4A",
+      "bg": "#FFFFFF",
+      "ownBg": "transparent",
+      "contrast": 8.36,
+      "fontSize": "14px",
+      "opacity": "1"
+    },
+    {
+      "el": "metric-value tabular danger",
+      "text": "2",
+      "disabled": false,
+      "fg": "#C92A15",
+      "bg": "#FFFFFF",
+      "ownBg": "transparent",
+      "contrast": 5.49,
+      "fontSize": "48px",
+      "opacity": "1"
+    },
+    {
+      "el": "H2",
+      "text": "Detected subscriptions (9)",
+      "disabled": false,
+      "fg": "#0B0B0B",
+      "bg": "#F2F2F0",
+      "ownBg": "transparent",
+      "contrast": 17.56,
+      "fontSize": "20px",
+      "opacity": "1"
+    },
+    {
+      "el": "btn-filter",
+      "text": "All (9)",
+      "disabled": false,
+      "fg": "#FFFFFF",
+      "bg": "#0B0B0B",
+      "ownBg": "#0B0B0B",
+      "contrast": 19.68,
+      "fontSize": "14px",
+      "opacity": "1"
+    },
+    {
+      "el": "btn-filter",
+      "text": "Price hikes only (2)",
+      "disabled": false,
+      "fg": "#0B0B0B",
+      "bg": "#FFFFFF",
+      "ownBg": "#FFFFFF",
+      "contrast": 19.68,
+      "fontSize": "14px",
+      "opacity": "1"
+    },
+    {
+      "el": "btn-secondary",
+      "text": "Download summary CSV",
+      "disabled": false,
+      "fg": "#0B0B0B",
+      "bg": "#FFFFFF",
+      "ownBg": "#FFFFFF",
+      "contrast": 19.68,
+      "fontSize": "15px",
+      "opacity": "1"
+    },
+    {
+      "el": "btn-secondary",
+      "text": "Download cancellation checklist",
+      "disabled": true,
+      "fg": "#4E4E4A",
+      "bg": "#FFFFFF",
+      "ownBg": "#FFFFFF",
+      "contrast": 8.36,
+      "fontSize": "15px",
+      "opacity": "0.45"
+    },
+    {
+      "el": "merchant-name",
+      "text": "StreamBox Plus",
+      "disabled": false,
+      "fg": "#0B0B0B",
+      "bg": "#FFFFFF",
+      "ownBg": "transparent",
+      "contrast": 19.68,
+      "fontSize": "17px",
+      "opacity": "1"
+    },
+    {
+      "el": "merchant-sub",
+      "text": "4 charges · Last 2026-11-03",
+      "disabled": false,
+      "fg": "#4E4E4A",
+      "bg": "#FFFFFF",
+      "ownBg": "transparent",
+      "contrast": 8.36,
+      "fontSize": "14px",
+      "opacity": "1"
+    },
+    {
+      "el": "cadence-cell",
+      "text": "Monthly",
+      "disabled": false,
+      "fg": "#0B0B0B",
+      "bg": "#FFFFFF",
+      "ownBg": "transparent",
+      "contrast": 19.68,
+      "fontSize": "15px",
+      "opacity": "1"
+    },
+    {
+      "el": "price-cell tabular",
+      "text": "$17.99/mo",
+      "disabled": false,
+      "fg": "#0B0B0B",
+      "bg": "#FFFFFF",
+      "ownBg": "transparent",
+      "contrast": 19.68,
+      "fontSize": "16px",
+      "opacity": "1"
+    },
+    {
+      "el": "price-annual tabular",
+      "text": "$215.88/yr",
+      "disabled": false,
+      "fg": "#4E4E4A",
+      "bg": "#FFFFFF",
+      "ownBg": "transparent",
+      "contrast": 8.36,
+      "fontSize": "14px",
+      "opacity": "1"
+    },
+    {
+      "el": "hike-badge tabular",
+      "text": "+$3.00/mo ↑",
+      "disabled": false,
+      "fg": "#C92A15",
+      "bg": "#FFFFFF",
+      "ownBg": "transparent",
+      "contrast": 5.49,
+      "fontSize": "14px",
+      "opacity": "1"
+    },
+    {
+      "el": "hike-detail tabular",
+      "text": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+      "disabled": false,
+      "fg": "#4E4E4A",
+      "bg": "#FFFFFF",
+      "ownBg": "transparent",
+      "contrast": 8.36,
+      "fontSize": "14px",
+      "opacity": "1"
+    },
+    {
+      "el": "btn-disclosure",
+      "text": "Show charges",
+      "disabled": false,
+      "fg": "#0B0B0B",
+      "bg": "#FFFFFF",
+      "ownBg": "transparent",
+      "contrast": 19.68,
+      "fontSize": "14px",
+      "opacity": "1"
+    },
+    {
+      "el": "btn-cancel-toggle",
+      "text": "Mark to cancel",
+      "disabled": false,
+      "fg": "#0B0B0B",
+      "bg": "#FFFFFF",
+      "ownBg": "#FFFFFF",
+      "contrast": 19.68,
+      "fontSize": "14px",
+      "opacity": "1"
+    }
+  ],
+  "columnMapperResult": {
+    "rows": [
+      "Figma Starter 3 charges · Last 2026-10-05 Monthly $15.00/mo $180.00/yr No price change Show charges Mark to cancel"
+    ]
+  },
+  "hugeReal5000": {
+    "ms": 324,
+    "rows": 10,
+    "summary": "Annual Recurring Spend\n$1,558.80/yr\nAcross 10 detected subscriptions\nSilent Price Hikes Found\n0\nNo price increases detected\nProjected Annual S"
+  },
+  "afterDoubleClickSample": 9,
+  "offlineSampleRows": 9
+}

@@ -1,0 +1,493 @@
+{
+  "checks": {
+    "landing_1280x800": {
+      "hasPitch": true,
+      "hasPrivacy": true,
+      "hasDropzone": true,
+      "hasAuthWall": false,
+      "hasLedgerOnLanding": false,
+      "btnHeight": 50,
+      "btnAboveFold": true,
+      "btnBg": "rgb(0, 135, 90)",
+      "btnColor": "rgb(255, 255, 255)",
+      "rootAccent": "#00875a",
+      "rootDanger": "#c92a15",
+      "layout": {
+        "overflowX": false,
+        "scrollWidth": 1280,
+        "innerWidth": 1280,
+        "overflowingEls": [],
+        "snakeMatches": [],
+        "smallFonts": [],
+        "smallTapTargets": []
+      }
+    },
+    "sample_audit": {
+      "sampleLoadMs": 82,
+      "outboundDuringSample": 0,
+      "hasExampleBadge": true,
+      "hasAnnualSpend": true,
+      "hasHikesFound": true,
+      "hasZeroSavings": true,
+      "rowCount": 9,
+      "uniqueMerchants": 9,
+      "rowSummaries": [
+        {
+          "merchant": "StreamBox Plus",
+          "sub": "4 charges · Last 2026-11-03",
+          "cadence": "Monthly",
+          "price": "$17.99/mo",
+          "hikeBadge": "+$3.00/mo ↑",
+          "hikeColor": "rgb(201, 42, 21)",
+          "hikeDetail": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+          "subLines": 2,
+          "hikeDetailLines": 1
+        },
+        {
+          "merchant": "CloudNote Pro",
+          "sub": "4 charges · Last 2026-11-07",
+          "cadence": "Monthly",
+          "price": "$15.00/mo",
+          "hikeBadge": "+$5.00/mo ↑",
+          "hikeColor": "rgb(201, 42, 21)",
+          "hikeDetail": "$10.00 (Sep 7) → $15.00 (Oct 7)",
+          "subLines": 2,
+          "hikeDetailLines": 1
+        },
+        {
+          "merchant": "GymPass Metro",
+          "sub": "4 charges · Last 2026-11-21",
+          "cadence": "Monthly",
+          "price": "$34.99/mo",
+          "hikeBadge": null,
+          "hikeColor": null,
+          "hikeDetail": null,
+          "subLines": 2,
+          "hikeDetailLines": null
+        },
+        {
+          "merchant": "Adobe Creative",
+          "sub": "4 charges · Last 2026-11-12",
+          "cadence": "Monthly",
+          "price": "$22.99/mo",
+          "hikeBadge": null,
+          "hikeColor": null,
+          "hikeDetail": null,
+          "subLines": 2,
+          "hikeDetailLines": null
+        },
+        {
+          "merchant": "Figma Starter",
+          "sub": "4 charges · Last 2026-11-15",
+          "cadence": "Monthly",
+          "price": "$15.00/mo",
+          "hikeBadge": null,
+          "hikeColor": null,
+          "hikeDetail": null,
+          "subLines": 2,
+          "hikeDetailLines": null
+        },
+        {
+          "merchant": "Spotify Duo",
+          "sub": "4 charges · Last 2026-11-10",
+          "cadence": "Monthly",
+          "price": "$14.99/mo",
+          "hikeBadge": null,
+          "hikeColor": null,
+          "hikeDetail": null,
+          "subLines": 2,
+          "hikeDetailLines": null
+        },
+        {
+          "merchant": "Notion Plus",
+          "sub": "2 charges · Last 2026-11-26",
+          "cadence": "Quarterly",
+          "price": "$36.00/qtr",
+          "hikeBadge": null,
+          "hikeColor": null,
+          "hikeDetail": null,
+          "subLines": 2,
+          "hikeDetailLines": null
+        },
+        {
+          "merchant": "GitHub Copilot",
+          "sub": "4 charges · Last 2026-11-25",
+          "cadence": "Monthly",
+          "price": "$10.00/mo",
+          "hikeBadge": null,
+          "hikeColor": null,
+          "hikeDetail": null,
+          "subLines": 2,
+          "hikeDetailLines": null
+        },
+        {
+          "merchant": "iCloud+ 2TB",
+          "sub": "4 charges · Last 2026-11-18",
+          "cadence": "Monthly",
+          "price": "$9.99/mo",
+          "hikeBadge": null,
+          "hikeColor": null,
+          "hikeDetail": null,
+          "subLines": 2,
+          "hikeDetailLines": null
+        }
+      ],
+      "metricValues": [
+        {
+          "text": "$1,835.40/yr",
+          "fontSize": "48px",
+          "fontFamily": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+          "fontVariantNumeric": "tabular-nums",
+          "color": "rgb(11, 11, 11)"
+        },
+        {
+          "text": "2",
+          "fontSize": "48px",
+          "fontFamily": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+          "fontVariantNumeric": "tabular-nums",
+          "color": "rgb(201, 42, 21)"
+        },
+        {
+          "text": "$0.00/yr",
+          "fontSize": "48px",
+          "fontFamily": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+          "fontVariantNumeric": "tabular-nums",
+          "color": "rgb(11, 11, 11)"
+        }
+      ],
+      "dlDisabled": true,
+      "dlOpacity": "0.45",
+      "hasDisabledHint": true,
+      "layout1280": {
+        "overflowX": false,
+        "scrollWidth": 1280,
+        "innerWidth": 1280,
+        "overflowingEls": [],
+        "snakeMatches": [],
+        "smallFonts": [],
+        "smallTapTargets": []
+      }
+    },
+    "cancel_toggle_on_off": {
+      "toggledState": {
+        "sbPressed": "true",
+        "sbBg": "rgb(0, 135, 90)",
+        "ntPressed": "true",
+        "savingsText": "Projected Annual Savings | $359.88/yr | 2 marked to cancel",
+        "savingsColor": "rgb(0, 135, 90)",
+        "expected359_88": true
+      },
+      "untoggledSavings": "Projected Annual Savings | $0.00/yr | 0 marked to cancel"
+    },
+    "expand_raw_charges": {
+      "expandedBefore": "false",
+      "expandedAfter": "true",
+      "collapsedAfter": "false",
+      "rawPanelText": "Raw bank statement lines for StreamBox Plus\n\n2026-08-03\nSTREAMBOX*PLUS 882\n$14.99\n2026-09-03\nSTREAMBOX*PLUS 882\n$14.99\n2026-10-03\nSTREAMBOX*PLUS 901\n$17.99\n2026-11-03\nSTREAMBOX*PLUS 901\n$17.99"
+    },
+    "standard_csv_and_checklist": {
+      "outboundDuringUpload": 0,
+      "exampleBadgePresent": false,
+      "annualSpend": "Annual Recurring Spend | $552.00/yr | Across 4 detected subscriptions",
+      "savingsResetToZero": true,
+      "rowCount": 4,
+      "rowsText": [
+        "Weekly Milk Delivery | 4 charges · Last 2026-10-27 | Weekly | $5.00/wk | $260.00/yr | No price change | Show charges | Mark to cancel",
+        "Cloud Backup Pro | 3 charges · Last 2026-10-01 | Monthly | $14.00/mo | $168.00/yr | No price change | Show charges | Mark to cancel",
+        "Quarterly Magazine | 2 charges · Last 2026-08-15 | Quarterly | $25.00/qtr | $100.00/yr | No price change | Show charges | Mark to cancel",
+        "Annual Domain Reg | 2 charges · Last 2026-11-01 | Annual | $24.00/yr | $24.00/yr | No price change | Show charges | Mark to cancel"
+      ],
+      "customChecklist": "LEAKLEDGER — SUBSCRIPTION CANCELLATION CHECKLIST\nGenerated: 2026-11-30\nSubscriptions marked to cancel: 2\nProjected annual savings: $284.00/yr\n\nAction Items:\n[ ] Weekly Milk Delivery — $5.00 (Weekly, $260.00/yr)\n[ ] Annual Domain Reg — $24.00 (Annual, $24.00/yr)\n"
+    },
+    "keyboard_navigation": {
+      "focus1": {
+        "tag": "BUTTON",
+        "text": "Try Sample Statement",
+        "outline": "2px solid rgb(11, 11, 11)"
+      },
+      "focus2": {
+        "tag": "INPUT",
+        "id": "csv-upload",
+        "dzOutline": "2px solid rgb(11, 11, 11)"
+      },
+      "enterOpensChooser": false,
+      "spaceOpensChooser": true,
+      "tabTrail": [
+        {
+          "tag": "INPUT",
+          "text": "",
+          "disabled": false,
+          "outline": "2px solid rgb(11, 11, 11)"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Show charges",
+          "disabled": false,
+          "outline": "2px solid rgb(11, 11, 11)"
+        },
+        {
+          "action": "Space on Show charges -> aria-expanded=true"
+        },
+        {
+          "action": "Enter on Hide charges -> aria-expanded=false"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mark to cancel",
+          "disabled": false,
+          "outline": "2px solid rgb(11, 11, 11)"
+        },
+        {
+          "action": "Enter on Mark to cancel -> aria-pressed=true"
+        }
+      ],
+      "kbdDownloadWorked": true,
+      "mapperTabOrder": [
+        "map-desc",
+        "map-amount",
+        "Run audit with these columns"
+      ],
+      "kbdMapperClosed": true
+    },
+    "mobile_landing": {
+      "layout": {
+        "overflowX": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "overflowingEls": [],
+        "snakeMatches": [],
+        "smallFonts": [],
+        "smallTapTargets": []
+      },
+      "tryBtnRect": {
+        "x": 14,
+        "y": 376.3125,
+        "width": 362,
+        "height": 50
+      }
+    },
+    "mobile_sample_ledger": {
+      "overflowX": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowingEls": [],
+      "snakeMatches": [],
+      "smallFonts": [],
+      "smallTapTargets": []
+    },
+    "mobile_sample_expanded": {
+      "overflowX": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowingEls": [],
+      "snakeMatches": [],
+      "smallFonts": [],
+      "smallTapTargets": []
+    },
+    "mobile_mapper_standard": {
+      "overflowX": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowingEls": [],
+      "snakeMatches": [],
+      "smallFonts": [],
+      "smallTapTargets": []
+    },
+    "mobile_error": {
+      "overflowX": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowingEls": [],
+      "snakeMatches": [],
+      "smallFonts": [],
+      "smallTapTargets": []
+    }
+  },
+  "edge": {
+    "cc_autopay_round2_retest": {
+      "spend": "Annual Recurring Spend | $144.00/yr | Across 1 detected subscriptions",
+      "rows": [
+        "Cloud Music | 3 charges · Last 2026-10-05 | Monthly | $12.00/mo | $144.00/yr | No price change | Show charges | Mark to cancel"
+      ]
+    },
+    "cc_refund_minority": {
+      "spend": "Annual Recurring Spend | $215.88/yr | Across 1 detected subscriptions",
+      "rows": [
+        "StreamBox Plus | 3 charges · Last 2026-10-01 | Monthly | $17.99/mo | $215.88/yr | +$3.00/mo ↑ | $14.99 (Sep 1) → $17.99 (Oct 1) | Show charges | Mark to cancel"
+      ]
+    },
+    "negative_debit_with_payroll": {
+      "spend": "Annual Recurring Spend | $119.88/yr | Across 1 detected subscriptions",
+      "rows": [
+        "Music App | 3 charges · Last 2026-10-01 | Monthly | $9.99/mo | $119.88/yr | No price change | Show charges | Mark to cancel"
+      ]
+    },
+    "empty_0byte_over_audit": {
+      "banner": "Could not read this file\n\nThis file is empty (0 bytes). Upload a bank CSV with Date, Description, and Amount columns, or try the sample statement.\n\nTry Sample Statement",
+      "bannerTitleColor": "rgb(201, 42, 21)",
+      "remainingRows": 0,
+      "hasRecoveryBtn": true
+    },
+    "error_recovery_to_sample": {
+      "rowCountAfterRecovery": 9
+    },
+    "headers_only": {
+      "banner": "Could not read this file\n\nThis CSV has column headers but zero transaction rows. Export at least 2 months of transactions or try the sample statement.\n\nTry Sample Statement",
+      "remainingRows": 0
+    },
+    "non_csv_txt_with_comma": {
+      "banner": "Could not read this file\n\nThis file does not look like a CSV table (at least Date, Description, and Amount columns are needed). Your data stayed in your browser.\n\nTry Sample Statement",
+      "mapperVisible": false
+    },
+    "two_column_csv": {
+      "banner": "Could not read this file\n\nThis file does not look like a CSV table (at least Date, Description, and Amount columns are needed). Your data stayed in your browser.\n\nTry Sample Statement",
+      "mapperVisible": false
+    },
+    "zero_recurring": {
+      "text": "LL | LeakLedger | Processed in your browser — 0 bytes uploaded | Catch silent subscription creep before it drains your year. | Find forgotten subscriptions and silent price hikes in your bank CSV—without sharing your bank login. | Try Sample Statement | Upload bank CSV | Drop a .csv export here or click to browse (runs locally) | Audited zero-recurring.csv (6 transactions) | Annual Recurring Spend | $0.00/yr | Across 0 detected subscriptions | Silent Price Hikes Found | 0 | No price increases detected | Projected Annual Savings | $0.00/yr | 0 marked to cancel | 0 recurring subscriptions detected | We scanned 6 transactions in zero-recurring.csv and found only one-off purchases ($0.00/yr in recurring spend). Try a multi-month CSV or load the sample statement. | Try Sample Statement",
+      "hasTrySample": true
+    },
+    "column_mapper_flow": {
+      "dupErr": "Map your CSV columns | We found 4 rows in custom-headers.csv. Choose which columns hold the date, merchant description, and dollar amount. | Date column | Posted | Memo | Total | Description column | Posted | Memo | Total | Amount column | Posted | Memo | Total | Please choose three different columns for Date, Description, and Amount. | Run audit with these columns",
+      "typeErr": "Map your CSV columns | We found 4 rows in custom-headers.csv. Choose which columns hold the date, merchant description, and dollar amount. | Date column | Posted | Memo | Total | Description column | Posted | Memo | Total | Amount column | Posted | Memo | Total | Those columns did not produce valid dates and dollar amounts. Check your Date and Amount selections. | Run audit with these columns",
+      "mapperClosed": true,
+      "rowsAfterMap": [
+        "Valley Music Co\n3 charges · Last 2026-10-03\nMonthly\n$12.99/mo\n$155.88/yr\n+$3.00/mo ↑\n$9.99 (Sep 3) → $12.99 (Oct 3)\nShow charges\nMark to cancel"
+      ]
+    },
+    "mapper_long_headers_1280": {
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "sheetRight": 1140,
+      "selectsRight": [
+        471,
+        793,
+        1115
+      ],
+      "selectsWidth": [
+        306,
+        306,
+        306
+      ],
+      "layout": {
+        "overflowX": false,
+        "scrollWidth": 1280,
+        "innerWidth": 1280,
+        "overflowingEls": [],
+        "snakeMatches": [],
+        "smallFonts": [],
+        "smallTapTargets": []
+      }
+    },
+    "large_6000_csv": {
+      "ms6k": 375,
+      "rows": [
+        "StreamBox Plus | 3 charges · Last 2026-10-05 | Monthly | $17.99/mo | $215.88/yr | +$3.00/mo ↑ | $14.99 (Sep 5) → $17.99 (Oct 5) | Show charges | Mark to cancel"
+      ]
+    },
+    "refresh_reset": {
+      "hasReadyEmptyState": true,
+      "ledgerRowsAfterReload": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    "mobile_long_merchant_expanded": {
+      "overflowX": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowingEls": [],
+      "snakeMatches": [],
+      "smallFonts": [],
+      "smallTapTargets": []
+    },
+    "mobile_mapper_long_headers": {
+      "overflowX": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowingEls": [],
+      "snakeMatches": [],
+      "smallFonts": [],
+      "smallTapTargets": [],
+      "sheetRight": 376,
+      "selectsRight": [
+        351,
+        351,
+        351
+      ],
+      "selectsWidth": [
+        312,
+        312,
+        312
+      ]
+    }
+  },
+  "hostile": {
+    "cc_payment_hyphen_thank_you": {
+      "spend": "Annual Recurring Spend | $5,400.00/yr | Across 1 detected subscriptions",
+      "rows": [
+        "Payment Thank You | 2 charges · Last 2026-09-20 | Monthly | $450.00/mo | $5,400.00/yr | +$50.00/mo ↑ | $400.00 (Aug 20) → $450.00 (Sep 20) | Show charges | Mark to cancel"
+      ]
+    },
+    "prose_two_commas_txt": {
+      "banner": "Could not read this file\n\nThis file does not contain recognizable transaction dates and dollar amounts. Your data stayed in your browser.\n\nTry Sample Statement",
+      "mapperVisible": false
+    },
+    "binary_png": {
+      "banner": "Could not read this file\n\nThis file does not look like a CSV table (at least Date, Description, and Amount columns are needed). Your data stayed in your browser.\n\nTry Sample Statement",
+      "mapperVisible": false
+    },
+    "quoted_bom_usdate": {
+      "banner": null,
+      "mapperVisible": false,
+      "rows": [
+        "Acme Pro | 3 charges · Last 2026-10-03 | Monthly | $19.99/mo | $239.88/yr | +$5.00/mo ↑ | $14.99 (Sep 3) → $19.99 (Oct 3) | Show charges | Mark to cancel"
+      ]
+    },
+    "parentheses_negative": {
+      "banner": null,
+      "rows": [
+        "Design Tool | 3 charges · Last 2026-10-03 | Monthly | $18.00/mo | $216.00/yr | +$3.00/mo ↑ | $15.00 (Sep 3) → $18.00 (Oct 3) | Show charges | Mark to cancel"
+      ]
+    },
+    "large_60000_csv": {
+      "ms60k": 524,
+      "rowCount": 1
+    },
+    "slow_network_50kbps": {
+      "ms": 2612,
+      "rows": 9
+    }
+  },
+  "styles": {
+    "desktop_1440_wrapping": [
+      {
+        "merchant": "StreamBox Plus",
+        "subText": "4 charges · Last 2026-11-03",
+        "subLines": 2,
+        "dateText": "2026-11-03",
+        "dateLines": 1,
+        "hikeText": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+        "hikeLines": 1
+      },
+      {
+        "merchant": "CloudNote Pro",
+        "subText": "4 charges · Last 2026-11-07",
+        "subLines": 2,
+        "dateText": "2026-11-07",
+        "dateLines": 1,
+        "hikeText": "$10.00 (Sep 7) → $15.00 (Oct 7)",
+        "hikeLines": 1
+      },
+      {
+        "merchant": "GymPass Metro",
+        "subText": "4 charges · Last 2026-11-21",
+        "subLines": 2,
+        "dateText": "2026-11-21",
+        "dateLines": 1,
+        "hikeText": null,
+        "hikeLines": null
+      }
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,81 @@
+{
+  "url": "https://creators-ai-winter-challenge.vercel.app",
+  "at": "2026-11-30T17:11:18.905Z",
+  "viewports": {
+    "desktop": {
+      "loadMs": 2281,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "LeakLedger — Bank CSV Subscription & Price-Hike Auditor",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 1440,
+      "totalChars": 482,
+      "small12Share": 0,
+      "small14Share": 0,
+      "monoShare": 0.004149377593360996,
+      "lowContrastShare": 0,
+      "upperShare": 0.06483790523690773,
+      "families": [
+        [
+          "Schibsted Grotesk",
+          480
+        ],
+        [
+          "Geist Mono",
+          2
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [],
+      "interactiveCount": 2,
+      "smallTargets": 1,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 81
+    },
+    "mobile": {
+      "loadMs": 2455,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "LeakLedger — Bank CSV Subscription & Price-Hike Auditor",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 390,
+      "totalChars": 482,
+      "small12Share": 0,
+      "small14Share": 0,
+      "monoShare": 0.004149377593360996,
+      "lowContrastShare": 0,
+      "upperShare": 0.06483790523690773,
+      "families": [
+        [
+          "Schibsted Grotesk",
+          480
+        ],
+        [
+          "Geist Mono",
+          2
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [],
+      "interactiveCount": 2,
+      "smallTargets": 1,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 81
+    }
+  },
+  "findings": [
+    {
+      "sev": "WARN",
+      "code": "tap-targets",
+      "msg": "mobile: 1/2 tap targets are smaller than 40x32px"
+    }
+  ]
+}

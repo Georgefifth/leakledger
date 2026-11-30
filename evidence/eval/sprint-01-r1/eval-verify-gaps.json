@@ -1,0 +1,31 @@
+{
+  "multiCadenceExport": "Merchant,Billing Cycle,Latest Amount,Annualized Cost,Price Hike Delta,Marked To Cancel\nWeekly News,Weekly,$5.99,$311.48,+$1.00/wk,No\nDomain Renewal,Annual,$22.00,$22.00,+$4.00/yr,No\n",
+  "postLoadOutboundRequests": [],
+  "unknownHyphen": {
+    "rows": [
+      "Widget Cloud 3 charges · Last 2026-10-05 Monthly $12.00/mo $144.00/yr No price change Show charges Mark to cancel"
+    ],
+    "spend": "$144.00/yr"
+  },
+  "badgeVsBtnStyles": {
+    "badge": null,
+    "disclosureBtn": {
+      "border": "1px solid rgb(212, 212, 208)",
+      "borderRadius": "6px",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "8px 14px",
+      "fontSize": "14px",
+      "fontWeight": "600"
+    }
+  },
+  "filterAfterUploadingHikeCsv": {
+    "allPressed": "true",
+    "hikesPressed": "false",
+    "rows": 2
+  },
+  "mobileExpandedCharges": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "overflowX": false
+  }
+}

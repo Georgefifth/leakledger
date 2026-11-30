@@ -245,3 +245,49 @@ export function buildCancellationChecklistText(
 
   return lines.join('\n') + '\n';
 }
+
+function escapeCsvCell(value: string): string {
+  if (/[",\n\r]/.test(value)) {
+    return `"${value.replace(/"/g, '""')}"`;
+  }
+  return value;
+}
+
+export function buildSummaryCsvText(
+  subscriptions: DetectedSubscription[],
+  markedIds: Set<string>
+): string {
+  const cycleSuffix = (cycle: BillingCycle): string => {
+    switch (cycle) {
+      case 'Weekly':
+        return '/wk';
+      case 'Monthly':
+        return '/mo';
+      case 'Quarterly':
+        return '/qtr';
+      case 'Annual':
+        return '/yr';
+    }
+  };
+
+  const rows = [
+    'Merchant,Billing Cycle,Latest Amount,Annualized Cost,Price Hike Delta,Marked To Cancel',
+  ];
+
+  for (const sub of subscriptions) {
+    const hikeStr = sub.priceHike
+      ? `+${formatCurrency(sub.priceHike.delta)}${cycleSuffix(sub.billingCycle)}`
+      : 'None';
+    const cells = [
+      sub.merchant,
+      sub.billingCycle,
+      formatCurrency(sub.latestAmount),
+      formatCurrency(sub.annualizedCost),
+      hikeStr,
+      markedIds.has(sub.id) ? 'Yes' : 'No',
+    ];
+    rows.push(cells.map(escapeCsvCell).join(','));
+  }
+
+  return rows.join('\n') + '\n';
+}

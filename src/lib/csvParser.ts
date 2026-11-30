@@ -217,13 +217,18 @@ export function buildTransactionsFromColumns(
     });
   }
 
-  const hasNegatives = rawParsed.some((r) => r.signedAmount < 0);
+  const NON_EXPENSE_PATTERN =
+    /refund|credit|payment\s*-\s*thank you|payment thank you|online payment|autopay|deposit|payroll|direct dep/i;
+  const polaritySample = rawParsed.filter((r) => !NON_EXPENSE_PATTERN.test(r.rawDescription));
+  const negCount = polaritySample.filter((r) => r.signedAmount < 0).length;
+  const posCount = polaritySample.filter((r) => r.signedAmount > 0).length;
+  const expensesAreNegative = negCount >= posCount;
   const transactions: RawTransaction[] = [];
 
   for (const item of rawParsed) {
-    if (hasNegatives) {
+    if (expensesAreNegative) {
       // Negative numbers are expenses; positive are income/refunds
-      if (item.signedAmount >= 0) continue;
+      if (item.signedAmount >= 0 || NON_EXPENSE_PATTERN.test(item.rawDescription)) continue;
       transactions.push({
         id: item.id,
         date: item.date,
@@ -232,8 +237,8 @@ export function buildTransactionsFromColumns(
         amount: Math.round(Math.abs(item.signedAmount) * 100) / 100,
       });
     } else {
-      // Card exports sometimes list all charges as positive numbers
-      if (/refund|credit|payment thank you|deposit/i.test(item.rawDescription)) {
+      // Card exports list charges as positive numbers and refunds/payments as negative
+      if (item.signedAmount <= 0 || NON_EXPENSE_PATTERN.test(item.rawDescription)) {
         continue;
       }
       transactions.push({
@@ -271,7 +276,7 @@ export function parseBankCsv(text: string): CsvParseResult {
   const delimiter = detectDelimiter(lines[0]);
   const headers = parseCsvRow(lines[0], delimiter);
 
-  if (headers.length < 2) {
+  if (headers.length < 3) {
     return {
       status: 'error',
       message:
@@ -288,6 +293,20 @@ export function parseBankCsv(text: string): CsvParseResult {
   }
 
   const rows = lines.slice(1).map((l) => parseCsvRow(l, delimiter));
+
+  // Verify at least one row looks tabular (has both a parseable date cell and a numeric cell)
+  const hasTabularData = rows.some(
+    (row) =>
+      row.some((cell) => parseDateString(cell) !== null) &&
+      row.some((cell) => parseAmountValue(cell) !== null)
+  );
+  if (!hasTabularData) {
+    return {
+      status: 'error',
+      message:
+        'This file does not contain recognizable transaction dates and dollar amounts. Your data stayed in your browser.',
+    };
+  }
 
   const lowerHeaders = headers.map((h) => h.toLowerCase().trim());
   const dateIdx = lowerHeaders.findIndex((h) => DATE_ALIASES.has(h));

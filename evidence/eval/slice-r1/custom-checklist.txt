@@ -1,0 +1,9 @@
+LEAKLEDGER — SUBSCRIPTION CANCELLATION CHECKLIST
+Generated: 2026-11-30
+Subscriptions marked to cancel: 3
+Projected annual savings: $452.00/yr
+
+Action Items:
+[ ] Devhost — $14.00 (Monthly, $168.00/yr) [Price increased +$4.00 from $10.00]
+[ ] Gym Towel Svc — $5.00 (Weekly, $260.00/yr)
+[ ] Domainreg Renewal — $24.00 (Annual, $24.00/yr)

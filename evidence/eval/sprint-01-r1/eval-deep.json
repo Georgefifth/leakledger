@@ -1,0 +1,85 @@
+{
+  "quarterly_4digit_1280": {
+    "priceBox": {
+      "left": 470.8125,
+      "right": 580.859375,
+      "width": 110.046875,
+      "scrollWidth": 130,
+      "clientWidth": 110
+    },
+    "priceTextRect": {
+      "left": 470.8125,
+      "right": 600.8125,
+      "width": 130
+    },
+    "hikeBox": {
+      "left": 596.859375,
+      "right": 839,
+      "width": 242.140625
+    },
+    "hikeTextRect": {
+      "left": 596.859375,
+      "right": 839,
+      "width": 242.140625
+    },
+    "textGapPx": -3.95,
+    "textOverlaps": true,
+    "priceOverflowsCell": true
+  },
+  "quarterly_4digit_1440": {
+    "priceBox": {
+      "left": 550.8125,
+      "right": 660.859375,
+      "width": 110.046875,
+      "scrollWidth": 130,
+      "clientWidth": 110
+    },
+    "priceTextRect": {
+      "left": 550.8125,
+      "right": 680.8125,
+      "width": 130
+    },
+    "hikeBox": {
+      "left": 676.859375,
+      "right": 919,
+      "width": 242.140625
+    },
+    "hikeTextRect": {
+      "left": 676.859375,
+      "right": 919,
+      "width": 242.140625
+    },
+    "textGapPx": -3.95,
+    "textOverlaps": true,
+    "priceOverflowsCell": true
+  },
+  "exactColors": {
+    "cssVars": {
+      "bg": "",
+      "surface": "",
+      "ink": "#0b0b0b",
+      "muted": "",
+      "accent": "#00875a",
+      "danger": "#c92a15"
+    },
+    "primaryBtnBg": "#00875A",
+    "primaryBtnFg": "#FFFFFF",
+    "cancelActiveBg": "#00875A",
+    "cancelActiveFg": "#FFFFFF",
+    "savingsColor": "#00875A",
+    "hikesColor": "#C92A15",
+    "hikeBadgeColor": "#C92A15"
+  },
+  "afterReloadRows": 0,
+  "mobileMapper": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "overflowX": false
+  },
+  "mobileError": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "overflowX": false
+  },
+  "checklistContent": "LEAKLEDGER — SUBSCRIPTION CANCELLATION CHECKLIST\nGenerated: 2026-11-30\nSubscriptions marked to cancel: 2\nProjected annual savings: $359.88/yr\n\nAction Items:\n[ ] StreamBox Plus — $17.99 (Monthly, $215.88/yr) [Price increased +$3.00 from $14.99]\n[ ] Notion Plus — $36.00 (Quarterly, $144.00/yr)\n"
+}

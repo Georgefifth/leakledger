@@ -7,6 +7,7 @@ import {
 } from './lib/csvParser';
 import {
   buildCancellationChecklistText,
+  buildSummaryCsvText,
   detectSubscriptions,
   formatCurrency,
   formatShortMonth,
@@ -49,6 +50,7 @@ export default function App() {
   const [audit, setAudit] = useState<AuditState | null>(null);
   const [markedIds, setMarkedIds] = useState<Set<string>>(new Set());
   const [expandedIds, setExpandedIds] = useState<Set<string>>(new Set());
+  const [filterMode, setFilterMode] = useState<'all' | 'hikes'>('all');
   const [mapping, setMapping] = useState<MappingState | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
@@ -59,8 +61,9 @@ export default function App() {
     setMapping(null);
     setMarkedIds(new Set());
     setExpandedIds(new Set());
+    setFilterMode('all');
 
-    const isLarge = csvText.length > 100_000;
+    const isLarge = csvText.length > 100000;
     if (isLarge) {
       setIsLoading(true);
       // Yield to browser paint so "Scanning transactions..." is visible for large files
@@ -164,6 +167,7 @@ export default function App() {
     setMapping(null);
     setMarkedIds(new Set());
     setExpandedIds(new Set());
+    setFilterMode('all');
     setAudit({
       summary,
       isExample: false,
@@ -220,6 +224,25 @@ export default function App() {
     URL.revokeObjectURL(url);
   };
 
+  const handleDownloadSummaryCsv = () => {
+    if (!audit || audit.summary.subscriptions.length === 0) return;
+    const csvContent = buildSummaryCsvText(audit.summary.subscriptions, markedIds);
+    const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'leakledger-subscriptions.csv';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    URL.revokeObjectURL(url);
+  };
+
+  const visibleSubscriptions =
+    audit?.summary.subscriptions.filter((sub) =>
+      filterMode === 'hikes' ? sub.priceHike !== null : true
+    ) ?? [];
+
   return (
     <div className="page-shell">
       <header className="top-bar">
@@ -266,7 +289,8 @@ export default function App() {
                 id="csv-upload"
                 type="file"
                 accept=".csv,text/csv,.txt"
-                className="file-input-hidden"
+                aria-label="Upload bank CSV"
+                className="file-input-overlay"
                 onChange={handleFileInputChange}
               />
             </label>
@@ -465,26 +489,56 @@ export default function App() {
             ) : (
               <>
                 <div className="ledger-toolbar">
-                  <h2>Detected subscriptions ({audit.summary.subscriptions.length})</h2>
+                  <div className="toolbar-left">
+                    <h2>Detected subscriptions ({audit.summary.subscriptions.length})</h2>
+                    <div className="filter-group" role="group" aria-label="Filter subscriptions">
+                      <button
+                        type="button"
+                        className="btn-filter"
+                        aria-pressed={filterMode === 'all'}
+                        onClick={() => setFilterMode('all')}
+                      >
+                        All ({audit.summary.subscriptions.length})
+                      </button>
+                      <button
+                        type="button"
+                        className="btn-filter"
+                        aria-pressed={filterMode === 'hikes'}
+                        disabled={audit.summary.priceHikeCount === 0}
+                        onClick={() => setFilterMode('hikes')}
+                      >
+                        Price hikes only ({audit.summary.priceHikeCount})
+                      </button>
+                    </div>
+                  </div>
                   <div className="export-group">
-                    {markedSubscriptions.length === 0 && (
-                      <span className="export-hint">
-                        Mark at least one subscription to download your checklist.
-                      </span>
-                    )}
                     <button
                       type="button"
                       className="btn-secondary"
-                      disabled={markedSubscriptions.length === 0}
-                      onClick={handleDownloadChecklist}
+                      onClick={handleDownloadSummaryCsv}
                     >
-                      Download cancellation checklist
+                      Download summary CSV
                     </button>
+                    <div className="checklist-action-wrap">
+                      <button
+                        type="button"
+                        className="btn-secondary"
+                        disabled={markedSubscriptions.length === 0}
+                        onClick={handleDownloadChecklist}
+                      >
+                        Download cancellation checklist
+                      </button>
+                      {markedSubscriptions.length === 0 && (
+                        <span className="export-hint">
+                          Mark at least one subscription to download your checklist.
+                        </span>
+                      )}
+                    </div>
                   </div>
                 </div>
 
                 <div className="ledger-sheet">
-                  {audit.summary.subscriptions.map((sub) => {
+                  {visibleSubscriptions.map((sub) => {
                     const isMarked = markedIds.has(sub.id);
                     const isExpanded = expandedIds.has(sub.id);
 
@@ -494,17 +548,19 @@ export default function App() {
                         className={`ledger-row${isMarked ? ' is-canceled' : ''}`}
                       >
                         <div className="ledger-row-main">
-                          <div>
+                          <div className="merchant-cell">
                             <div className="merchant-name">{sub.merchant}</div>
                             <div className="merchant-sub">
-                              {sub.chargeCount} charges · Last{' '}
-                              <span className="tabular">{sub.lastChargedDate}</span>
+                              {sub.chargeCount} charges ·{' '}
+                              <span className="last-charge-phrase">
+                                Last <span className="tabular">{sub.lastChargedDate}</span>
+                              </span>
                             </div>
                           </div>
 
                           <div className="cadence-cell">{sub.billingCycle}</div>
 
-                          <div>
+                          <div className="price-cell-wrap">
                             <div className="price-cell tabular">
                               {formatCurrency(sub.latestAmount)}
                               {cycleSuffix(sub.billingCycle)}
@@ -522,10 +578,14 @@ export default function App() {
                                   {cycleSuffix(sub.billingCycle)} ↑
                                 </span>
                                 <span className="hike-detail tabular">
-                                  {formatCurrency(sub.priceHike.previousAmount)} (
-                                  {formatShortMonth(sub.priceHike.previousDate)}) →{' '}
-                                  {formatCurrency(sub.priceHike.currentAmount)} (
-                                  {formatShortMonth(sub.priceHike.currentDate)})
+                                  {formatCurrency(sub.priceHike.previousAmount)}{' '}
+                                  <span className="no-wrap">
+                                    ({formatShortMonth(sub.priceHike.previousDate)})
+                                  </span>{' '}
+                                  → {formatCurrency(sub.priceHike.currentAmount)}{' '}
+                                  <span className="no-wrap">
+                                    ({formatShortMonth(sub.priceHike.currentDate)})
+                                  </span>
                                 </span>
                               </>
                             ) : (

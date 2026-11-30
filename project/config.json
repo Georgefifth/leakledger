@@ -22,6 +22,6 @@
   "test": "npm test",
   "start": "npm run dev",
   "local_url": "http://localhost:5173",
-  "live_url": "",
-  "repo_url": ""
+  "live_url": "https://creators-ai-winter-challenge.vercel.app",
+  "repo_url": "https://github.com/Georgefifth/leakledger"
 }

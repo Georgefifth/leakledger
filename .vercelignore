@@ -1,0 +1,8 @@
+.momen-mcp/
+scripts/browser/node_modules/
+evidence/
+demo/
+taste/
+.git/
+node_modules/
+dist/

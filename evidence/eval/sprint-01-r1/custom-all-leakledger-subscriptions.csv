@@ -1,0 +1,3 @@
+Merchant,Billing Cycle,Latest Amount,Annualized Cost,Price Hike Delta,Marked To Cancel
+Acme Enterprise,Monthly,"$1,500.00","$18,000.00",+$300.00/mo,Yes
+Cloud Storage,Monthly,$9.99,$119.88,None,No

@@ -1,0 +1,936 @@
+{
+  "edge_landing_hidden": {
+    "allBtn": []
+  },
+  "desktop_audited_measure": {
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "totalChars": 1664,
+    "small12Share": 0,
+    "small14Share": 0,
+    "monoShare": 0.2163,
+    "lowContrastShare": 0,
+    "upperShare": 0.0931,
+    "families": [
+      [
+        "Schibsted Grotesk",
+        1304
+      ],
+      [
+        "Geist Mono",
+        360
+      ]
+    ],
+    "jargonCount": 0,
+    "jargonSamples": [],
+    "worstContrast": [],
+    "interactiveCount": 23,
+    "smallTargets": []
+  },
+  "check4_dates_1440": [
+    {
+      "text": "4 charges · Last 2026-11-03",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 317,
+          "y": 768.734375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "4 charges · Last 2026-11-07",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 317,
+          "y": 870.734375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "4 charges · Last 2026-11-21",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 317,
+          "y": 964.484375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "4 charges · Last 2026-11-12",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 317,
+          "y": 1049.984375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "4 charges · Last 2026-11-15",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 317,
+          "y": 1135.484375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "4 charges · Last 2026-11-10",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 317,
+          "y": 1220.984375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "2 charges · Last 2026-11-26",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 317,
+          "y": 1306.484375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "4 charges · Last 2026-11-25",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 317,
+          "y": 1391.984375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "4 charges · Last 2026-11-18",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 317,
+          "y": 1477.484375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    }
+  ],
+  "hike_detail_wrap_1440": [
+    {
+      "text": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+      "height": 42,
+      "width": 242,
+      "distinctLines": 2,
+      "lineRects": [
+        {
+          "y": 756,
+          "w": 48,
+          "h": 18
+        },
+        {
+          "y": 756,
+          "w": 16,
+          "h": 18
+        },
+        {
+          "y": 756,
+          "w": 40,
+          "h": 18
+        },
+        {
+          "y": 756,
+          "w": 24,
+          "h": 18
+        },
+        {
+          "y": 756,
+          "w": 8,
+          "h": 18
+        },
+        {
+          "y": 756,
+          "w": 48,
+          "h": 18
+        },
+        {
+          "y": 756,
+          "w": 16,
+          "h": 18
+        },
+        {
+          "y": 756,
+          "w": 24,
+          "h": 18
+        },
+        {
+          "y": 777,
+          "w": 8,
+          "h": 18
+        },
+        {
+          "y": 777,
+          "w": 8,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "$10.00 (Sep 7) → $15.00 (Oct 7)",
+      "height": 42,
+      "width": 242,
+      "distinctLines": 2,
+      "lineRects": [
+        {
+          "y": 858,
+          "w": 48,
+          "h": 18
+        },
+        {
+          "y": 858,
+          "w": 16,
+          "h": 18
+        },
+        {
+          "y": 858,
+          "w": 40,
+          "h": 18
+        },
+        {
+          "y": 858,
+          "w": 24,
+          "h": 18
+        },
+        {
+          "y": 858,
+          "w": 8,
+          "h": 18
+        },
+        {
+          "y": 858,
+          "w": 48,
+          "h": 18
+        },
+        {
+          "y": 858,
+          "w": 16,
+          "h": 18
+        },
+        {
+          "y": 858,
+          "w": 24,
+          "h": 18
+        },
+        {
+          "y": 879,
+          "w": 8,
+          "h": 18
+        },
+        {
+          "y": 879,
+          "w": 8,
+          "h": 18
+        }
+      ]
+    }
+  ],
+  "check4_dates_1280": [
+    {
+      "text": "4 charges · Last 2026-11-03",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 160,
+          "y": 699.484375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "4 charges · Last 2026-11-07",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 237,
+          "y": 985.234375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "4 charges · Last 2026-11-21",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 237,
+          "y": 1078.984375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "4 charges · Last 2026-11-12",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 237,
+          "y": 1164.484375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "4 charges · Last 2026-11-15",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 237,
+          "y": 1249.984375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "4 charges · Last 2026-11-10",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 237,
+          "y": 1335.484375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "2 charges · Last 2026-11-26",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 160,
+          "y": 1441.984375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "4 charges · Last 2026-11-25",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 237,
+          "y": 1527.484375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "4 charges · Last 2026-11-18",
+      "rectCount": 1,
+      "rects": [
+        {
+          "x": 237,
+          "y": 1612.984375,
+          "w": 32,
+          "h": 18
+        }
+      ]
+    }
+  ],
+  "hike_detail_wrap_1280": [
+    {
+      "text": "$14.99 (Sep 3) → $17.99 (Oct 3)",
+      "height": 42,
+      "width": 238,
+      "distinctLines": 2,
+      "lineRects": [
+        {
+          "y": 676,
+          "w": 48,
+          "h": 18
+        },
+        {
+          "y": 676,
+          "w": 16,
+          "h": 18
+        },
+        {
+          "y": 676,
+          "w": 40,
+          "h": 18
+        },
+        {
+          "y": 676,
+          "w": 24,
+          "h": 18
+        },
+        {
+          "y": 676,
+          "w": 8,
+          "h": 18
+        },
+        {
+          "y": 676,
+          "w": 48,
+          "h": 18
+        },
+        {
+          "y": 676,
+          "w": 16,
+          "h": 18
+        },
+        {
+          "y": 676,
+          "w": 24,
+          "h": 18
+        },
+        {
+          "y": 697,
+          "w": 8,
+          "h": 18
+        },
+        {
+          "y": 697,
+          "w": 8,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "text": "$10.00 (Sep 7) → $15.00 (Oct 7)",
+      "height": 42,
+      "width": 242,
+      "distinctLines": 2,
+      "lineRects": [
+        {
+          "y": 972,
+          "w": 48,
+          "h": 18
+        },
+        {
+          "y": 972,
+          "w": 16,
+          "h": 18
+        },
+        {
+          "y": 972,
+          "w": 40,
+          "h": 18
+        },
+        {
+          "y": 972,
+          "w": 24,
+          "h": 18
+        },
+        {
+          "y": 972,
+          "w": 8,
+          "h": 18
+        },
+        {
+          "y": 972,
+          "w": 48,
+          "h": 18
+        },
+        {
+          "y": 972,
+          "w": 16,
+          "h": 18
+        },
+        {
+          "y": 972,
+          "w": 24,
+          "h": 18
+        },
+        {
+          "y": 993,
+          "w": 8,
+          "h": 18
+        },
+        {
+          "y": 993,
+          "w": 8,
+          "h": 18
+        }
+      ]
+    }
+  ],
+  "check1": {
+    "initPressed": {
+      "all": "true",
+      "hikes": "false"
+    },
+    "afterFilter1": {
+      "allPressed": "false",
+      "hikesPressed": "true",
+      "rows": [
+        "StreamBox Plus",
+        "CloudNote Pro"
+      ],
+      "metrics": [
+        "Annual Recurring Spend $1,835.40/yr Across 9 detected subscriptions",
+        "Silent Price Hikes Found 2 Merchants charging more than before",
+        "Projected Annual Savings $144.00/yr 1 marked to cancel"
+      ],
+      "bodyMetrics": [
+        "LL",
+        "LeakLedger",
+        "Processed in your browser — 0 bytes uploaded",
+        "Catch silent subscription creep before it drains your year.",
+        "",
+        "Find forgotten subscriptions and silent price hikes in your bank CSV—without sharing your bank login.",
+        "",
+        "Try Sample Statement",
+        "Upload bank CSV",
+        "Drop a .csv export here or click to browse (runs locally)",
+        "Example statement (64 sample transactions)",
+        "Annual Recurring Spend",
+        "$1,835.40/yr",
+        "Across 9 detected subscriptions",
+        "Silent Price Hikes Found",
+        "2",
+        "Merchants charging more than before",
+        "Projected Annual Savings",
+        "$144.00/yr",
+        "1 marked to cancel",
+        "Detected subscriptions (9)",
+        "All (9)",
+        "Price hikes only (2)",
+        "Download summary CSV",
+        "Download cancellation checklist",
+        "StreamBox Plus",
+        "4 charges · Last 2026-11-03",
+        "Monthly",
+        "$17.99/mo",
+        "$215.88/yr",
+        "+$3.00/mo ↑",
+        "$14.99 (Sep 3) → $17.99 (Oct 3)",
+        "Show charges",
+        "Mark to cancel",
+        "CloudNote Pro"
+      ]
+    },
+    "afterFilter2": {
+      "hikesPressed": "true",
+      "rows": [
+        "StreamBox Plus",
+        "CloudNote Pro"
+      ]
+    },
+    "afterMarkStreamBox": "Projected Annual Savings\n$359.88/yr\n2 marked to cancel\nDetected subscriptions (9)\nAll (9)\nPrice hikes on",
+    "afterRestoreAll": {
+      "allPressed": "true",
+      "rows": [
+        {
+          "name": "StreamBox Plus",
+          "cancelPressed": "true"
+        },
+        {
+          "name": "CloudNote Pro",
+          "cancelPressed": "false"
+        },
+        {
+          "name": "GymPass Metro",
+          "cancelPressed": "false"
+        },
+        {
+          "name": "Adobe Creative",
+          "cancelPressed": "false"
+        },
+        {
+          "name": "Figma Starter",
+          "cancelPressed": "false"
+        },
+        {
+          "name": "Spotify Duo",
+          "cancelPressed": "false"
+        },
+        {
+          "name": "Notion Plus",
+          "cancelPressed": "true"
+        },
+        {
+          "name": "GitHub Copilot",
+          "cancelPressed": "false"
+        },
+        {
+          "name": "iCloud+ 2TB",
+          "cancelPressed": "false"
+        }
+      ]
+    }
+  },
+  "check2_sample": {
+    "filteredFilename": "leakledger-subscriptions.csv",
+    "filteredLines": [
+      "Merchant,Billing Cycle,Latest Amount,Annualized Cost,Price Hike Delta,Marked To Cancel",
+      "StreamBox Plus,Monthly,$17.99,$215.88,+$3.00/mo,Yes",
+      "CloudNote Pro,Monthly,$15.00,$180.00,+$5.00/mo,No",
+      "GymPass Metro,Monthly,$34.99,$419.88,None,No",
+      "Adobe Creative,Monthly,$22.99,$275.88,None,No",
+      "Figma Starter,Monthly,$15.00,$180.00,None,No",
+      "Spotify Duo,Monthly,$14.99,$179.88,None,No",
+      "Notion Plus,Quarterly,$36.00,$144.00,None,Yes",
+      "GitHub Copilot,Monthly,$10.00,$120.00,None,No",
+      "iCloud+ 2TB,Monthly,$9.99,$119.88,None,No"
+    ],
+    "allFilename": "leakledger-subscriptions.csv",
+    "allLines": [
+      "Merchant,Billing Cycle,Latest Amount,Annualized Cost,Price Hike Delta,Marked To Cancel",
+      "StreamBox Plus,Monthly,$17.99,$215.88,+$3.00/mo,Yes",
+      "CloudNote Pro,Monthly,$15.00,$180.00,+$5.00/mo,No",
+      "GymPass Metro,Monthly,$34.99,$419.88,None,No",
+      "Adobe Creative,Monthly,$22.99,$275.88,None,No",
+      "Figma Starter,Monthly,$15.00,$180.00,None,No",
+      "Spotify Duo,Monthly,$14.99,$179.88,None,No",
+      "Notion Plus,Quarterly,$36.00,$144.00,None,Yes",
+      "GitHub Copilot,Monthly,$10.00,$120.00,None,No",
+      "iCloud+ 2TB,Monthly,$9.99,$119.88,None,No"
+    ],
+    "outboundCallsDuringAuditAndExport": [
+      "GET https://creators-ai-winter-challenge.vercel.app/",
+      "GET https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap",
+      "GET https://creators-ai-winter-challenge.vercel.app/assets/index-DAYQo2AO.js",
+      "GET https://creators-ai-winter-challenge.vercel.app/assets/index-DAf-x17_.css",
+      "GET https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+      "GET https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2"
+    ],
+    "consoleErrors": []
+  },
+  "check3_sample_viewports": {
+    "821": {
+      "rowCount": 9,
+      "scrollWidth": 821,
+      "innerWidth": 821,
+      "overflowX": false,
+      "issues": []
+    },
+    "850": {
+      "rowCount": 9,
+      "scrollWidth": 850,
+      "innerWidth": 850,
+      "overflowX": false,
+      "issues": []
+    },
+    "900": {
+      "rowCount": 9,
+      "scrollWidth": 900,
+      "innerWidth": 900,
+      "overflowX": false,
+      "issues": []
+    },
+    "1020": {
+      "rowCount": 9,
+      "scrollWidth": 1020,
+      "innerWidth": 1020,
+      "overflowX": false,
+      "issues": []
+    },
+    "1280": {
+      "rowCount": 9,
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflowX": false,
+      "issues": []
+    }
+  },
+  "check4_10charges": {
+    "1280": [
+      {
+        "txt": "3 charges · Last 2026-10-01",
+        "rectCount": 1
+      },
+      {
+        "txt": "10 charges · Last 2026-10-15",
+        "rectCount": 1
+      }
+    ],
+    "1440": [
+      {
+        "txt": "3 charges · Last 2026-10-01",
+        "rectCount": 1
+      },
+      {
+        "txt": "10 charges · Last 2026-10-15",
+        "rectCount": 1
+      }
+    ]
+  },
+  "check2_custom_comma": {
+    "allCsv": "Merchant,Billing Cycle,Latest Amount,Annualized Cost,Price Hike Delta,Marked To Cancel\nAcme Enterprise,Monthly,\"$1,500.00\",\"$18,000.00\",+$300.00/mo,Yes\nCloud Storage,Monthly,$9.99,$119.88,None,No\n",
+    "filteredCsv": "Merchant,Billing Cycle,Latest Amount,Annualized Cost,Price Hike Delta,Marked To Cancel\nAcme Enterprise,Monthly,\"$1,500.00\",\"$18,000.00\",+$300.00/mo,Yes\nCloud Storage,Monthly,$9.99,$119.88,None,No\n"
+  },
+  "check3_4digit_viewports": {
+    "390": {
+      "rowCount": 2,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowX": false,
+      "issues": []
+    },
+    "821": {
+      "rowCount": 2,
+      "scrollWidth": 821,
+      "innerWidth": 821,
+      "overflowX": false,
+      "issues": []
+    },
+    "850": {
+      "rowCount": 2,
+      "scrollWidth": 850,
+      "innerWidth": 850,
+      "overflowX": false,
+      "issues": []
+    },
+    "900": {
+      "rowCount": 2,
+      "scrollWidth": 900,
+      "innerWidth": 900,
+      "overflowX": false,
+      "issues": []
+    },
+    "1020": {
+      "rowCount": 2,
+      "scrollWidth": 1020,
+      "innerWidth": 1020,
+      "overflowX": false,
+      "issues": []
+    },
+    "1280": {
+      "rowCount": 2,
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflowX": false,
+      "issues": [
+        {
+          "row": 0,
+          "type": "element-scroll-overflow",
+          "part": "price-cell",
+          "scrollWidth": 120,
+          "clientWidth": 107,
+          "text": "$1,500.00/mo"
+        }
+      ]
+    }
+  },
+  "check5_mobile_sample": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "toolbarBtns": [
+      {
+        "text": "All (9)",
+        "w": 69,
+        "h": 44,
+        "fontSize": 14,
+        "top": 1100,
+        "bottom": 1144,
+        "left": 14,
+        "right": 83
+      },
+      {
+        "text": "Price hikes only (2)",
+        "w": 155,
+        "h": 44,
+        "fontSize": 14,
+        "top": 1100,
+        "bottom": 1144,
+        "left": 91,
+        "right": 246
+      },
+      {
+        "text": "Download summary CSV",
+        "w": 213,
+        "h": 44,
+        "fontSize": 15,
+        "top": 1210,
+        "bottom": 1254,
+        "left": 14,
+        "right": 227
+      },
+      {
+        "text": "Download cancellation checklist",
+        "w": 268,
+        "h": 44,
+        "fontSize": 15,
+        "top": 1264,
+        "bottom": 1308,
+        "left": 14,
+        "right": 282
+      }
+    ]
+  },
+  "check5_mobile_measure": {
+    "overflowX": false,
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "totalChars": 1664,
+    "small12Share": 0,
+    "small14Share": 0,
+    "monoShare": 0.2163,
+    "lowContrastShare": 0,
+    "upperShare": 0.0931,
+    "families": [
+      [
+        "Schibsted Grotesk",
+        1304
+      ],
+      [
+        "Geist Mono",
+        360
+      ]
+    ],
+    "jargonCount": 0,
+    "jargonSamples": [],
+    "worstContrast": [],
+    "interactiveCount": 23,
+    "smallTargets": []
+  },
+  "check5_mobile_rows": {
+    "rowCount": 9,
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "overflowX": false,
+    "issues": []
+  },
+  "check6_actions": {
+    "pressedAfterEnter": "true",
+    "backText": "Price hikes only (2)",
+    "prevText": "All (9)",
+    "pressedAfterSpace": "true"
+  },
+  "check6_tab_order": [
+    {
+      "tag": "INPUT",
+      "id": "csv-upload",
+      "text": "Upload bank CSV",
+      "outlineWidth": "2px",
+      "outlineStyle": "solid",
+      "outlineColor": "rgb(11, 11, 11)",
+      "outlineOffset": "2px",
+      "boxShadow": "none",
+      "w": 428,
+      "h": 86
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "text": "All (9)",
+      "outlineWidth": "2px",
+      "outlineStyle": "solid",
+      "outlineColor": "rgb(11, 11, 11)",
+      "outlineOffset": "2px",
+      "boxShadow": "none",
+      "w": 69,
+      "h": 44
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "text": "Price hikes only (2)",
+      "outlineWidth": "2px",
+      "outlineStyle": "solid",
+      "outlineColor": "rgb(11, 11, 11)",
+      "outlineOffset": "2px",
+      "boxShadow": "none",
+      "w": 155,
+      "h": 44
+    }
+  ],
+  "check6_csv_kbd": {
+    "enterFilename": "leakledger-subscriptions.csv",
+    "spaceFilename": "leakledger-subscriptions.csv"
+  },
+  "edge1_hyphen_cc": {
+    "rows": [
+      "StreamBox Plus 3 charges · Last 2026-10-05 Monthly $12.00/mo $144.00/yr No price change Show charges Mark to cancel"
+    ],
+    "summary": "Annual Recurring Spend\n$144.00/yr\nAcross 1 detected subscriptions\nSilent Price Hikes Found\n0\nNo price increases detected\nProjected Annual Savings\n$0.00/yr\n0 marked to cancel\nDetected subscriptions (1)\nAll (1)\nPrice hikes only (0)\nMark at least one subscription to download"
+  },
+  "edge2_zero_hike_reset": {
+    "allPressed": "true",
+    "hikesPressed": "false",
+    "rows": [
+      "Netflix",
+      "Spotify Duo"
+    ]
+  },
+  "edge2_zero_hike_btn": {
+    "zeroHikeDisabled": true,
+    "zeroHikeStyles": {
+      "cursor": "not-allowed",
+      "opacity": "0.45",
+      "disabledAttr": true
+    }
+  },
+  "edge3_zero_subs": {
+    "buttons": [
+      {
+        "text": "Try Sample Statement",
+        "disabled": false
+      },
+      {
+        "text": "Try Sample Statement",
+        "disabled": false
+      }
+    ],
+    "bodySnippet": "LL\nLeakLedger\nProcessed in your browser — 0 bytes uploaded\nCatch silent subscription creep before it drains your year.\n\nFind forgotten subscriptions and silent price hikes in your bank CSV—without sharing your bank login.\n\nTry Sample Statement\nUpload bank CSV\nDrop a .csv export here or click to browse (runs locally)\nAudited zero-subs.csv (3 transactions)\nAnnual Recurring Spend\n$0.00/yr\nAcross 0 detected subscriptions\nSilent Price Hikes Found\n0\nNo price increases detected\nProjected Annual Savings\n$0.00/yr\n0 marked to cancel\n0 recurring subscriptions detected\n\nWe scanned 3 transactions in zero-subs.csv and found only one-off purchases ($0.00/yr in recurring spend). Try a multi-month CSV or load the sample statement.\n\nTry Sample Statement"
+  },
+  "edge3_invalid_file": {
+    "buttons": [
+      {
+        "text": "Try Sample Statement",
+        "disabled": false
+      },
+      {
+        "text": "Try Sample Statement",
+        "disabled": false
+      }
+    ],
+    "bodySnippet": "LL\nLeakLedger\nProcessed in your browser — 0 bytes uploaded\nCatch silent subscription creep before it drains your year.\n\nFind forgotten subscriptions and silent price hikes in your bank CSV—without sharing your bank login.\n\nTry Sample Statement\nUpload bank CSV\nDrop a .csv export here or click to browse (runs locally)\n\nCould not read this file\n\nThis file does not look like a CSV table (at least Date, Description, and Amount columns are needed). Your data stayed in your browser.\n\nTry Sample Statement"
+  },
+  "hostile_empty_file": "LL\nLeakLedger\nProcessed in your browser — 0 bytes uploaded\nCatch silent subscription creep before it drains your year.\n\nFind forgotten subscriptions and silent price hikes in your bank CSV—without sharing your bank login.\n\nTry Sample Statement\nUpload bank CSV\nDrop a .csv export here or click to browse (runs locally)\n\nCould not read this file\n\nThis file is empty (0 bytes). Upload a bank CSV with Date, Description, and Amount columns, or try the sample statement.\n\nTry Sample Statement",
+  "hostile_column_mapper": {
+    "buttons": [
+      "Try Sample Statement",
+      "Run audit with these columns"
+    ],
+    "selects": 3,
+    "bodySnippet": "LL\nLeakLedger\nProcessed in your browser — 0 bytes uploaded\nCatch silent subscription creep before it drains your year.\n\nFind forgotten subscriptions and silent price hikes in your bank CSV—without sharing your bank login.\n\nTry Sample Statement\nUpload bank CSV\nDrop a .csv export here or click to browse (runs locally)\nMap your CSV columns\n\nWe found 3 rows in odd-headers.csv. Choose which columns hold the date, merchant description, and dollar amount.\n\nDate column\nPosted On\nVendor Name\nDebit Value\nDescription column\nPosted On\nVendor Name\nDebit Value\nAmount column\nPosted On\nVendor Name\nDebit Value\nRun audit with these columns"
+  },
+  "hostile_xss_formula": {
+    "xssTriggered": false,
+    "exportedCsv": "Merchant,Billing Cycle,Latest Amount,Annualized Cost,Price Hike Delta,Marked To Cancel\nCmd ' C Calc' A0 Img Src X Onerror Window Xss 1,Monthly,$24.99,$299.88,+$5.00/mo,No\n",
+    "renderedMerchant": "Cmd ' C Calc' A0 Img Src X Onerror Window Xss 1"
+  },
+  "hostile_huge_5000_ms": 316,
+  "hostile_huge_rows": 0
+}

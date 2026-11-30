@@ -1,0 +1,111 @@
+LL
+LeakLedger
+Processed in your browser — 0 bytes uploaded
+Catch silent subscription creep before it drains your year.
+
+Find forgotten subscriptions and silent price hikes in your bank CSV—without sharing your bank login.
+
+Try Sample Statement
+Upload bank CSV
+Drop a .csv export here or click to browse (runs locally)
+Example statement (64 sample transactions)
+Annual Recurring Spend
+$1,835.40/yr
+Across 9 detected subscriptions
+Silent Price Hikes Found
+2
+Merchants charging more than before
+Projected Annual Savings
+$395.88/yr
+2 marked to cancel
+Detected subscriptions (9)
+Download cancellation checklist
+StreamBox Plus
+4 charges · Last 2026-11-03
+Monthly
+$17.99/mo
+$215.88/yr
++$3.00/mo ↑
+$14.99 (Sep 3) → $17.99 (Oct 3)
+Hide charges
+Marked to cancel
+
+Raw bank statement lines for StreamBox Plus
+
+2026-08-03
+STREAMBOX*PLUS 882
+$14.99
+2026-09-03
+STREAMBOX*PLUS 882
+$14.99
+2026-10-03
+STREAMBOX*PLUS 901
+$17.99
+2026-11-03
+STREAMBOX*PLUS 901
+$17.99
+CloudNote Pro
+4 charges · Last 2026-11-07
+Monthly
+$15.00/mo
+$180.00/yr
++$5.00/mo ↑
+$10.00 (Sep 7) → $15.00 (Oct 7)
+Show charges
+Marked to cancel
+GymPass Metro
+4 charges · Last 2026-11-21
+Monthly
+$34.99/mo
+$419.88/yr
+No price change
+Show charges
+Mark to cancel
+Adobe Creative
+4 charges · Last 2026-11-12
+Monthly
+$22.99/mo
+$275.88/yr
+No price change
+Show charges
+Mark to cancel
+Figma Starter
+4 charges · Last 2026-11-15
+Monthly
+$15.00/mo
+$180.00/yr
+No price change
+Show charges
+Mark to cancel
+Spotify Duo
+4 charges · Last 2026-11-10
+Monthly
+$14.99/mo
+$179.88/yr
+No price change
+Show charges
+Mark to cancel
+Notion Plus
+2 charges · Last 2026-11-26
+Quarterly
+$36.00/qtr
+$144.00/yr
+No price change
+Show charges
+Mark to cancel
+GitHub Copilot
+4 charges · Last 2026-11-25
+Monthly
+$10.00/mo
+$120.00/yr
+No price change
+Show charges
+Mark to cancel
+iCloud+ 2TB
+4 charges · Last 2026-11-18
+Monthly
+$9.99/mo
+$119.88/yr
+No price change
+Show charges
+Mark to cancel
