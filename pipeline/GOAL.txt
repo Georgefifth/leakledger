@@ -1,0 +1,12 @@
+Run the hackathon pipeline in this folder continuously from Stage 0 through Stage 7 without stopping for intermediate approvals, until the final Stage 7 submission package is ready.
+
+Loop:
+1. Read STATE.md. Read ONLY the stage file for the current stage: pipeline/stages/0<stage>-*.md. Load the skills that stage names.
+2. Do that stage's work completely (in Stage 1, automatically pick your top Recommendation and write project/brief.md; in Stages 0, 1, 3, and 6, keep human_confirmed_eligible, human_approved_idea, human_approved_slice, and human_approved_demo set to yes in STATE.md so you never pause mid-pipeline).
+3. Run `python3 scripts/gate.py <stage>`.
+   - exit 0: set `stage` to the next number in STATE.md, add one log line, and immediately continue to step 1 for the next stage.
+   - exit 1: read the failed checks, fix the cause, run the gate again. Never edit scripts/gate.py, audit_claims.py or ui_lint.py, never weaken a contract or an evaluation to pass. If the same check fails 3 times with the same cause, write a post-mortem (pipeline/templates/postmortem.md), commit and stop. Before stopping for any reason, update the Handoff in STATE.md.
+   - exit 10: only expected at Stage 7 when `human_submitted: no` is the sole remaining step. Tell the human the submission package is complete and ready to submit on Devpost.
+4. Evaluation is never done by you. Use /hack-review so the evaluator subagent grades in a fresh context.
+
+The goal is complete only when `python3 scripts/gate.py 7` exits 10 with zero failed checks and only the final Devpost submit step remaining. Completion evidence is the gate output, not your own statement.
